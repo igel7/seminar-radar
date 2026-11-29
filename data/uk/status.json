@@ -16,9 +16,10 @@
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": true,
+  "ok": false,
   "found": 3,
-  "note": "2026-11-27 抽出"
+  "note": "2026-11-27 抽出",
+  "error": "FAIL-THIN: Chromium描画失敗・通常取得は空殻。tried: fetch, ua-curl, hints(alt_urls, chromium)"
  },
  {
   "name": "UNEP FI – Events",
@@ -50,7 +51,7 @@
   "name": "NIESR – National Institute of Economic and Social Research – Events",
   "url": "https://niesr.ac.uk/events",
   "ok": true,
-  "found": 7,
+  "found": 6,
   "note": "変化なし(差分検知によりスキップ)"
  },
  {
@@ -64,7 +65,8 @@
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 44
+  "found": 4,
+  "note": "cepr.org/events 403; hub.cepr.org のみ。found は地域確認できた4件(既知)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -111,7 +113,7 @@
   "url": "https://policyexchange.org.uk/events/",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "NET-ERR 接続断継続。tried: fetch, ua-curl, hints, search(discovery)"
  },
  {
   "name": "Grantham Research Institute (LSE) – Events",
@@ -155,7 +157,7 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 25
+  "found": 24
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -176,7 +178,7 @@
   "url": "https://www.jbs.cam.ac.uk/events/",
   "ok": false,
   "found": 0,
-  "error": "キャッシュにイベント一覧なし(ナビ・記事のみ)。tried: fetch, hints"
+  "error": "キャッシュにイベント一覧なし(フィルタUIのみ)。tried: fetch, hints"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -202,7 +204,7 @@
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 31
+  "found": 26
  },
  {
   "name": "Warwick Business School – Events",
@@ -301,7 +303,7 @@
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
-  "found": 6
+  "found": 0
  },
  {
   "name": "JETRO London – Events",
@@ -349,7 +351,7 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 8
+  "found": 1
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
@@ -367,8 +369,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 20,
-  "note": "候補約20件中2件を新規採用。他は既知または未確認"
+  "found": 14,
+  "note": "候補約30件確認、新規採用1件(Innovate Finance Global Summit 2027)。他は既知か地域外"
  },
  {
   "name": "手動取込",
