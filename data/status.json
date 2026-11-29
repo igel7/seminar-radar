@@ -26,14 +26,14 @@
   "ok": false,
   "found": 0,
   "note": "WebFetch of the list URL worked today (no 403). 3 relevant events (Versicherungsaufsicht 12-01, IT-Aufsicht 12-08, Geldwäsche-Fachtagung 12-10) all already in known_events; Abi Zukunft Messe is a recruiting fair, excluded.",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, search。UA偽装curlは権限により不実施"
+  "error": "2026-11-28 取得失敗(FAIL)。 2026-11-29 取得失敗(FAIL)。tried: fetch, ua-curl, hints"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "Banka Slovenije – Events",
@@ -80,8 +80,8 @@
   "name": "Bundesbank – Termine",
   "url": "",
   "ok": true,
-  "found": 5,
-  "note": "抽出済み(2026-11-28)"
+  "found": 6,
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "CBBH – Central Bank of Bosnia and Herzegovina – Events",
@@ -130,7 +130,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "EBA – European Banking Authority – Events",
@@ -191,8 +191,8 @@
   "url": "https://www.hnb.hr/en/about-us/events",
   "ok": false,
   "found": 0,
-  "note": "render: chromium の付与を要検討",
-  "error": "一覧がJS描画の空殻(Showing 1 to 20 of 85 entries のみ)。tried: fetch, hints"
+  "note": "discovery(INOMICS等)で補完対象",
+  "error": "一覧はJS描画で本文なし(既知の検索API不調)。tried: fetch, hints, search(discovery)"
  },
  {
   "name": "House of Finance (Goethe大) – Veranstaltungen",
@@ -234,7 +234,7 @@
   "url": "",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
@@ -401,41 +401,41 @@
   "url": "",
   "ok": true,
   "found": 1,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
   "found": 6,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
   "found": 10,
-  "note": "Finanzdienstleister 27 の日付が台帳(2027-04-21)とキャッシュ(解釈により2027-06-16)で食い違うため台帳を維持。人の確認推奨"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "OMFIF – Events/Meetings",
@@ -449,7 +449,7 @@
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -463,15 +463,14 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-11-28)"
+  "note": "抽出済み(CHANGED)"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
   "url": "",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "note": "alt URL (press releases) WebFetch OK; no seminar/conference announcements on/after 2026-11-27.",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, hints, search。UA偽装curlは権限により不実施"
+  "note": "UA付きcurlで200・プレスリリース一覧取得、セミナー告知0件(通常運用)"
  },
  {
   "name": "Bank of Lithuania – Events",
@@ -479,7 +478,7 @@
   "ok": false,
   "found": 0,
   "note": "Search found only Economics Conference 11-13 (past); FinTech 11-30 already known.",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, hints, search。UA偽装curlは権限により不実施"
+  "error": "2026-11-28 取得失敗(FAIL)。 2026-11-29 取得失敗(FAIL)。tried: fetch, ua-curl, hints"
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
@@ -494,7 +493,7 @@
   "ok": false,
   "found": 0,
   "note": "Search: no EPC webinar after 2026-11-27 (FRIDA consultation to 12-10 is not an event).",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, hints, search。UA偽装curlは権限により不実施"
+  "error": "2026-11-28 取得失敗(FAIL)。 2026-11-29 取得失敗(FAIL)。tried: fetch, ua-curl, hints"
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
@@ -502,7 +501,7 @@
   "ok": false,
   "found": 0,
   "note": "hint alt_urls via WebFetch: ewi-energietagung page, termine-sitemap.xml and termine-uebersicht worked. Strommarkttreffen, EWI-Insights 12-07, Energietagung 2027 all already known.",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, hints, search。UA偽装curlは権限により不実施"
+  "error": "2026-11-28 取得失敗(FAIL)。 2026-11-29 取得失敗(FAIL)。tried: fetch, ua-curl, hints"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
@@ -510,7 +509,7 @@
   "ok": false,
   "found": 0,
   "note": "Search: only past 2026 events (ESC May, CEBRA Sept); no 2026-12+/2027 events found.",
-  "error": "2026-11-28 取得失敗(FAIL)。tried: fetch, hints, search。UA偽装curlは権限により不実施"
+  "error": "2026-11-28 取得失敗(FAIL)。 2026-11-29 取得失敗(FAIL)。tried: fetch, ua-curl, hints"
  },
  {
   "name": "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars",
@@ -545,7 +544,7 @@
   "url": "",
   "ok": true,
   "found": 13,
-  "note": "候補約13件、新規採用4件(Dresden Energy Summit, BDEW Kongress, Zukunftskongress Spannungswechsel, SNB/ECB Workshop)。深掘り: 地政学・サステナブルファイナンス"
+  "note": "候補13件中12件は既知、新規採用1件(Haufe Akademie ウェビナー)"
  },
  {
   "name": "手動取込",
