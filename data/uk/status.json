@@ -16,10 +16,9 @@
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": false,
+  "ok": true,
   "found": 3,
-  "note": "2026-11-27 抽出",
-  "error": "FAIL-THIN: Chromium描画失敗・通常取得は空殻。tried: fetch, ua-curl, hints(alt_urls, chromium)"
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "UNEP FI – Events",
@@ -45,7 +44,8 @@
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -59,14 +59,14 @@
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 4,
-  "note": "cepr.org/events 403; hub.cepr.org のみ。found は地域確認できた4件(既知)"
+  "found": 30,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -79,41 +79,43 @@
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "Policy Exchange – Events",
   "url": "https://policyexchange.org.uk/events/",
   "ok": false,
   "found": 0,
-  "error": "NET-ERR 接続断継続。tried: fetch, ua-curl, hints, search(discovery)"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "Grantham Research Institute (LSE) – Events",
@@ -125,13 +127,15 @@
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 12
+  "found": 10,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -157,14 +161,15 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 24
+  "found": 25,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -178,7 +183,7 @@
   "url": "https://www.jbs.cam.ac.uk/events/",
   "ok": false,
   "found": 0,
-  "error": "キャッシュにイベント一覧なし(フィルタUIのみ)。tried: fetch, hints"
+  "error": "キャッシュにフィルタUIのみでイベント一覧なし(動的描画の疑い)。tried: fetch, ua-curl, chromium(fetch_all), hints"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -198,13 +203,15 @@
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 26
+  "found": 31,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -218,14 +225,14 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403/接続不可(ボット対策)。tried: fetch, hints, search(discovery)。UA付きcurlは実行環境の権限拒否で未実施"
+  "error": "403/接続断。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
   "url": "https://mmf.ac.uk/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "IEA – Institute of Economic Affairs – Upcoming events",
@@ -237,7 +244,8 @@
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -297,13 +305,15 @@
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "JETRO London – Events",
@@ -331,14 +341,14 @@
   "url": "https://www.riksbank.se/en-gb/press-and-published/conferences/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Norges Bank – Research conferences",
   "url": "https://www.norges-bank.no/en/topics/Research/Conferences/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Danmarks Nationalbank – Research events",
@@ -351,13 +361,15 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今日の抽出(キャッシュ)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
@@ -369,8 +381,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 14,
-  "note": "候補約30件確認、新規採用1件(Innovate Finance Global Summit 2027)。他は既知か地域外"
+  "found": 31,
+  "note": "新規採用6件(候補約31件・既知13)"
  },
  {
   "name": "手動取込",
