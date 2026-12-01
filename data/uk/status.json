@@ -60,7 +60,7 @@
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(rss.xml は 200 だが項目1件でイベント無し)"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
@@ -95,28 +95,28 @@
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み)"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で2027分なし tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403。site:検索で2027分なし tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み)"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み)"
  },
  {
   "name": "Policy Exchange – Events",
   "url": "https://policyexchange.org.uk/events/",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "error": "空ページ tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "リトライで回復: Chromium で /all-events を描画(/events/ は WordPress の致命的エラー表示)。掲載は開催済みのみで今後分なし"
  },
  {
   "name": "Grantham Research Institute (LSE) – Events",
@@ -170,7 +170,7 @@
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み)"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -226,7 +226,7 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(検索で2027-02-02討論会を確認も会場不明) tried: fetch, ua-curl, hints, alt-paths, search"
+  "error": "403(検索で2027-02-02討論会を確認も会場不明) tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み)"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
@@ -292,9 +292,9 @@
  {
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
-  "ok": false,
-  "found": 0,
-  "error": "404 tried: fetch, ua-curl, hints, alt-paths, search"
+  "ok": true,
+  "found": 3,
+  "error": "リトライで回復: 通常取得(12/01 日次の 404 は一過性。一覧 200・今後分の 2027 会議は台帳と一致、新規なし)"
  },
  {
   "name": "ISDA – Events",

@@ -309,28 +309,33 @@
  },
  "IFS – Institute for Fiscal Studies – Events": {
   "method": "search",
-  "note": "2026-10-20 再挑戦: sitemap/RSS/wp-json/サブページ/Chromium/WebFetch すべて Cloudflare 403。検索で見つかる今後の案件は有料研修コースのみ。 2026-11-04 リトライ: 403継続。検索で2027年は学生向け Public Economics Day(1/8)のみ。"
+  "note": "2026-10-20 再挑戦: sitemap/RSS/wp-json/サブページ/Chromium/WebFetch すべて Cloudflare 403。検索で見つかる今後の案件は有料研修コースのみ。 2026-11-04 リトライ: 403継続。検索で2027年は学生向け Public Economics Day(1/8)のみ。 2026-12-01 再挑戦: rss.xml だけ 200 だが項目1件(ニュース)でイベント無し。sitemap/feed/Chromium は 403。"
  },
  "Chatham House – Events": {
   "method": "search",
-  "note": "2026-10-22: all direct routes Cloudflare-blocked; searching the event title (e.g. 'Chatham House Iraq Initiative Conference 2026 date') returns the official event page snippet with date/time - title-specific queries work better than site: queries. 2026-11-04 リトライ: 直接403継続。'Chatham House <event name> 2027' 型の検索で公式ページのスニペット(日付・時刻・hybrid)が取れる。1月2件・3月2件を回収。",
+  "note": "2026-10-22: all direct routes Cloudflare-blocked; searching the event title (e.g. 'Chatham House Iraq Initiative Conference 2026 date') returns the official event page snippet with date/time - title-specific queries work better than site: queries. 2026-11-04 リトライ: 直接403継続。'Chatham House <event name> 2027' 型の検索で公式ページのスニペット(日付・時刻・hybrid)が取れる。1月2件・3月2件を回収。 2026-12-01 再挑戦: fetch/Chromium/sitemap/RSS すべて 403。search で出る今後分は台帳済みのみ。",
   "last_ok": "2026-11-04"
  },
  "IISS – International Institute for Strategic Studies – Events": {
   "method": "search",
-  "note": "2026-10-20 再挑戦: 一覧・sitemap・RSS・詳細ページとも Cloudflare。検索では域外(Manama・Prague)のみ。 2026-11-04 リトライ: 403継続。検索で2027年日程なし。"
+  "note": "2026-10-20 再挑戦: 一覧・sitemap・RSS・詳細ページとも Cloudflare。検索では域外(Manama・Prague)のみ。 2026-11-04 リトライ: 403継続。検索で2027年日程なし。 2026-12-01 再挑戦: fetch/Chromium/sitemap/RSS すべて 403。search で出る今後分は台帳済みのみ。"
  },
  "Policy Exchange – Events": {
   "method": "search",
-  "note": "2026-10-20 再挑戦: HTTPS は HTTP/2・1.1 とも接続断、HTTP は sgcaptcha のボット認証、Chromium も不可。検索は過去イベントのみ。 2026-11-04 リトライ: 接続断継続。検索で2027年なし。"
+  "note": "2026-10-20 再挑戦: HTTPS は HTTP/2・1.1 とも接続断、HTTP は sgcaptcha のボット認証、Chromium も不可。検索は過去イベントのみ。 2026-11-04 リトライ: 接続断継続。検索で2027年なし。 2026-12-01 再挑戦: curl は接続断のまま。Chromium 描画なら /all-events が読める(/events/ は WordPress の致命的エラー表示で中身なし)。掲載は \"Recent Events\" と過去の党大会のみで、今後分は開催直前にしか載らない模様。",
+  "render": "chromium",
+  "alt_urls": [
+   "https://policyexchange.org.uk/all-events"
+  ],
+  "last_ok": "2026-12-01"
  },
  "Oxford – Saïd Business School – Events": {
   "method": "search",
-  "note": "2026-10-20 再挑戦: sitemap/RSS/Chromium すべて Cloudflare。OxTalks 後継の events.ox.ac.uk は CloudFront 403。 2026-11-04 リトライ: 403継続。検索で2027年1-2月なし。"
+  "note": "2026-10-20 再挑戦: sitemap/RSS/Chromium すべて Cloudflare。OxTalks 後継の events.ox.ac.uk は CloudFront 403。 2026-11-04 リトライ: 403継続。検索で2027年1-2月なし。 2026-12-01 再挑戦: fetch/Chromium/sitemap/RSS すべて 403。search で出る今後分は台帳済みのみ。"
  },
  "Bayes Business School – Events": {
   "method": "search",
-  "note": "2026-10-20 再挑戦: Cloudflare(Chromium も不可)。実際の一覧は /news-and-events/events。 2026-11-04 リトライ: 403継続。検索で2027年なし。"
+  "note": "2026-10-20 再挑戦: Cloudflare(Chromium も不可)。実際の一覧は /news-and-events/events。 2026-11-04 リトライ: 403継続。検索で2027年なし。 2026-12-01 再挑戦: fetch/Chromium/sitemap/RSS すべて 403。search で出る今後分は台帳済みのみ。"
  },
  "Bank of England – Upcoming external events involving Bank staff": {
   "no_detail_pages": true,
@@ -380,7 +385,7 @@
  },
  "RUSI – Royal United Services Institute – Events": {
   "method": "search",
-  "note": "2026-11-04 リトライ: 403継続。検索で2027年日程なし。"
+  "note": "2026-11-04 リトライ: 403継続。検索で2027年日程なし。 2026-12-01 再挑戦: fetch/Chromium/sitemap/RSS すべて 403。search で出る今後分は台帳済みのみ。"
  },
  "Frankfurt School – Centre for Central Banking (CCB) – Events": {
   "method": "ua-curl",
@@ -413,5 +418,10 @@
   "render": "chromium",
   "last_ok": "2026-11-27",
   "note": "2026-11-27: 定点追加時の検証。ua-curl は 403。headless Chromium(--wait 6000)で今後のイベント(日時・会場付き)と過去分の一覧が描画できた。"
+ },
+ "ICMA – International Capital Market Association – Events": {
+  "method": "fetch",
+  "last_ok": "2026-12-01",
+  "note": "2026-12-01 再挑戦: /events/ は通常取得で 200(日次の 404 は一過性)。一覧は月別カレンダーで、個別ページに Date/Time/Venue と登壇者が静的に載る。"
  }
 }
