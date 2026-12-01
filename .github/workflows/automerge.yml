@@ -76,7 +76,7 @@ jobs:
       - name: Data update — take changed data/ files only and regenerate docs/
         run: |
           git fetch origin "${GITHUB_REF_NAME}"
-          git diff --no-renames --name-status "origin/main...origin/${GITHUB_REF_NAME}" -- data/ \
+          git diff --no-renames --name-status "origin/main...origin/${GITHUB_REF_NAME}" -- data/ INBOX.md INBOX_UK.md \
             | while IFS=$'\t' read -r st path; do
                 case "$st" in
                   D) git rm -q -- "$path" || true ;;
@@ -85,7 +85,7 @@ jobs:
               done
           python3 scripts/ingest.py --maintenance
           python3 scripts/ingest.py --maintenance --profile uk
-          git add data/ docs/
+          git add data/ docs/ INBOX.md INBOX_UK.md
           git diff --cached --quiet || git commit -m "daily update (from ${GITHUB_REF_NAME})"
           git push origin main
       - name: Delete agent branch
