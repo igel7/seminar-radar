@@ -21,3 +21,89 @@
 - 開催日が確認できないものは取り込まれない(日付を捏造しない方針のため)
 
 --- ここから下に貼り付け ---
+https://www.iiss.org/events/
+
+Sign In
+Membership
+
+Facts. Analysis. Influence.
+
+
+About usContact Us
+Research
+Data & Analysis
+Publications
+Events & Dialogues
+Our People
+Services
+Middle East
+close
+Events
+
+IISS
+Events
+As the organiser of some of the world’s most prestigious security summits, as well as numerous conferences, workshops and discussion meetings, the IISS enjoys unrivalled convening power.
+
+We offer a diverse programme of in-person, online and hybrid events, in order to share our research and expertise with a truly global audience.
+
+
+ Global Security and Innovation Summit
+Global Security and Innovation Summit 2026
+Hamburg
+9th December 2026 - 10th December 2026
+
+ Event
+The Derisking Race: China, America and the Fragmentation of the Global Economy - discussion meeting
+United Kingdom
+9th December 2026
+
+ Event
+The Armed Conflict Survey 2026 Launch
+United Kingdom
+15th December 2026
+
+ Stockholm Civil Defence Forum
+IISS Stockholm Civil Defence Forum
+Sweden
+21st April 2027 - 22nd April 2027
+
+ Shangri-La Dialogue
+IISS Shangri-La Dialogue 2027
+Singapore
+28th May 2027 - 30th May 2027
+Previous Events
+IISS Shangri-La Dialogue 2025: Highlights
+ Shangri-La Dialogue
+President of the French Republic Emmanuel Macron delivers the Keynote Address
+30th May 2025
+ Shangri-La Dialogue
+United States’ New Ambitions for Indo-Pacific Security
+31st May 2025
+ Shangri-La Dialogue
+Special Address by Dato’ Seri Anwar Bin Ibrahim, Prime Minister of Malaysia
+31st May 2025
+IISS Manama Dialogue 2025: Plenaries Recordings & Transcripts
+Stay up to date with the IISS
+Receive the latest news and analysis from the IISS by signing up to our fortnightly email newsletter.
+
+
+Sign Up
+
+Careers
+Contact Us
+Press
+Bahrain
+Berlin
+London
+Singapore
+Washington
+Accessibility
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Follow Us
+xyoutubelinkedinfacebookflickrinstagramsoundcloud
+Company 615259. Registered Charity 206504.© IISS 2026
+
+
+
