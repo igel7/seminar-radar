@@ -250,6 +250,20 @@ sources:
     category: tt
     verified: true   # 2026-07: /events はJS描画のため今後イベント一覧の静的ページに変更
 
+  # --- 追加: バルト三国のシンクタンク・業界団体(2026-12-02 予備調査で選定。ドイツモード) ---
+  - name: "LIIA – Latvian Institute of International Affairs (Riga) – Events"
+    url: "https://www.liia.lv/en/events"
+    category: tt
+    verified: true   # 2026-12-02: 静的HTMLに日付付き題名。Riga Security Forum 等。地政学・経済安全保障
+  - name: "ICDS – International Centre for Defence and Security (Tallinn) – Events"
+    url: "https://icds.ee/en/category/events/"
+    category: tt
+    verified: true   # 2026-12-02: 静的HTML。Lennart Meri Conference(lmc.icds.ee、毎年5月)の告知もここで拾う
+  - name: "Infobalt – Lithuanian ICT association (Vilnius) – Events"
+    url: "https://www.infobalt.lt/en/events/"
+    category: other
+    verified: true   # 2026-12-02: schema.org Event 付き静的HTML。AI・デジタル政策・フィンテック系の業界会議のみ収載(研修・会員向け懇親は除外)
+
   # --- 追加: 東欧・バルカン・バルトの中央銀行 ---
   - name: "Eesti Pank (エストニア) – Events"
     url: "https://www.eestipank.ee/en/events"
@@ -802,6 +816,7 @@ discovery_topics:
   - "金融規制・金融市場に関する会議。例: banking regulation conference Frankfurt, financial stability conference Germany, Bankenaufsicht Symposium"
   - "省庁・規制当局・業界団体・メディア主催の単発イベント(サミット、年次会議、パネル討論)。例: BMF BMWK Konferenz, Bankenverband Veranstaltung, finance summit Germany 2026"
   - "中東欧・バルカン・バルトの中央銀行の研究セミナー・年次会議(例: NBR BEARS seminar, Eesti Pank research seminar, Banka Slovenije seminar, CBBH research seminar, National Bank of Serbia seminar, central bank research conference CEE)"
+  - "バルト三国の経済・金融・安全保障の会議(例: Riga Conference, Lennart Meri Conference Tallinn, Riga Security Forum, Baltic Capital Markets Conference, Baltic Digital Euro Conference, Baltic Economic Conference, SSE Riga conference, Vilnius University economics conference, Tallinn fintech conference)。開催地がタリン・リガ・ビリニュスのものを収載"
   - "クロアチア中銀(HNB)の旗艦会議。HNB の一覧ページはサイト側の検索 API 不調で読めないため(2026-10-22 確認)、INOMICS 等の外部掲載から拾う(例: site:inomics.com Dubrovnik Economic Conference, site:inomics.com Young Economists' Seminar HNB, Dubrovnik Economic Conference 2027 call for papers, site:hnb.hr/documents call-for-papers)。毎年5月末〜6月中旬のドブロヴニク開催・importance 3。call for papers 段階でも開催日が明記されていれば収載する"
   - "オランダの中央銀行・シンクタンク・大学の会議やセミナー(例: DNB conference, Clingendael event, Netspar event, Sustainable Finance Lab, SUERF Amsterdam, Amsterdam economics conference, CPB lecture)。Clingendael は定点にあるがボット対策で取得できないことが多く、検索で補う。2026-11-27 追加"
   - "中東欧の大型政策・安全保障・経済フォーラム(例: Economic Forum Karpacz, Bled Strategic Forum, Warsaw Security Forum, GLOBSEC, IISS Prague Defence Summit, MSPO defence exhibition)。防衛・地経学はテーマ②・④に直結"
