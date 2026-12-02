@@ -79,9 +79,9 @@
  "https://my.rusi.org/events/from-coordination-to-collective-power-uk-eu-sanctions-cooperation.html": {
   "event_id": "dc9bee8bada4bbc9",
   "http": 403,
-  "last": "2026-11-18",
+  "last": "2026-12-02",
   "result": "FAIL-BLOCKED",
-  "tries": 2
+  "tries": 3
  },
  "https://my.rusi.org/events/rusi-military-technology-conference-2026.html": {
   "event_id": "ccf2d69738432fa9",
@@ -110,6 +110,13 @@
   "last": "2026-11-09",
   "result": "FAIL-BLOCKED",
   "tries": 2
+ },
+ "https://my.rusi.org/events/uk-cyber-effects-network-conference-2027.html": {
+  "event_id": "e311242be69d6716",
+  "http": 403,
+  "last": "2026-12-02",
+  "result": "FAIL-BLOCKED",
+  "tries": 1
  },
  "https://my.rusi.org/events/webinar-the-abuse-of-social-media-for-terrorist-financing.html": {
   "event_id": "751e6b18066056b5",
@@ -413,11 +420,11 @@
   "tries": 2
  },
  "https://www.chathamhouse.org/events/upcoming": {
-  "event_id": "f4147adba9442f91",
-  "http": 200,
-  "last": "2026-10-27",
-  "result": "ok",
-  "tries": 3
+  "event_id": "d058ac224f447136",
+  "http": 403,
+  "last": "2026-12-02",
+  "result": "FAIL-BLOCKED",
+  "tries": 7
  },
  "https://www.esri.ie/events/19th-irish-economics-psychology-and-policy-conference": {
   "event_id": "9dfcf1249f6e8347",
@@ -524,6 +531,13 @@
   "result": "ok",
   "tries": 1
  },
+ "https://www.instituteforgovernment.org.uk/event/government-2027": {
+  "event_id": "a340f4c7055e5419",
+  "http": 200,
+  "last": "2026-12-02",
+  "result": "ok",
+  "tries": 1
+ },
  "https://www.instituteforgovernment.org.uk/event/preventative-public-spending": {
   "event_id": "13f088049463743e",
   "http": 200,
@@ -535,6 +549,13 @@
   "event_id": "34ef2981a23edcee",
   "http": 200,
   "last": "2026-11-05",
+  "result": "ok",
+  "tries": 1
+ },
+ "https://www.isda.org/event/london/isda-annual-legal-forum-2027-01-27": {
+  "event_id": "894a70445f8fdae1",
+  "http": 200,
+  "last": "2026-12-02",
   "result": "ok",
   "tries": 1
  },
