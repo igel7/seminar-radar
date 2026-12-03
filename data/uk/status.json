@@ -18,36 +18,35 @@
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 3,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "UNEP FI – Events",
   "url": "https://www.unepfi.org/events/",
   "ok": true,
   "found": 3,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Bank of England – Events",
   "url": "https://www.bankofengland.co.uk/news/events",
-  "ok": false,
-  "found": 0,
-  "note": "抽出済み(2026-12-01)",
-  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium"
+  "ok": true,
+  "found": 4,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
-  "found": 3,
-  "note": "抽出済み(2026-12-02)"
+  "found": 2,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -61,14 +60,14 @@
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(rss.xml は 200 だが項目1件でイベント無し) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(rss.xml は 200 だが項目1件でイベント無し) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 10,
-  "note": "抽出済み(2026-12-02)"
+  "found": 38,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -82,35 +81,35 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403。site:検索で既知イベントのみ確認 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403。site:検索で2027分なし tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403。site:検索で2027分なし tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "Policy Exchange – Events",
@@ -124,21 +123,21 @@
   "url": "https://www.lse.ac.uk/granthaminstitute/events/",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 2,
-  "note": "抽出済み(2026-12-02)"
+  "found": 12,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -152,43 +151,42 @@
   "url": "https://www.fmg.ac.uk/events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "LSE – Systemic Risk Centre (SRC) – Events",
   "url": "https://www.systemicrisk.ac.uk/events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 24,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 25,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403 tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "Oxford Martin School – Events",
   "url": "https://www.oxfordmartin.ox.ac.uk/events",
   "ok": true,
-  "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Cambridge Judge Business School – Events",
   "url": "https://www.jbs.cam.ac.uk/events/",
   "ok": false,
   "found": 0,
-  "note": "キャッシュに一覧なし(フィルタ語のみ)",
-  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium"
+  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium | 2026-12-03 同状態"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -208,30 +206,30 @@
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
-  "ok": true,
+  "ok": false,
   "found": 31,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-02)",
+  "error": " | 2026-12-03 NET-ERR tried: fetch, ua-curl, hints"
  },
  {
   "name": "Warwick Business School – Events",
   "url": "https://www.wbs.ac.uk/events/",
   "ok": false,
   "found": 0,
-  "note": "キャッシュに一覧なし(JS殻の疑い)。前回も0件",
-  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium"
+  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium | 2026-12-03 同状態"
  },
  {
   "name": "Bayes Business School – Events",
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(検索で2027-02-02討論会を確認も会場不明) tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints"
+  "error": "403(検索で2027-02-02討論会を確認も会場不明) tried: fetch, ua-curl, hints, alt-paths, search tried(retry 12/01): fetch, chromium, rss/sitemap/feed, search(Cloudflare 403 は Chromium でも不可。検索で見つかる今後分は全て台帳済み) | 2026-12-02 403継続 tried: fetch, ua-curl, hints | 2026-12-03 403継続 tried: fetch, ua-curl, hints"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
@@ -252,36 +250,35 @@
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": false,
   "found": 0,
-  "note": "抽出済み(2026-12-01)",
-  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium"
+  "error": "一覧がJS描画前の空殻(Chromium描画でも取得できず) tried: fetch, ua-curl, hints, chromium | 2026-12-03 同状態"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
   "url": "https://www.centralbank.ie/events/upcoming-events",
   "ok": true,
-  "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 3,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "ESRI – Economic and Social Research Institute (Dublin) – Events",
   "url": "https://www.esri.ie/events",
   "ok": true,
-  "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 5,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Trinity College Dublin – Economics seminar series",
   "url": "https://www.tcd.ie/economics/research/seminar-series/",
   "ok": true,
-  "found": 14,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 13,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "TheCityUK – Events",
@@ -301,29 +298,29 @@
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
-  "found": 3,
-  "note": "抽出済み(2026-12-02)"
+  "found": 2,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "ISDA – Events",
   "url": "https://www.isda.org/events/",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
   "ok": true,
-  "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "found": 2,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "JETRO London – Events",
@@ -343,8 +340,8 @@
   "name": "CBBC – China-Britain Business Council – Events",
   "url": "https://www.cbbc.org/events",
   "ok": true,
-  "found": 1,
-  "note": "抽出済み(2026-12-02)"
+  "found": 5,
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Sveriges Riksbank – Conferences",
@@ -372,28 +369,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 1,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-02)"
+  "note": "抽出済み(2026-12-03)"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 12,
-  "note": "候補約12件はすべて既知、新規採用0件(13クエリ)"
+  "found": 10,
+  "note": "2026-12-03 候補約10件・既知3件・新規採用2件(SCLは有料業界会議のため除外)"
  },
  {
   "name": "手動取込",

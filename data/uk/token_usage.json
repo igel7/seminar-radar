@@ -1274,5 +1274,34 @@
     "turns": 59
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "agent": "claude",
+  "recorded_at": "2026-12-03T06:49:27+01:00",
+  "partial": true,
+  "session_id": "0103914c-c3e9-55e1-8ae7-a364bd23d625",
+  "turns": 62,
+  "sidechain_turns": 0,
+  "input_tokens": 161,
+  "cache_creation_tokens": 171304,
+  "cache_read_tokens": 6140223,
+  "output_tokens": 66208,
+  "total_input_tokens": 6311688,
+  "total_tokens": 6377896,
+  "avg_context_tokens": 101801,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "first_message_at": "2026-12-03T05:45:35.081Z",
+  "last_message_at": "2026-12-03T05:49:26.878Z",
+  "models": {
+   "claude-sonnet-5-5": {
+    "input_tokens": 161,
+    "cache_creation_tokens": 171304,
+    "cache_read_tokens": 6140223,
+    "output_tokens": 66208,
+    "turns": 62
+   }
+  }
  }
 ]
