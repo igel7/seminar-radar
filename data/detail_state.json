@@ -9,9 +9,9 @@
  "https://aces.uva.nl/event/2026/12/european-society-after-commission-v-hungary": {
   "event_id": "ecb158af2b012e5a",
   "http": 200,
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "result": "ok",
-  "tries": 1
+  "tries": 2
  },
  "https://bankenakademie.de/de/services/zahlungsverkehr-2026": {
   "event_id": "1d036f2a355a6196",
@@ -267,10 +267,10 @@
  },
  "https://tinbergen.nl/event/2026/12/11/13470/workshop-ai-and-human-behavior": {
   "event_id": "6d44affa550876e1",
-  "http": 200,
-  "last": "2026-12-03",
-  "result": "ok",
-  "tries": 1
+  "http": 404,
+  "last": "2026-12-04",
+  "result": "FAIL-HTTP",
+  "tries": 2
  },
  "https://veranstaltungen.dena.de/event.php": {
   "event_id": "db65295447acc063",
@@ -1028,6 +1028,13 @@
   "result": "ok",
   "tries": 1
  },
+ "https://www.icmagroup.org/events/icma-future-leaders-connect-in-vienna": {
+  "event_id": "df8252685b435650",
+  "http": 200,
+  "last": "2026-12-04",
+  "result": "ok",
+  "tries": 1
+ },
  "https://www.icmagroup.org/events/icma-future-leaders-credit-outlook-and-networking": {
   "event_id": "8e64550fe37a8aa8",
   "http": 200,
@@ -1269,9 +1276,9 @@
  "https://www.omfif.org/meetings/cop31-in-review-the-path-forward-without-consensus": {
   "event_id": "2e25c004136b750e",
   "http": 200,
-  "last": "2026-11-27",
+  "last": "2026-12-04",
   "result": "ok",
-  "tries": 1
+  "tries": 2
  },
  "https://www.omfif.org/meetings/democrats-midterm-victory-and-the-future-of-us-sustainable-finance": {
   "event_id": "7c4c18d357a7b7e8",
