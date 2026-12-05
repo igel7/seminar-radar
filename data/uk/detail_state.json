@@ -125,6 +125,13 @@
   "result": "ok",
   "tries": 1
  },
+ "https://netzerocompare.com/events/envecon-2027": {
+  "event_id": "216e21150fec4112",
+  "http": 403,
+  "last": "2026-12-05",
+  "result": "FAIL-BLOCKED",
+  "tries": 1
+ },
  "https://netzerocompare.com/events/nature-finance-uk-conference-2026": {
   "event_id": "5525de4461c0fc2e",
   "http": 403,
@@ -982,9 +989,9 @@
  "https://www.unepfi.org/industries/banking/financing-a-resilient-future-examining-how-banks-can-advance-adaptation-and-resilience-finance": {
   "event_id": "771b3742642d3271",
   "http": 200,
-  "last": "2026-12-03",
+  "last": "2026-12-05",
   "result": "ok",
-  "tries": 1
+  "tries": 2
  },
  "https://www.unepfi.org/industries/banking/scaling-credible-transition-finance-launch-of-unep-fi-transition-finance-guidance-for-banks": {
   "event_id": "972f14abe6add552",
@@ -1013,6 +1020,13 @@
   "last": "2026-12-03",
   "result": "ok",
   "tries": 3
+ },
+ "https://www.unpri.org/events/nbs-pri-ecgi-public-lecture-series-jan": {
+  "event_id": "1332410fd07be01a",
+  "http": 200,
+  "last": "2026-12-05",
+  "result": "ok",
+  "tries": 1
  },
  "https://www.unpri.org/events/reporting-going-further-with-your-data": {
   "event_id": "313e52cd181a96aa",
