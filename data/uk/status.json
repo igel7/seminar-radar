@@ -16,7 +16,7 @@
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 3,
-  "note": "Chromium(fetch_page手動)で取得、全件既知"
+  "note": "Chromium描画"
  },
  {
   "name": "UNEP FI – Events",
@@ -60,7 +60,8 @@
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 20
+  "found": 3,
+  "note": "cepr.org/events は403、hub.cepr.org で取得"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -79,7 +80,8 @@
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "今後のイベントなし"
  },
  {
   "name": "Chatham House – Events",
@@ -152,7 +154,7 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 20
+  "found": 24
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -171,8 +173,9 @@
  {
   "name": "Cambridge Judge Business School – Events",
   "url": "https://www.jbs.cam.ac.uk/events/",
-  "ok": true,
-  "found": 0
+  "ok": false,
+  "found": 0,
+  "error": "一覧がJS動的読込でフィルタUIのみ(Chromium描画でも空)。tried: fetch, hints, chromium, search(discovery経由・新規なし)"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -197,7 +200,8 @@
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 30
+  "found": 26,
+  "note": "新規は抽出後に収載対象外と判断(教育セミナー・演題未定)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -230,8 +234,9 @@
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
-  "ok": true,
-  "found": 0
+  "ok": false,
+  "found": 0,
+  "error": "一覧がJS動的読込で本文に出ない(Chromium描画でも空)。tried: fetch, hints, chromium"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -314,7 +319,7 @@
   "url": "https://www.soas.ac.uk/about/whats-on",
   "ok": false,
   "found": 0,
-  "error": "キャッシュ本文がナビゲーションのみ(空殻)。tried: fetch, search(discovery経由・新規なし)"
+  "error": "Chromium描画でも経済・金融系イベントの一覧が読めない(学校向け行事のみ)。tried: fetch, ua-curl, hints, chromium, search(discovery経由・新規なし)"
  },
  {
   "name": "CBBC – China-Britain Business Council – Events",
@@ -347,27 +352,27 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 5
+  "found": 1
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
-  "found": 3
+  "found": 0,
+  "note": "統計公表のみ"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
-  "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
   "found": 14,
-  "note": "候補14件すべて既知。新規採用0件"
+  "note": "候補14件(既知11)、新規採用2件(Greenwich AI workshop・Chatham House Global Trade Conference 2027)。RUSI/IISS/Oxford Said/Bayesは日付付き新規なし"
  },
  {
   "name": "手動取込",
