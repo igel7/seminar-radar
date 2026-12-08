@@ -3,7 +3,8 @@
   "name": "SUERF – Events",
   "url": "https://www.suerf.org/events/",
   "ok": true,
-  "found": 3
+  "found": 1,
+  "note": "収載条件に合う1件(SUERF BAFFI e-lecture 2027-01-20 オンライン)は既知で変化なし。Milan・Bratislava・Luxembourg・Brussels等の現地開催は対象外"
  },
  {
   "name": "OMFIF – Events/Meetings",
@@ -16,13 +17,13 @@
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 3,
-  "note": "Chromium描画"
+  "note": "収載条件に合う3件(NBS-PRI-ECGI講義・PRI reporting webinar・PRI Investor Day 2027 London)は全て既知で変化なし。PRI in Person 2027(香港)・PE Sustainability Practicum(NY)は対象外"
  },
  {
   "name": "UNEP FI – Events",
   "url": "https://www.unepfi.org/events/",
   "ok": true,
-  "found": 8
+  "found": 5
  },
  {
   "name": "Bank of England – Events",
@@ -34,13 +35,14 @@
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
-  "found": 2
+  "found": 1
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "掲載は開催済みのみ(Annual Public Meeting 2026 は 2026-10-06 開催済み、過去のウェビナー・カンファレンス)。今後のウェビナーは webinars.fca.org.uk(キャッシュ外)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -60,7 +62,7 @@
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 3,
+  "found": 9,
   "note": "cepr.org/events は403、hub.cepr.org で取得"
  },
  {
@@ -74,7 +76,7 @@
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
-  "found": 2
+  "found": 1
  },
  {
   "name": "CER – Centre for European Reform – Events",
@@ -121,13 +123,14 @@
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "最新フィードは Blog/Briefings/Reports/Submissions/Press のみ。Events 種別の項目なし"
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 3
+  "found": 12
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -154,7 +157,7 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 24
+  "found": 23
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -173,9 +176,9 @@
  {
   "name": "Cambridge Judge Business School – Events",
   "url": "https://www.jbs.cam.ac.uk/events/",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "error": "一覧がJS動的読込でフィルタUIのみ(Chromium描画でも空)。tried: fetch, hints, chromium, search(discovery経由・新規なし)"
+  "note": "Chromium描画で一覧取得(29件中先頭10件確認)。大半が入試イベント、経済テーマ適合は不確実のため未収載(Sunstein講演 2027-01-28 は見送り)"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -194,13 +197,14 @@
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 12
+  "found": 2,
+  "note": "一覧12件のうち採用・入試・同窓会・Q&A 等は収載条件外で除外。講義候補2件は説明文がキャッシュに無くテーマ適合を判定できないため未収載: 'The enduring mystery of capital'(2027-01-20 https://www.imperial.ac.uk/events/216673/the-enduring-mystery-of-capital/)、'Dr Omar Mir's Technology Leader Speaker Series: Baroness Shields'(2027-02-04 https://www.imperial.ac.uk/events/217759/dr-omar-mirs-technology-leader-speaker-series-baroness-shields/)。詳細ページ確認の余地あり"
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 26,
+  "found": 24,
   "note": "新規は抽出後に収載対象外と判断(教育セミナー・演題未定)"
  },
  {
@@ -234,9 +238,8 @@
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
-  "ok": false,
-  "found": 0,
-  "error": "一覧がJS動的読込で本文に出ない(Chromium描画でも空)。tried: fetch, hints, chromium"
+  "ok": true,
+  "found": 0
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -263,8 +266,8 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 4,
+  "note": "収載対象の4件(AI Cyber Resilience・UK Fraud Landscape・Financial Crime's Blind Spot の各webinar、Digital Innovation Summit 2027)は既知で変化なし。研修ワークショップ・ディナー・Economic Crime Congress 2027(開催地の記載なし)は除外"
  },
  {
   "name": "TheCityUK – Events",
@@ -292,7 +295,7 @@
   "url": "https://www.isda.org/events/",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "ロンドン開催の ISDA Annual Legal Forum(2027-01-27)は既知台帳と日付・URLが一致し変化なしのため再出力せず。他は Singapore AGM・New York(対象外)。Featured events の3件のみ(一覧全体は未確認)"
  },
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
@@ -317,9 +320,9 @@
  {
   "name": "SOAS – What's on (SOAS China Institute を含む)",
   "url": "https://www.soas.ac.uk/about/whats-on",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "error": "Chromium描画でも経済・金融系イベントの一覧が読めない(学校向け行事のみ)。tried: fetch, ua-curl, hints, chromium, search(discovery経由・新規なし)"
+  "note": "Chromium描画で取得。Spotlight/一覧は入試・学校向け・就任講義のみで収載対象なし"
  },
  {
   "name": "CBBC – China-Britain Business Council – Events",
@@ -371,8 +374,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 14,
-  "note": "候補14件(既知11)、新規採用2件(Greenwich AI workshop・Chatham House Global Trade Conference 2027)。RUSI/IISS/Oxford Said/Bayesは日付付き新規なし"
+  "found": 8,
+  "note": "候補8件中新規採用1件(HSBC China Summit 2027)。他は既知または日付未確定"
  },
  {
   "name": "手動取込",
