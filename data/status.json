@@ -25,7 +25,7 @@
   "ok": false,
   "found": 0,
   "note": "2026-12-05: WebFetchで取得。今後2件(IT-Aufsicht 12/08, Geldwäsche-Fachtagung 12/10)は開催地・形式がページ上不明のため収載せず",
-  "error": "NET-ERR。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "NET-ERR。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "Bank of Albania – Events",
@@ -160,7 +160,7 @@
   "name": "ECONtribute (Bonn/Köln) – Events",
   "ok": true,
   "found": 1,
-  "note": "一覧ページの骨組みのみで本文が読めず(前回found引継ぎ)"
+  "note": "キャッシュ先頭10万字のみ(全体の約22%)。新規なし(網羅性に限界)"
  },
  {
   "name": "EIOPA (Frankfurt) – Events",
@@ -379,7 +379,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "sitemapキャッシュは先頭10万字のみ・今後の日付付きURLなし"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
@@ -454,14 +454,14 @@
   "url": "",
   "ok": false,
   "found": 0,
-  "error": "本文薄い。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "本文薄い。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "Bank of Lithuania – Events",
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "403。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "403。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
@@ -475,22 +475,21 @@
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "404。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "404。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
   "url": "https://www.ewi.uni-koeln.de/de/termine-sitemap.xml",
-  "ok": false,
-  "found": 0,
-  "note": "変化なし(差分検知によりスキップ)",
-  "error": "NET-ERR/500。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "ok": true,
+  "found": 1,
+  "note": "2026-12-08 復旧: Energietagung 2027(既知)"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "ボット対策で一覧なし。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "ボット対策で一覧なし。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars",
@@ -498,7 +497,7 @@
   "ok": false,
   "found": 0,
   "note": "2026-12-05: 復旧。キャッシュはナビのみで日程なし",
-  "error": "本文薄い。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "本文薄い。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
@@ -524,8 +523,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 8,
-  "note": "候補8件は全て既知または対象地域外。新規採用0件"
+  "found": 17,
+  "note": "候補約17件。新規採用2件(4CMFI Rotterdam・Leuphana Lüneburg)、他は既知/過去/地域外"
  },
  {
   "name": "手動取込",
@@ -586,7 +585,7 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403。2026-12-07: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
+  "error": "403。2026-12-08: FAIL。tried: fetch, hints(UA偽装curlはセッションの許可が得られず未実施)"
  },
  {
   "name": "LIIA – Latvian Institute of International Affairs (Riga) – Events",
