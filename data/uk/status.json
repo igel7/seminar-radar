@@ -10,13 +10,14 @@
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 9
+  "found": 8
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": true,
-  "found": 3
+  "ok": false,
+  "found": 0,
+  "error": "ソフト404/空殻。chromium描画も不可。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "UNEP FI – Events",
@@ -34,7 +35,7 @@
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
-  "found": 1
+  "found": 0
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
@@ -52,14 +53,14 @@
   "name": "IFS – Institute for Fiscal Studies – Events",
   "url": "https://ifs.org.uk/events",
   "ok": false,
-  "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "found": 1,
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(検索で既知1件を確認)"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 5
+  "found": 14
  },
  {
   "name": "Resolution Foundation – Events",
@@ -71,7 +72,7 @@
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
-  "found": 1
+  "found": 3
  },
  {
   "name": "CER – Centre for European Reform – Events",
@@ -83,22 +84,22 @@
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
-  "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "found": 3,
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(検索で既知3件を確認)"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "Policy Exchange – Events",
@@ -117,14 +118,13 @@
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
-  "found": 0,
-  "note": "最新フィードは Blog/Briefings/Reports/Submissions/Press のみ。Events 種別の項目なし"
+  "found": 0
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 3
+  "found": 2
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -150,14 +150,14 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 18
+  "found": 24
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -189,7 +189,7 @@
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 0
+  "found": 1
  },
  {
   "name": "Warwick – Department of Economics – Events",
@@ -208,7 +208,7 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 (bot block). tried: fetch, search(discovery経由・新規なし)"
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
@@ -220,9 +220,10 @@
  {
   "name": "IEA – Institute of Economic Affairs – Upcoming events",
   "url": "https://iea.org.uk/events-upcoming/",
-  "ok": true,
-  "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "ok": false,
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "403 (bot block)。 tried: fetch, ua-curl, hints, alt-paths, search(discovery経由)(新規なし)"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
@@ -234,15 +235,13 @@
   "name": "Central Bank of Ireland – Upcoming events",
   "url": "https://www.centralbank.ie/events/upcoming-events",
   "ok": true,
-  "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 2
  },
  {
   "name": "ESRI – Economic and Social Research Institute (Dublin) – Events",
   "url": "https://www.esri.ie/events",
   "ok": true,
-  "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 3
  },
  {
   "name": "Trinity College Dublin – Economics seminar series",
@@ -255,7 +254,7 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 1
+  "found": 4
  },
  {
   "name": "TheCityUK – Events",
@@ -360,8 +359,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 16,
-  "note": "候補16件中15件が既知、1件は小規模商用のため不採用。新規採用0件"
+  "found": 24,
+  "note": "26検索+6取得。候補約24件、新規2件(LSE trade order 2027-01-28、OMFIF Germany outlook 2027-02-23)。他は既知または対象外"
  },
  {
   "name": "手動取込",
