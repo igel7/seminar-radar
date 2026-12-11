@@ -4,21 +4,21 @@
   "url": "https://www.agora-energiewende.org/news-events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "note": "対象1件。新規1件(Bilanz des Energiejahres 2026 und Ausblick auf 2027, 2027-01-08 オンライン)。2つのagoraキャッシュは同内容として cd8e51 を使用。"
  },
  {
   "name": "BIS – Bank for International Settlements – Events",
   "url": "https://www.bis.org/ifc/events.htm",
   "ok": true,
   "found": 3,
-  "note": "IFC 関連3件(21.10.2027 会議・23.03.2027 workshop・11.07.2027 ISI 統計会議への貢献)。いずれも既知のため出力なし。ISI 項目はテーマ上は除外相当だが台帳に既存のため found のみ計上。BIS 主催は開催国不問。"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "BOFIT – Bank of Finland Institute for Emerging Economies – Events",
   "url": "",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "note": "対象1件(BOFIT seminar: Migrant Integration and Social Stability, 2027-01-12)。台帳既知かつ登壇者(Weizheng Lai)記録済みのため返却せず。会場・開催形式はページ未記載のため null。"
  },
  {
   "name": "BaFin – Veranstaltungen",
@@ -26,21 +26,21 @@
   "ok": false,
   "found": 0,
   "note": "一覧に 2026-12-10 の「8. Fachtagung zur Prävention von Geldwäsche und Terrorismusfinanzierung」(既知・変化なし。found のみ計上)。「Abi Zukunft Messe」(2027-05-22)は学校卒業生向けの進路見本市のため収載対象外。",
-  "error": "BaFin 一覧は NET-ERR。tried: fetch, ua-curl, hints, alt-paths, search(site:bafin.de、イベント一覧なし)"
+  "error": "BaFin 一覧は NET-ERR。 (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "2キャッシュとも RSS 更新情報・総裁演説・報道発表・過去のイベント一覧のみで、今後開催のセミナー/会議は掲載なし。"
  },
  {
   "name": "Banka Slovenije – Events",
   "url": "https://www.bsi.si/en/about-us/conferences-and-seminars",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Berlin School of Economics – Events",
@@ -53,35 +53,35 @@
   "url": "",
   "ok": true,
   "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "対象3件(DigiFin 2027-11-09、Digital Sustainability Summit 2027-04-29、AIDAQ 2027-09-21〜22)。すべて台帳既知のため返却なし。2026-12-10 の #SheTransformsIT は終了済み、DSEI・it-sa は見本市、日付未定の項目は除外。"
  },
  {
   "name": "Bruegel (Brussels) – Events",
   "url": "https://www.bruegel.org/events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bundesbank – Forschungskonferenzen",
   "url": "https://www.bundesbank.de/de/bundesbank/forschung/konferenzen/konferenzen-758656",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bundesbank – Forum Bundesbank (Hauptverwaltungen)",
   "url": "https://www.bundesbank.de/de/bundesbank/hauptverwaltungen-filialen/veranstaltungen",
   "ok": true,
   "found": 5,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bundesbank – Termine",
   "url": "",
   "ok": true,
   "found": 4,
-  "note": "日次抽出(2026-12-10)"
+  "note": "対象4件(Indien-Wunschpartner 2026-12-14 Hamburg、Hohe Bewertungen Finanzsystem 2026-12-17 Hannover、Meet the Bundesbank experts 2026-12-18 オンライン、Chinas Wirtschaftsmodell 2026-12-18 Düsseldorf)。すべて台帳既知・登壇者も記録済みのため返却なし。除外: Geldgeschichte(n) 展示、Monatsbericht 公表 3件、EZB-Rat Pressekonferenz。"
  },
  {
   "name": "CBBH – Central Bank of Bosnia and Herzegovina – Events",
@@ -109,35 +109,35 @@
   "url": "https://gfk-cfs.de/en/events/feed/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "CNB – Czech National Bank – Conferences, Seminars, Workshops",
   "url": "",
   "ok": true,
-  "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "upcoming 1件 (5th CESEE.net Workshop 2027, 2027-02-18) は台帳既知。セミナー欄は upcoming 無し。"
  },
  {
   "name": "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 4,
-  "note": "日次抽出(2026-12-10)"
+  "found": 3,
+  "note": "対象3件(Asa no Kai 2026-12-17、EUDI Wallet 2027-01-28、Japan meets Berlin-Brandenburg 2027-02-25)はすべて台帳既知。除外: Informal Exchange 2026-12-15、Hansakai No.8 Hamburg 2027-01-14、4. Empfang 2027-02-11 (交流・レセプション型のため)。"
  },
  {
   "name": "Deutsche Börse Group – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "対象の新規・既知イベントなし。除外: Global Funding and Financing Summit (2027-01-26〜28, Clearstream 主催)。開催地がページに無く地域判定不可のため収載せず。要確認。"
  },
  {
   "name": "EBA – European Banking Authority – Events",
   "url": "https://www.eba.europa.eu/publications-and-media/events",
   "ok": true,
   "found": 0,
-  "note": "キャッシュ1頁目の最新は 8 Dec 2026 (実行日より前)。今後の掲載なし。"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "ECB Banking Supervision (SSM) – Conferences & seminars",
@@ -158,33 +158,33 @@
   "url": "https://www.ecb.europa.eu/paym/intro/events/html/index.en.html",
   "ok": true,
   "found": 0,
-  "note": "ページの Upcoming は「There are no upcoming events.」。掲載の最新は 08/12/2026 Focus Session(実行日 2026-12-09 より前のため対象外)。過去イベントのみで収載候補なし。"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "ECONtribute (Bonn/Köln) – Events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "EIOPA (Frankfurt) – Events",
   "url": "https://www.eiopa.europa.eu/media/events_en",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 2,
+  "note": "新規1件 (Public webinar: CEG Report on the Use of Data in the Insurance Sector, 2027-01-27, online)。Sustainable Finance Conference 2027 (2027-04-28) は台帳に web検索由来で既知。"
  },
  {
   "name": "ESMA – Public Hearings",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "FNG – Forum Nachhaltige Geldanlagen (Berlin)",
-  "found": 7,
+  "found": 6,
   "ok": true,
-  "note": "Warburg Invest Webkonferenz(12/16)のみ新規。他6件は台帳既知。VergabeFeier FNG-Siegel 2027は式典のため除外"
+  "note": "Upcoming items: Warburg Invest webinar 2026-12-16, cric Fachtagung 2026-12-17, cric Blended Finance 2027-01-21, Sustainable Investor Summit 2027 in Zürich, Wien and Frankfurt (2027-02-09, 03-09, 05-04). All six are already in known_events.json, so none are returned. Startup listings are older than today and were skipped."
  },
  {
   "name": "HNB – Croatian National Bank – Conferences",
@@ -197,50 +197,50 @@
   "name": "House of Finance (Goethe大) – Veranstaltungen",
   "url": "https://www.hof.uni-frankfurt.de/aktivitaeten/veranstaltungen",
   "ok": true,
-  "found": 7,
-  "note": "日次抽出(2026-12-10)"
+  "found": 6,
+  "note": "Six in-scope items are already in the ledger under their own sources: efl (2027-01-11), IMFS webinar (2027-01-20), LawFin (2027-03-18), SAFE early-career workshop (2027-04-28), Sustainability Standards Conference (2027-05-11), LawFin PE/VC (2027-06-25). Excluded: HoF/SAFE Nature-Related Disclosure workshop (2026-12-14) because the cache gives no city or venue, so the region check cannot be made. Also excluded: the SAFE 13th Sovereign Bond Markets call for papers (2027-06-08), which is not a seminar."
  },
  {
   "name": "IMFS Frankfurt – 全ての今後のイベント",
   "url": "https://www.imfs-frankfurt.de/en/events/upcoming-events",
   "ok": true,
   "found": 2,
-  "note": "upcoming-events に今後の2件(2027-01-20 IMFS Policy Webinar、2027-03-24 The ECB and Its Watchers XXVII)。いずれも known_events.json に同内容で既収載・変化なしのため新規出力なし。IMFS Conferences / Distinguished Lectures ページは今後の日付付きイベント"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "IW Köln – Institut der deutschen Wirtschaft – Veranstaltungen",
   "url": "https://www.iwkoeln.de/institut/veranstaltungen.html",
   "ok": true,
   "found": 1,
-  "note": "今後のイベント1件(15.12.2026 オンライン回)が新規。11.05.2027 Transformationscamp は地域・テーマ不適合のため除外。過去分(11月まで)は対象外。"
+  "note": "Upcoming: Industriepolitik in der Dekarbonisierung webinar (2026-12-15), already known. Excluded: Transformationscamp 2027 (2027-05-11) because the cache gives no location and it is not clearly a seminar. Items after the 'Veranstaltungen in der Vergangenheit' header are past."
  },
  {
   "name": "IWH – Leibniz-Institut für Wirtschaftsforschung Halle – Veranstaltungen",
   "url": "https://www.iwh-halle.de/veranstaltungen/",
   "ok": true,
   "found": 5,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "IfW Kiel – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "found": 6,
+  "note": "In-scope upcoming items, all already known: Kiel Research Seminar (2026-12-15), Online-Briefing Konjunktur und Wachstum (2026-12-17), Kiel-CEPR seminars (2027-01-14, 02-04, 03-04), CEPR Applied Micro-Economic History Workshop (2027-02-25 to 02-26). Excluded without a location in the cache: Aarhus-Kiel Workshop (2026-12-17 to 12-18, invitation only), and AEDC conference (2027-01-28 to 01-29, venue not stated and the event is by invitation). Excluded as out of region or not a seminar: Osaka workshop (2027-04-01), ASP course (2027-03-18), and the Dec 7 to 10 and Dec 10 items, which are past."
  },
  {
   "name": "JDZB – 日独センター (Berlin) – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
   "url": "https://www.delorscentre.eu/en/events-at-the-jacques-delors-centre",
   "ok": true,
-  "found": 2,
-  "note": "12/10の2件は台帳既知(変化なし)。Südekum回の本文に『join us in Paris』とあり台帳の Berlin と食い違う(未変更。要確認)"
+  "found": 0,
+  "note": "Only dated upcoming item is the Spotlight on Jens Südekum (2026-12-10), which ended before 2026-12-11 and is skipped. No other dated events in the cache."
  },
  {
   "name": "MNB – Magyar Nemzeti Bank (ハンガリー) – Events",
@@ -254,7 +254,7 @@
   "url": "https://nbs.sk/en/research-at-nbs/seminars-and-conferences/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "キャッシュは先頭100,000字のみ(全169,972字)。掲載の最新は2026-11-25(終了)。Scheduled seminars/conferences 欄は空で、2026-12-11以降の予定は見当たらない。"
  },
  {
   "name": "NBU – National Bank of Ukraine – Research Events",
@@ -288,14 +288,14 @@
   "url": "https://www.rwi-essen.de/veranstaltungen",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "4ファイルを確認。RWI Research Seminar等の一覧は最新が2026-12-08(終了)で、以降の予定は無し。個別イベント欄はナビゲーションのみ。"
  },
  {
   "name": "SAFE Frankfurt – Events",
   "url": "https://safe-frankfurt.de/news-latest/events.html",
   "ok": true,
   "found": 4,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "SNB – Swiss National Bank – Events",
@@ -335,36 +335,36 @@
   "name": "UNEP FI – Events",
   "url": "https://www.unepfi.org/events/",
   "ok": true,
-  "found": 4,
-  "note": "webinar 4件(10.12.2026, 12.01.2027, 14.01.2027, 19.01.2027)はいずれも既知。地域外の Regional Roundtable(ジャカルタ・ナイロビ・メキシコシティ)と BBNJ COP1(ニューヨーク)は除外。"
+  "found": 3,
+  "note": "2027年1月の Webinar 3件(オンライン)。すべて台帳に既知のため非掲載。New York・Jakarta・Nairobi・Mexico City の回は対象外地域のため除外。"
  },
  {
   "name": "Universität Mannheim – 経済学部イベント/セミナー",
   "url": "https://www.vwl.uni-mannheim.de/en/research/research-seminars/",
   "ok": true,
   "found": 0,
-  "note": "Micro CRC TR 224 Seminar の一覧は 2026-12-08 が最終回で、今後の演題なし。研究セミナー一覧ページにも個別イベントの日付なし。"
+  "note": "Micro CRC TR 224 Seminar の HWS 2026 全回が 2026-12-08 までで終了。将来の回なし。"
  },
  {
   "name": "ZEW Mannheim – Veranstaltungen",
   "url": "https://www.zew.de/veranstaltungen",
   "ok": true,
-  "found": 10,
-  "note": "日次抽出(2026-12-10)"
+  "found": 6,
+  "note": "新規1件(2027-01-14 AI-assisted inventions)。他5件は台帳既知で登壇者も台帳と一致のため非掲載。除外: Night Science(テーマ外)、MaCCI-Jahreskonferenz 2027・2027 Public Finance Conference・DISS workshop(テーマ外または一覧にテーマ情報なし)。新規分の city/country は一覧に会場記載がなく ZEW 本拠地からの推定のため要確認。"
  },
  {
   "name": "appliedAI Institute (München) – Events",
   "url": "",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "note": "2026-12-11 Deep Dive Session(オンライン)1件。台帳既知 のため非掲載。"
  },
  {
   "name": "dfv Euro Finance Group (Frankfurt) – Executive Events",
   "url": "https://www.dfv-eurofinance.com/executive-events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "キャッシュ内に日付付きの開催予定なし。FRANKFURT meets DAVOS 2027 と HQ Trust Investors Forum 2027 は見出しのみで日付がないため除外。"
  },
  {
   "name": "ifo Institut – Veranstaltungen",
@@ -385,111 +385,113 @@
   "url": "",
   "ok": false,
   "found": 0,
-  "error": "取得は sitemap のみでカレンダー本文なし(en/Calendar.html は404)。tried: fetch, ua-curl, hints, alt-paths, search(2026分のみ・過去)"
+  "note": "キャッシュはサイトマップ(sitemap.xml)のみ(全140,989字のうち先頭100,000字)。イベント個別URLや将来日付は含まれない。",
+  "error": "キャッシュにイベント一覧なし。tried: fetch, ua-curl, hints, alt-paths"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
   "url": "https://dgap.org/de/veranstaltungen",
   "ok": false,
   "found": 0,
-  "error": "恒常ブロック(週次再確認: 2026-12-07 一覧は読めず継続)"
+  "error": "恒常ブロック(週次再確認: 2026-12-07 一覧は読めず継続) (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths"
  },
  {
   "name": "CEP – Council on Economic Policies (Zürich) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "Upcoming ページは「Updates coming up shortly」の表示のみで今後の予定なし。--37b846 は 2016〜2024 年の過去イベント一覧のみ。"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "note": "webinar/event 対象7件(About Japan 270/277/278/279/280/281、2027-01-14 エネルギー市場ウェビナー)はすべて台帳既知。ビジネスミッション・WCM・インターン等は webinar/セミナーでないため除外。"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "Both cache files read. Dec 2026 entries are board meetings, statistical releases, press items and forecast notices, none of which is a seminar. The only seminar (Nov 5 2026) is past. No new events."
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
   "found": 9,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "The seminar list shows only Nov 4 and Nov 5 2026 items, both past. The 'From Policy to Impact. Europe's Economic Future' conference has no date in the cache. No upcoming events."
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 6,
-  "note": "日次抽出(2026-12-10)"
+  "found": 5,
+  "note": "対象5件(COP31 2026-12-11、Future Growth 2027-01-18、Blockchain報告会 2027-01-26、欧州銀行レジリエンス 2027-02-04、ドイツ経済見通し 2027-02-23)は全て台帳に既存で未変更のため返さず。12-10のFOMC watchは終了済み。ロンドン開催の2件(Hong Kong 2027-03-08、Digital money summit 2027-05-18)は対象外。"
  },
  {
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
-  "found": 5,
-  "note": "日次抽出(2026-12-10)"
+  "found": 0,
+  "note": "掲載の将来行事は税法コロキウム3件(テーマ外)、ジェンダーと労働市場の講演 2026-12-16(テーマ外)、非セミナー行事のみ。"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
   "url": "https://veranstaltungen.dena.de/",
   "ok": true,
-  "found": 5,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "found": 3,
+  "note": "KEDi Webinar 2件(オンライン)と dena Kongress 2027 はいずれも台帳既知のため非掲載。Kompakttraining(研修)と SET Tech Festival/Award Ceremony は除外。12月初旬の回は開催日が過去。"
  },
  {
   "name": "フランクフルト日本法人会 – 行事・活動",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "将来の行事は 2026-12-14 ドイツ労働法セミナー(法務・テーマ外)と 2027-01-11 新年会(非セミナー)のみ。2026-12-07 の独日経済懇談会は終了済み。"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
   "url": "",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "日次抽出(2026-12-10)",
+  "error": " (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "Bank of Lithuania – Events",
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "403。tried: fetch, ua-curl, hints, alt-paths, search(2027 の掲載確認できず)"
+  "error": "403。 (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
   "url": "https://www.diw-berlin.de/de/diw_01.c.806339.de/veranstaltungen.html",
   "ok": true,
   "found": 17,
-  "note": "日次抽出(2026-12-10) 新規/更新あり"
+  "note": "対象17件はすべて台帳既知。新規なし。除外: 2026-12-11 ESEC 'Firm Responses to Workplace Sexual Harassment' (開催地・形式の記載なし。本日13:00。要確認)、2027-01-29 Feminizidmap Database Workshop (経済・金融テーマ外)、2026-12-16 SOEP CODECHECK は台帳既知のため found に計上。data/cache の --f30274 は --477cb7 と本文同一のため未読(指示どおり --477cb7 のみ使用)。"
  },
  {
   "name": "EPC – European Payments Council – Events",
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "404。tried: fetch, ua-curl, hints, alt-paths, search(今後のEPC主催イベント確認できず)"
+  "error": "404。 (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
@@ -503,28 +505,29 @@
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "403。tried: fetch, ua-curl, hints, alt-paths, search(2027 の会議確認できず)"
+  "error": "403。 (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars",
   "url": "https://www.bnr.ro/en/24077-bears",
   "ok": false,
   "found": 0,
-  "error": "キャッシュにBEARS一覧なし(ナビのみ)。tried: fetch, ua-curl, hints, alt-paths, search(日次では未実施)"
+  "note": "キャッシュにBEARSの開催一覧が無い(ナビゲーションと本文のリンクのみ)。前回と同じく該当なし。",
+  "error": "キャッシュにイベント一覧なし。tried: fetch, ua-curl, hints, alt-paths"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-10)"
+  "note": "対象2件(NBS-PRI-ECGI 2027-01-12、PRI reporting 2027-02-16)は台帳に既存で未変更のため返さず。PRI Investor Day(ロンドン)とPRI in Person(香港)は対象地域外。"
  },
  {
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 3,
-  "note": "対象地域内の3件(ICMA Future Leaders – Connect in Vienna 2026-12-17、ICMA Future Leaders - Credit outlook & networking 2027-01-20 Frankfurt、ICMA Switzerland and Liechtenstein Region Winter Event 2027 2027-01-2"
+  "note": "In-region upcoming items: Future Leaders Connect in Vienna (2026-12-17, networking, already known), Future Leaders Credit outlook & networking in Frankfurt (2027-01-20, already known), Switzerland and Liechtenstein Winter Event in Zermatt (2027-01-29 to 01-31, already known). Out of region and excluded: London, Dubai, Copenhagen, Paris, Cape Town, Beijing, Milan, Brussels. Dec 2 webinar is past."
  },
  {
   "name": "Frankfurt School – Centre for Central Banking (CCB) – Events",
@@ -537,8 +540,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 11,
-  "note": "35検索。候補11件確認、新規採用1件(European Defence Production Conference 2027, Munich)、他は既知"
+  "found": 24,
+  "note": "約26クエリ。候補は大半が既知。MSC 2027 は日付が第三者掲載のみで未確認のため不採用。新規採用0件"
  },
  {
   "name": "手動取込",
@@ -550,22 +553,22 @@
   "name": "ACES – Amsterdam Centre for European Studies (UvA) – Events",
   "url": "https://aces.uva.nl/events",
   "ok": true,
-  "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "found": 2,
+  "note": "対象2件。新規1件(Holding the Line: Europe's Reckoning... 2027-04-08, Amsterdam)。European Society after Commission v Hungary (2026-12-11) は台帳既知のため返却せず。Research Speed-Dating (2027-02-01) はテーマ不適合で除外。"
  },
  {
   "name": "CPB – Netherlands Bureau for Economic Policy Analysis – Calendar",
   "url": "https://www.cpb.nl/en/calendar",
   "ok": true,
-  "found": 5,
-  "note": "日次抽出(2026-12-10)"
+  "found": 3,
+  "note": "hybrid seminar 3件すべて台帳既知(登壇者も一致)。"
  },
  {
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
   "url": "https://www.dnb.nl/en/research/research-seminars/",
   "ok": true,
-  "found": 2,
-  "note": "3ページ(research-seminars / annual-research-conferences / other-conferences-and-workshops)を読んだ。found は今後の収載条件に合う件数: 12/10 The ECB's Green Put(既知)、12/16-17 5th XAmsterdam Macroeconomic Workshop(既知。Tinberg"
+  "found": 1,
+  "note": "5th XAmsterdam Macroeconomic Workshop (2026-12-16〜17, Amsterdam) は台帳に Tinbergen Institute 経由で既知。指示の --3b9492 のみ読了(他の DNB キャッシュ2件は未使用)。"
  },
  {
   "name": "HCSS – The Hague Centre for Strategic Studies – Events",
@@ -585,22 +588,22 @@
   "name": "Tinbergen Institute – Events (Amsterdam/Rotterdam)",
   "url": "https://tinbergen.nl/events",
   "ok": true,
-  "found": 16,
-  "note": "キャッシュは1頁目のみ(2027-02-03 まで)。除外: PhD Defense 3件 (12-10, 1-15, 1-18。学位審査は収載対象外)・登壇者と演題が両方 TBA の 2-03。新規: Tulkens 12-14 (台帳は同枠 TBA)、Köbis 1-28、Dong 1-28。変更: Andonov 12-15 (演題判明)、AI workshop (台帳 12-11 → 1-"
+  "found": 17,
+  "note": "キャッシュは一覧の1ページ目のみ(全91件のうち、2026-12-11〜2027-02-04の範囲)。対象17件のうち新規2件(2027-02-04 Semrau/Sanfey)と、台帳で演題未定だった2件の演題判明(2026-12-15 Phan、2026-12-16 Kaniel)を返し、残り13件は台帳既存で未変更のため省略。PhD defense 2件(2027-01-15/18)は収載対象外の形式、2027-02-03は演題・登壇者ともTBAのため除外。2件目以降のページは未キャッシュ。"
  },
  {
   "name": "University of Amsterdam – Amsterdam School of Economics – Events",
   "url": "https://ase.uva.nl/news--events/events",
   "ok": true,
   "found": 3,
-  "note": "SEEMS Seminar 3件すべて台帳既知(変化なし)。PhD defence(2027-01-15)は式典のため除外"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Clingendael – Netherlands Institute of International Relations – Events",
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403。tried: fetch, ua-curl, hints, alt-paths, search(2027 の掲載確認できず)"
+  "error": "403。 (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths, search(前回実施・状況変化なし)"
  },
  {
   "name": "LIIA – Latvian Institute of International Affairs (Riga) – Events",
@@ -614,13 +617,13 @@
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-10)"
+  "note": "Event list contains only dated items up to 2026-08-27, all past. No upcoming events."
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
   "url": "https://www.infobalt.lt/en/events/",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-10)"
+  "note": "変化なし(差分検知によりスキップ)"
  }
 ]
