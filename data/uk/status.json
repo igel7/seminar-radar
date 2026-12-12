@@ -16,7 +16,7 @@
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
   "ok": true,
-  "found": 3
+  "found": 4
  },
  {
   "name": "UNEP FI – Events",
@@ -46,20 +46,21 @@
   "name": "NIESR – National Institute of Economic and Social Research – Events",
   "url": "https://niesr.ac.uk/events",
   "ok": true,
-  "found": 5
+  "found": 4
  },
  {
   "name": "IFS – Institute for Fiscal Studies – Events",
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 1,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 31
+  "found": 5
  },
  {
   "name": "Resolution Foundation – Events",
@@ -84,21 +85,24 @@
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 3,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "Policy Exchange – Events",
@@ -123,7 +127,7 @@
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 3
+  "found": 12
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -149,14 +153,15 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 23
+  "found": 25
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -170,7 +175,7 @@
   "url": "https://www.jbs.cam.ac.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "Chromium描画で一覧取得(29件中先頭10件確認)。大半が入試イベント、経済テーマ適合は不確実のため未収載(Sunstein講演 2027-01-28 は見送り)"
+  "note": "一覧のイベント項目が本文に描画されず日付付きイベント確認できず(要再確認)"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -188,13 +193,13 @@
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 1
+  "found": 10
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 26
+  "found": 25
  },
  {
   "name": "Warwick Business School – Events",
@@ -207,7 +212,8 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
@@ -220,14 +226,15 @@
   "url": "https://iea.org.uk/events-upcoming/",
   "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)",
+  "note": "変化なし(差分検知によりスキップ) 2026-12-12: fetch 403、discovery 検索で補完",
   "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "Upcoming events 一覧が空(取得不完全の可能性)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -252,7 +259,7 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 4
+  "found": 2
  },
  {
   "name": "TheCityUK – Events",
@@ -289,7 +296,7 @@
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
-  "found": 0
+  "found": 5
  },
  {
   "name": "JETRO London – Events",
@@ -309,7 +316,7 @@
   "name": "CBBC – China-Britain Business Council – Events",
   "url": "https://www.cbbc.org/events",
   "ok": true,
-  "found": 3
+  "found": 2
  },
  {
   "name": "Sveriges Riksbank – Conferences",
@@ -354,8 +361,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": "候補7件(既知3、除外4)。新規採用0件=全て既知または収載条件外"
+  "found": 16,
+  "note": "候補約16件中新規2件(IEA Dublin 2027-05、TCD WS 2027-01)"
  },
  {
   "name": "手動取込",

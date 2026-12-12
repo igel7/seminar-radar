@@ -2,7 +2,7 @@
  "_readme": "fetch_all.py が管理するソース別・ページ別の内容ハッシュ台帳。手で編集しない。hash はページ本文テキスト(切り詰め前の全文)の sha256 先頭20桁。pages の last_changed は最後に変化を検知した(または定期リフレッシュで取り直した)日。",
  "SUERF – Events": {
   "url": "https://www.suerf.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.suerf.org/events/": {
     "hash": "59c51d39fc28499ef462",
@@ -16,28 +16,28 @@
  },
  "OMFIF – Events/Meetings": {
   "url": "https://www.omfif.org/meetings/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.omfif.org/meetings/": {
-    "hash": "51f75a040c4c6264fefd",
-    "chars": 13108,
+    "hash": "de772c9aa6179d03d0c1",
+    "chars": 12649,
     "http": 200,
     "cache_file": "data/uk/cache/omfif-events-meetings-e2f113--ba62f4.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "PRI – Principles for Responsible Investment – Events": {
   "url": "https://www.unpri.org/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.unpri.org/events": {
-    "hash": "45825c60f8fa8adf8783",
-    "chars": 5616,
+    "hash": "32745fb1c4b95785bb4b",
+    "chars": 5882,
     "http": 200,
     "cache_file": "data/uk/cache/pri-principles-for-responsible-investment-events-60c10d--e5760a.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    },
    "https://public.unpri.org/news-and-events/upcoming-events/all-events-and-webinars": {
     "hash": "0a407e0d14e6e70f6505",
@@ -51,7 +51,7 @@
  },
  "UNEP FI – Events": {
   "url": "https://www.unepfi.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.unepfi.org/events/": {
     "hash": "89316603779b02a45268",
@@ -61,11 +61,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Bank of England – Events": {
   "url": "https://www.bankofengland.co.uk/news/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.bankofengland.co.uk/news/events": {
     "hash": "8bb562deb567d45c1008",
@@ -79,55 +79,55 @@
  },
  "Bank of England – Upcoming external events involving Bank staff": {
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.bankofengland.co.uk/events/upcoming-events": {
-    "hash": "48751703f98cada80e1b",
-    "chars": 16674,
+    "hash": "bed99e118edc2e69634a",
+    "chars": 15625,
     "http": 200,
     "cache_file": "data/uk/cache/bank-of-england-upcoming-external-events-involving-689339--912d1e.txt",
-    "last_changed": "2026-12-10"
+    "last_changed": "2026-12-12"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "FCA – Financial Conduct Authority – Events": {
   "url": "https://www.fca.org.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.fca.org.uk/events": {
-    "hash": "6b860af07ff2e593acae",
+    "hash": "67060e6ec36d562c76a7",
     "chars": 20256,
     "http": 200,
     "cache_file": "data/uk/cache/fca-financial-conduct-authority-events-9b1357--d7acd6.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "NIESR – National Institute of Economic and Social Research – Events": {
   "url": "https://niesr.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://niesr.ac.uk/events": {
-    "hash": "90fb55e6307594eb0e4b",
-    "chars": 10053,
+    "hash": "c4957136d84be641a5b2",
+    "chars": 9176,
     "http": 200,
     "cache_file": "data/uk/cache/niesr-national-institute-of-economic-and-social-re-960fe6--b90524.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "IFS – Institute for Fiscal Studies – Events": {
   "url": "https://ifs.org.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "CEPR – Centre for Economic Policy Research – Events": {
   "url": "https://cepr.org/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://hub.cepr.org/events/upcoming-events?page=0": {
     "hash": "e4807ec15d75ff025603",
@@ -144,18 +144,18 @@
     "last_changed": "2026-12-11"
    },
    "https://hub.cepr.org/events/upcoming-events?page=2": {
-    "hash": "be668862321e0aeecbea",
-    "chars": 5767,
+    "hash": "0b7ed35077aa77bc2e81",
+    "chars": 5815,
     "http": 200,
     "cache_file": "data/uk/cache/cepr-centre-for-economic-policy-research-events-f6d970--0a1379.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    },
    "https://hub.cepr.org/events/upcoming-events?page=3": {
-    "hash": "53162e8bac384598bfb3",
-    "chars": 6437,
+    "hash": "c0d70dccb4718483841e",
+    "chars": 6518,
     "http": 200,
     "cache_file": "data/uk/cache/cepr-centre-for-economic-policy-research-events-f6d970--829d41.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    },
    "https://hub.cepr.org/events/upcoming-events?page=4": {
     "hash": "945ee129715b2500bcb9",
@@ -176,7 +176,7 @@
  },
  "Resolution Foundation – Events": {
   "url": "https://www.resolutionfoundation.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.resolutionfoundation.org/events/": {
     "hash": "5f12f136abc26366d3fe",
@@ -190,41 +190,41 @@
  },
  "Institute for Government – Events": {
   "url": "https://www.instituteforgovernment.org.uk/our-events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.instituteforgovernment.org.uk/our-events": {
-    "hash": "9e4b8b4303d65c2c6b23",
+    "hash": "7a2ee172c9850b473d7c",
     "chars": 14072,
     "http": 200,
     "cache_file": "data/uk/cache/institute-for-government-events-5d680f--2c657a.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "CER – Centre for European Reform – Events": {
   "url": "https://www.cer.eu/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.cer.eu/events": {
-    "hash": "afdacd9abf13f7ca98ba",
+    "hash": "be4b76a4a93aa6d26e01",
     "chars": 8236,
     "http": 200,
     "cache_file": "data/uk/cache/cer-centre-for-european-reform-events-4c29a2--efefb1.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Chatham House – Events": {
   "url": "https://www.chathamhouse.org/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "RUSI – Royal United Services Institute – Events": {
   "url": "https://my.rusi.org/events.html",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://my.rusi.org/events.html": {
     "hash": "385dade88efda05e6995",
@@ -238,13 +238,13 @@
  },
  "IISS – International Institute for Strategic Studies – Events": {
   "url": "https://www.iiss.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "Policy Exchange – Events": {
   "url": "https://policyexchange.org.uk/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://policyexchange.org.uk/events/": {
     "hash": "502be2f5e8167c0a87dc",
@@ -265,7 +265,7 @@
  },
  "Grantham Research Institute (LSE) – Events": {
   "url": "https://www.lse.ac.uk/granthaminstitute/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.lse.ac.uk/granthaminstitute/events/": {
     "hash": "c441b8eec40a4805f788",
@@ -275,11 +275,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "E3G – Latest (events are mixed into the news feed)": {
   "url": "https://www.e3g.org/latest/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.e3g.org/latest/": {
     "hash": "72d9f907af493a95eb9c",
@@ -289,25 +289,25 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "LSE – Public events (Search)": {
   "url": "https://www.lse.ac.uk/Events/Search-Events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.lse.ac.uk/Events/Search-Events": {
-    "hash": "4a5f71dc929785bd1df8",
+    "hash": "125514d343f8aae76786",
     "chars": 19763,
     "http": 200,
     "cache_file": "data/uk/cache/lse-public-events-search-81a4bd--4dea45.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "LSE – Centre for Macroeconomics (CFM) – Events": {
   "url": "https://www.centreformacroeconomics.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.lse.ac.uk/CFM/events-and-seminars/Upcoming-Events": {
     "hash": "1b872adc85354bd9b44a",
@@ -328,7 +328,7 @@
  },
  "LSE – Financial Markets Group (FMG) – Events": {
   "url": "https://www.fmg.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.fmg.ac.uk/events": {
     "hash": "6c2418bde35785ca9131",
@@ -338,11 +338,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "LSE – Systemic Risk Centre (SRC) – Events": {
   "url": "https://www.systemicrisk.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.systemicrisk.ac.uk/events": {
     "hash": "cd4ab2d3a75deeaeb497",
@@ -356,27 +356,27 @@
  },
  "LSE – Centre for Economic Performance (CEP) – Events": {
   "url": "https://cep.lse.ac.uk/_new/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://cep.lse.ac.uk/_new/events/": {
-    "hash": "af3dd1a61e2a76f98075",
-    "chars": 22228,
+    "hash": "1daa4ae5eb81e791d2d3",
+    "chars": 21881,
     "http": 200,
     "cache_file": "data/uk/cache/lse-centre-for-economic-performance-cep-events-6fc072--f460dc.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Oxford – Saïd Business School – Events": {
   "url": "https://www.sbs.ox.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "Oxford Martin School – Events": {
   "url": "https://www.oxfordmartin.ox.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.oxfordmartin.ox.ac.uk/events": {
     "hash": "5ed39ab95c71f8fe4209",
@@ -390,21 +390,21 @@
  },
  "Cambridge Judge Business School – Events": {
   "url": "https://www.jbs.cam.ac.uk/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.jbs.cam.ac.uk/events/": {
-    "hash": "1db99af9021e5eee26c4",
-    "chars": 28502,
+    "hash": "00fcab3943a108f8fc36",
+    "chars": 28590,
     "http": 200,
     "cache_file": "data/uk/cache/cambridge-judge-business-school-events-7b48e5--7cff48.txt",
-    "last_changed": "2026-12-08"
+    "last_changed": "2026-12-12"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "Bennett School of Public Policy (Cambridge) – Events": {
   "url": "https://www.bennettschool.cam.ac.uk/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.bennettschool.cam.ac.uk/events/": {
     "hash": "39b17b2de3f960b7f2cd",
@@ -418,7 +418,7 @@
  },
  "KCL – Qatar Centre for Global Banking & Finance – Event series": {
   "url": "https://www.kcl.ac.uk/events/series/qatar-centre-for-global-banking-finance-event-series",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.kcl.ac.uk/events/series/qatar-centre-for-global-banking-finance-event-series": {
     "hash": "d0cdae2534914696f68b",
@@ -432,35 +432,35 @@
  },
  "Imperial College Business School – Events": {
   "url": "https://www.imperial.ac.uk/business-school/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.imperial.ac.uk/business-school/events/": {
-    "hash": "1aefc1b889e1525d6d7b",
-    "chars": 22194,
+    "hash": "4dd82411b14edeb492ff",
+    "chars": 21774,
     "http": 200,
     "cache_file": "data/uk/cache/imperial-college-business-school-events-84d771--9c73fd.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Warwick – Department of Economics – Events": {
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://warwick.ac.uk/fac/soc/economics/events/": {
-    "hash": "1974fabaacdd9ede8fa7",
-    "chars": 28553,
+    "hash": "462a48a7733646f22e4b",
+    "chars": 28375,
     "http": 200,
     "cache_file": "data/uk/cache/warwick-department-of-economics-events-fc9545--8d68d2.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Warwick Business School – Events": {
   "url": "https://www.wbs.ac.uk/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.wbs.ac.uk/events/": {
     "hash": "44d3f37a527950b42caa",
@@ -474,13 +474,13 @@
  },
  "Bayes Business School – Events": {
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "MMF – Money Macro and Finance Society": {
   "url": "https://mmf.ac.uk/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://mmf.ac.uk/": {
     "hash": "8c125d7da02c3ccb016c",
@@ -490,11 +490,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "IEA – Institute of Economic Affairs – Upcoming events": {
   "url": "https://iea.org.uk/events-upcoming/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://iea.org.uk/events-upcoming/": {
     "hash": "e205c3054e840921a6c8",
@@ -508,35 +508,35 @@
  },
  "UK in a Changing Europe (UKICE) – Events": {
   "url": "https://ukandeu.ac.uk/all-events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://ukandeu.ac.uk/all-events/": {
-    "hash": "b6fcc977e29fd178035b",
+    "hash": "d35c124773e5ff443dc7",
     "chars": 3170,
     "http": 200,
     "cache_file": "data/uk/cache/uk-in-a-changing-europe-ukice-events-886fa6--665667.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Central Bank of Ireland – Upcoming events": {
   "url": "https://www.centralbank.ie/events/upcoming-events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.centralbank.ie/events/upcoming-events": {
-    "hash": "8d8386928eb045106b9a",
-    "chars": 37248,
+    "hash": "4381ca86d464982bc278",
+    "chars": 36429,
     "http": 200,
     "cache_file": "data/uk/cache/central-bank-of-ireland-upcoming-events-ee4fd8--212a68.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "ESRI – Economic and Social Research Institute (Dublin) – Events": {
   "url": "https://www.esri.ie/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.esri.ie/events": {
     "hash": "f59feb0c8861c99b1014",
@@ -550,7 +550,7 @@
  },
  "Trinity College Dublin – Economics seminar series": {
   "url": "https://www.tcd.ie/economics/research/seminar-series/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.tcd.ie/economics/research/seminar-series/": {
     "hash": "d93eaa282df559e32885",
@@ -564,7 +564,7 @@
  },
  "UK Finance – Events": {
   "url": "https://www.ukfinance.org.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.ukfinance.org.uk/events": {
     "hash": "dca656a9dd04da3fa85d",
@@ -574,18 +574,18 @@
     "last_changed": "2026-12-11"
    },
    "https://www.ukfinance.org.uk/events/events-training-schedule": {
-    "hash": "020eaf9d285a6e99c4f0",
+    "hash": "1272c484153a0c438700",
     "chars": 30589,
     "http": 200,
     "cache_file": "data/uk/cache/uk-finance-events-b32860--9f7736.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "TheCityUK – Events": {
   "url": "https://www.thecityuk.com/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.thecityuk.com/events/": {
     "hash": "58a9a0b753b2e2fbb59e",
@@ -595,11 +595,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "LSEG – London Stock Exchange Group – Events": {
   "url": "https://www.lseg.com/en/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.lseg.com/en/events": {
     "hash": "723a6a6537e1940f78be",
@@ -609,11 +609,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "ICMA – International Capital Market Association – Events": {
   "url": "https://www.icmagroup.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.icmagroup.org/events/": {
     "hash": "52acc609043623d62068",
@@ -623,11 +623,11 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "ISDA – Events": {
   "url": "https://www.isda.org/events/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.isda.org/events/": {
     "hash": "4a0c69cfec825c22c775",
@@ -641,7 +641,7 @@
  },
  "Daiwa Anglo-Japanese Foundation – Events": {
   "url": "https://dajf.org.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://dajf.org.uk/events": {
     "hash": "30c515d108327e60ddad",
@@ -651,25 +651,25 @@
     "last_changed": "2026-12-11"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Japan Society (London) – Events": {
   "url": "https://www.japansociety.org.uk/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.japansociety.org.uk/events": {
-    "hash": "29b27c5a126551a207b8",
-    "chars": 10434,
+    "hash": "9bbcc4ce411e3583edb7",
+    "chars": 11906,
     "http": 200,
     "cache_file": "data/uk/cache/japan-society-london-events-a99c3f--40694d.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "JETRO London – Events": {
   "url": "https://www.jetro.go.jp/uk/events.html",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.jetro.go.jp/uk/events.html": {
     "hash": "aeb87d7023108767e9ea",
@@ -697,7 +697,7 @@
  },
  "SOAS – What's on (SOAS China Institute を含む)": {
   "url": "https://www.soas.ac.uk/about/whats-on",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.soas.ac.uk/about/whats-on": {
     "hash": "af2a7c400ade3ad44225",
@@ -711,21 +711,21 @@
  },
  "CBBC – China-Britain Business Council – Events": {
   "url": "https://www.cbbc.org/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.cbbc.org/events": {
-    "hash": "ecb2ac4dd95e8395023b",
-    "chars": 12582,
+    "hash": "dcf5c6a171e9186d9311",
+    "chars": 13318,
     "http": 200,
     "cache_file": "data/uk/cache/cbbc-china-britain-business-council-events-bd01cc--93b8a2.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Sveriges Riksbank – Conferences": {
   "url": "https://www.riksbank.se/en-gb/press-and-published/conferences/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.riksbank.se/en-gb/press-and-published/conferences/": {
     "hash": "710ada21ce7bdc0126c8",
@@ -739,7 +739,7 @@
  },
  "Norges Bank – Research conferences": {
   "url": "https://www.norges-bank.no/en/topics/Research/Conferences/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.norges-bank.no/en/topics/Research/Conferences/": {
     "hash": "c4d59f24ba69cb45cddb",
@@ -753,7 +753,7 @@
  },
  "Danmarks Nationalbank – Research events": {
   "url": "https://www.nationalbanken.dk/en/research/events",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.nationalbanken.dk/en/research/events": {
     "hash": "32c3447a57aa551483e8",
@@ -767,44 +767,44 @@
  },
  "Suomen Pankki – Bank of Finland – Events calendar": {
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/": {
-    "hash": "b7f344c098d172c1eddf",
+    "hash": "29eb603be22da5226951",
     "chars": 62805,
     "http": 200,
     "cache_file": "data/uk/cache/suomen-pankki-bank-of-finland-events-calendar-2ff4f3--c9fa92.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "Seðlabanki Íslands – Central Bank of Iceland": {
   "url": "https://cb.is/",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://cb.is/": {
-    "hash": "0aea88a832fcd665d3ef",
+    "hash": "b82458effb7faca1bd9e",
     "chars": 14692,
     "http": 200,
     "cache_file": "data/uk/cache/se-labanki-slands-central-bank-of-iceland-c42489--45e89b.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-12"
    }
   },
   "verdict": "CHANGED"
  },
  "PRA – Prudential Regulation Authority – Publications RSS": {
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
-  "last_fetch": "2026-12-11",
+  "last_fetch": "2026-12-12",
   "pages": {
    "https://www.bankofengland.co.uk/rss/prudential-regulation-publications": {
-    "hash": "174829d12b916a9bdb0b",
-    "chars": 18072,
+    "hash": "df3eb981203c234154d4",
+    "chars": 17825,
     "http": 200,
     "cache_file": "data/uk/cache/pra-prudential-regulation-authority-publications-r-281032--cb1db7.txt",
-    "last_changed": "2026-12-10"
+    "last_changed": "2026-12-12"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  }
 }
