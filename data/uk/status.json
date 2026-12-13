@@ -10,13 +10,15 @@
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 7
+  "found": 6,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": true,
-  "found": 4
+  "ok": false,
+  "found": 4,
+  "error": "Soft404/JS殻(Chromium描画失敗)。tried: fetch, chromium, hints, alt-paths, search"
  },
  {
   "name": "UNEP FI – Events",
@@ -34,13 +36,15 @@
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -60,7 +64,8 @@
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 5
+  "found": 9,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -72,13 +77,15 @@
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
-  "found": 3
+  "found": 3,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Chatham House – Events",
@@ -153,7 +160,8 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 25
+  "found": 23,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -199,7 +207,8 @@
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 25
+  "found": 25,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -234,7 +243,7 @@
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "Upcoming events 一覧が空(取得不完全の可能性)"
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -296,7 +305,8 @@
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
-  "found": 5
+  "found": 1,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "JETRO London – Events",
@@ -343,7 +353,8 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
@@ -355,14 +366,15 @@
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "2026-12-13 抽出(既知のみ・新規なし)"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 16,
-  "note": "候補約16件中新規2件(IEA Dublin 2027-05、TCD WS 2027-01)"
+  "found": 20,
+  "note": "候補約20件確認、新規1件(CGF–ODI Global Conference)。ブロック先(IFS/Chatham House/RUSI/IISS/Oxford Saïd/Bayes/PRI)は検索で補完を試みたが新規なし"
  },
  {
   "name": "手動取込",
