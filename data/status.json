@@ -26,14 +26,14 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "403 (nginx Forbidden, ua-curl also 403); search site:bafin.de found no event list (indexed page dated 2020). tried: fetch, ua-curl, search"
+  "error": "403 (ua-curl・alt-paths も403)。検索でも2027年イベント出ず。tried: fetch, ua-curl, alt-paths, search"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "Events page and RSS feed contain only press releases, policy-conference notices and Flickr photo captions; no upcoming seminars or conferences. Nothing extracted."
+  "note": "RSS告知一覧のみでイベント告知なし"
  },
  {
   "name": "Banka Slovenije – Events",
@@ -114,9 +114,10 @@
  {
   "name": "CNB – Czech National Bank – Conferences, Seminars, Workshops",
   "url": "",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "direct fetch NET-ERR/503; found via site: search snippets: 5th CESEE.net Workshop 2027-02-18/19 Prague (known). Third CNB Financial Stability Workshop 7-8 Dec 2026 already over."
+  "note": "direct fetch NET-ERR/503; found via site: search snippets: 5th CESEE.net Workshop 2027-02-18/19 Prague (known). Third CNB Financial Stability Workshop 7-8 Dec 2026 already over.",
+  "error": "503/接続不可。検索で個別ページのみ(CESEE.net 2027既知)。tried: fetch, ua-curl, alt-paths, search"
  },
  {
   "name": "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen",
@@ -130,7 +131,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Only upcoming item is 'Global Funding and Financing Summit' (26-28 Jan 2027, Clearstream link). Page gives no city or venue, so the in-scope region cannot be verified; excluded. Not in ledger. Re-check if location becomes known."
+  "note": "開催地不明のため対象地域確認不可で除外"
  },
  {
   "name": "EBA – European Banking Authority – Events",
@@ -233,7 +234,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "対象テーマの今後の行事なし"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
@@ -385,15 +386,15 @@
   "url": "",
   "ok": false,
   "found": 0,
-  "note": "The b41398 cache is a truncated sitemap (first 100,000 of 140,989 chars) listing press-release URLs from 2014-2024 with no event entries. The second cache file cb6b5f listed in g0.txt does not exist on disk. No events extracted.",
-  "error": "Calendar.html 404、sitemap.xml はプレスリリースのみで一覧なし。tried: fetch, alt-paths"
+  "note": "sitemapは先頭のみ・2026-27のイベントURLなし。/Calendar.html 404。",
+  "error": "Calendar.html 404、sitemap(切詰め)に2026-27のイベントURLなし。tried: fetch, alt-paths"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
   "url": "https://dgap.org/de/veranstaltungen",
   "ok": false,
   "found": 0,
-  "error": "恒常ブロック(週次再確認: 2026-12-07 一覧は読めず継続) (2026-12-11 再確認も同様)。tried: fetch, ua-curl, hints, alt-paths",
+  "error": "恒常ブロック(週次再確認待ち)",
   "note": "恒常ブロック(週次再確認待ち)"
  },
  {
@@ -401,35 +402,35 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "The upcoming-events cache says 'Updates coming up shortly' with no events listed. The 37b846 file is the past-events archive (2016-2024). The c1d3bf file is an empty placeholder and the feed holds articles only."
+  "note": "Upcomingは近日更新のみ、Archivesは過去"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "7 webinars, all known and unchanged (About Japan 270/277/278/279/280/281 and the 14 Jan 2027 energy webinar). Missions, trade fairs and training programmes are out of scope and were excluded. The energy webinar is in Japanese; language is null because the schema enum has no 'ja'. Its speaker is unnamed on the page, so speakers is []."
+  "note": "全て既知・変化なし"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Dec 2026 calendar has only board meetings, statistical releases and press items; no seminar entries. Nov research seminar is past. The 14 Dec 2026 euro banknote presentation by Lagarde was not treated as a seminar."
+  "note": "研究セミナーなし"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
-  "found": 9,
-  "note": "Upcoming 2027 items: Performance Management & Controlling, Mittelstandsagenda 27, Capital Markets Day 27, Defence Finance 2027, Finanzdienstleister der nächsten Generation 27 (8 Jun 2027), NPL Forum 27, M&A und Private Equity 27, Fokus Aufsichtsrat 27, Risiko Geldwäsche 27. All 9 already in known_events.json and unchanged; no speakers on page, so no thin records. AMP (Advanced Management Programme) excluded as not matching any theme. Page has no city/venue per event (organizer address is Frankfurt am Main). Ledger anomaly: a second 'Finanzdienstleister der nächsten Generation 27' entry dated 2027-04-21 is not on this page (page lists only 8 Jun 2027). no_detail_pages applies, so url is the listing page."
+  "found": 7,
+  "note": "全て既知・変化なし"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "The 2026 seminar list shows only Nov 4-5 and earlier dates, all before 2026-12-12. Nothing qualifies."
+  "note": "2026年分は終了済み"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
@@ -442,14 +443,14 @@
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
   "found": 4,
-  "note": "Qualifying: Future Growth, European banking resilience, Germany's economic outlook, Global Blockchain report launch (online); all already in ledger and unchanged. Excluded: COP31 review (11 Dec, already ended), Hong Kong roundtable and Digital money summit (London, out of region)."
+  "note": "全て既知・変化なし(London開催は対象外)"
  },
  {
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
-  "found": 5,
-  "note": "Five qualifying events are on the page, all already in the ledger with unchanged dates and speakers: 'The Hidden Cost of Care' (2026-12-16) and four Tax Law colloquia (2027-01-18, 03-08, 04-19, 06-07). Excluded as off-theme or non-event: 'Cartoons that Mean Business' (exhibition-type), 'Making Multicultural Workplaces Work' (2027-01-20), and the SSC check-in."
+  "found": 0,
+  "note": "テーマ適合なし"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -463,7 +464,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Upcoming items: 14 Dec 2026 German labour-law seminar for managers (outside themes); 11 Jan 2027 New Year reception (not a seminar). The 7 Dec 2026 economic conference is already past. Nothing extracted."
+  "note": "今後の行事は9テーマ外"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
@@ -477,7 +478,7 @@
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare challenge (fetch and ua-curl); search site:lb.lt shows only past 2026 events (Economics conf, Fraud conf), no new. tried: fetch, ua-curl, hints, search",
+  "error": "403 Cloudflare。検索でも2027年分なし。tried: fetch, ua-curl, hints, search",
   "note": ""
  },
  {
@@ -485,29 +486,30 @@
   "url": "https://www.diw-berlin.de/de/diw_01.c.806339.de/veranstaltungen.html",
   "ok": true,
   "found": 17,
-  "note": "対象17件はすべて台帳既知。新規なし。除外: 2026-12-11 ESEC 'Firm Responses to Workplace Sexual Harassment' (開催地・形式の記載なし。本日13:00。要確認)、2027-01-29 Feminizidmap Database Workshop (経済・金融テーマ外)、2026-12-16 SOEP CODECHECK は台帳既知のため found に計上。data/cache の --f30274 は --477cb7 と本文同一のため未読(指示どおり --477cb7 のみ使用)。"
+  "note": "既知14件、時刻・会場判明で更新2件"
  },
  {
   "name": "EPC – European Payments Council – Events",
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "404/Cloudflare 403 persisting; search found only past webinars (9/15, 10/13 2026), nothing dated from 12-12. tried: fetch, hints, search",
+  "error": "404/403。2027年分見当たらず。tried: fetch, ua-curl, hints, search",
   "note": ""
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
   "url": "https://www.ewi.uni-koeln.de/de/termine-sitemap.xml",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "一覧403/500。termine-sitemapは取得でき新規なし。tried: fetch, ua-curl, hints, alt-paths"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "200 but Imperva bot-challenge page (soft block), WebFetch same; co-host/site: search showed no 2027 events. tried: fetch, ua-curl, hints, search",
+  "error": "Imperva チャレンジ。2027年分見当たらず。tried: fetch, ua-curl, hints, search",
   "note": ""
  },
  {
@@ -516,14 +518,14 @@
   "ok": false,
   "found": 0,
   "note": "Recovery attempt failed: cached page (both headers included) contains only site navigation and footer. No BEARS seminar dates or titles present. Needs a fresh fetch of https://www.bnr.ro/en/24077-bears.",
-  "error": "キャッシュがナビ/フッターのみでBEARS一覧なし(JS殻の疑い)。tried: fetch"
+  "error": "キャッシュがナビのみ(JS殻の疑い)。tried: fetch"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "",
   "ok": true,
   "found": 3,
-  "note": "NBS-PRI-ECGI lecture and PRI reporting webinar are known. New: Defence and defence technology webinar (2027-01-20). Investor Day (London) and PRI in Person (Hong Kong) are out of scope. The new webinar's format is set to online from the 'webinar' label; the page gives no platform."
+  "note": "既知3件。登壇者補完1件(Defence webinar)"
  },
  {
   "name": "ICMA – International Capital Market Association – Events",
@@ -543,8 +545,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 19,
-  "note": "約15クエリ。候補19件中新規3件採用。Most qualifying hits already in known_events (Handelsblatt Energie-Gipfel, Interreg Taxonomy webinar, FS CG Institute, CESEE.net, CESifo, DSEI, Leuphana, Bundesbank symposium). 3 new added. Skipped: Z"
+  "found": 12,
+  "note": "候補約12件、新規採用3件(DEA agentic payments / GÖRG KI / msg AI Business Bites)"
  },
  {
   "name": "手動取込",
@@ -564,7 +566,7 @@
   "url": "https://www.cpb.nl/en/calendar",
   "ok": true,
   "found": 4,
-  "note": "4 upcoming seminars. EUROMOD, Air pollution and Rent Sharing are known and unchanged. Place, Peers (known as 2026-12-17) is re-output with the page date 2027-02-11. City 'The Hague' and country NL follow the ledger convention; the page does not state the venue city."
+  "note": "全て既知・変化なし"
  },
  {
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
@@ -606,7 +608,7 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare challenge (fetch and ua-curl); search returned only undated cached pages. tried: fetch, ua-curl, search",
+  "error": "403 Cloudflare。検索で2027年イベントなし。tried: fetch, ua-curl, search",
   "note": ""
  },
  {
@@ -621,7 +623,7 @@
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "Latest listed event is 27.08.2026 (past). Nothing upcoming on the page."
+  "note": "掲載は全て終了済み"
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
