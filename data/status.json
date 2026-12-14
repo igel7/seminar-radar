@@ -26,14 +26,14 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "403 (ua-curl・alt-paths も403)。検索でも2027年イベント出ず。tried: fetch, ua-curl, alt-paths, search"
+  "error": "403 (ua-curl・alt-paths も403)。検索でも2027年イベント出ず。tried: fetch, ua-curl, alt-paths, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "RSS告知一覧のみでイベント告知なし"
+  "error": "RSS見出しのみでイベント情報なし。tried: fetch"
  },
  {
   "name": "Banka Slovenije – Events",
@@ -58,9 +58,10 @@
  {
   "name": "Bruegel (Brussels) – Events",
   "url": "https://www.bruegel.org/events",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "Chromium描画で一覧は読めたが対象はブリュッセル現地開催のみ(地域外)。tried: fetch, chromium"
  },
  {
   "name": "Bundesbank – Forschungskonferenzen",
@@ -93,9 +94,10 @@
  {
   "name": "CEBRA – Central Bank Research Association – Events",
   "url": "https://cebra.org/events/upcoming/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "Chromium描画でも一覧が空(ページに告知なし)。tried: fetch, chromium"
  },
  {
   "name": "CESifo (München) – Veranstaltungen",
@@ -117,21 +119,22 @@
   "ok": false,
   "found": 1,
   "note": "direct fetch NET-ERR/503; found via site: search snippets: 5th CESEE.net Workshop 2027-02-18/19 Prague (known). Third CNB Financial Stability Workshop 7-8 Dec 2026 already over.",
-  "error": "503/接続不可。検索で個別ページのみ(CESEE.net 2027既知)。tried: fetch, ua-curl, alt-paths, search"
+  "error": "503/接続不可。検索で個別ページのみ(CESEE.net 2027既知)。tried: fetch, ua-curl, alt-paths, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen",
   "url": "",
-  "ok": true,
-  "found": 3,
-  "note": "対象3件(Asa no Kai 2026-12-17、EUDI Wallet 2027-01-28、Japan meets Berlin-Brandenburg 2027-02-25)はすべて台帳既知。除外: Informal Exchange 2026-12-15、Hansakai No.8 Hamburg 2027-01-14、4. Empfang 2027-02-11 (交流・レセプション型のため)。"
+  "ok": false,
+  "found": 0,
+  "note": "対象3件(Asa no Kai 2026-12-17、EUDI Wallet 2027-01-28、Japan meets Berlin-Brandenburg 2027-02-25)はすべて台帳既知。除外: Informal Exchange 2026-12-15、Hansakai No.8 Hamburg 2027-01-14、4. Empfang 2027-02-11 (交流・レセプション型のため)。",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "Deutsche Börse Group – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "開催地不明のため対象地域確認不可で除外"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "EBA – European Banking Authority – Events",
@@ -211,9 +214,10 @@
  {
   "name": "IW Köln – Institut der deutschen Wirtschaft – Veranstaltungen",
   "url": "https://www.iwkoeln.de/institut/veranstaltungen.html",
-  "ok": true,
-  "found": 1,
-  "note": "Upcoming: Industriepolitik in der Dekarbonisierung webinar (2026-12-15), already known. Excluded: Transformationscamp 2027 (2027-05-11) because the cache gives no location and it is not clearly a seminar. Items after the 'Veranstaltungen in der Vergangenheit' header are past."
+  "ok": false,
+  "found": 0,
+  "note": "Upcoming: Industriepolitik in der Dekarbonisierung webinar (2026-12-15), already known. Excluded: Transformationscamp 2027 (2027-05-11) because the cache gives no location and it is not clearly a seminar. Items after the 'Veranstaltungen in der Vergangenheit' header are past.",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "IWH – Leibniz-Institut für Wirtschaftsforschung Halle – Veranstaltungen",
@@ -266,16 +270,18 @@
  {
   "name": "National Bank of Serbia – Conferences",
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/konferencije/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "National Bank of Serbia – Research Seminars (Belgrade Economics and Finance)",
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/seminari/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "PIK – Potsdam-Institut für Klimafolgenforschung",
@@ -386,16 +392,14 @@
   "url": "",
   "ok": false,
   "found": 0,
-  "note": "sitemapは先頭のみ・2026-27のイベントURLなし。/Calendar.html 404。",
-  "error": "Calendar.html 404、sitemap(切詰め)に2026-27のイベントURLなし。tried: fetch, alt-paths"
+  "error": "Calendar.html 404、sitemapに2026-27イベントなし。tried: fetch, alt-paths"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
   "url": "https://dgap.org/de/veranstaltungen",
   "ok": false,
   "found": 0,
-  "error": "恒常ブロック(週次再確認待ち)",
-  "note": "恒常ブロック(週次再確認待ち)"
+  "error": "恒常ブロック(週次再確認): Bot検証ページ。tried: fetch"
  },
  {
   "name": "CEP – Council on Economic Policies (Zürich) – Events",
@@ -409,28 +413,28 @@
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "全て既知・変化なし"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
-  "found": 0,
-  "note": "研究セミナーなし"
+  "found": 1,
+  "note": "Estonian Payment Forum(形式・議題不明)は除外"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": "全て既知・変化なし"
+  "found": 8,
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "2026年分は終了済み"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
@@ -450,7 +454,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "テーマ適合なし"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -464,21 +468,22 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "今後の行事は9テーマ外"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
   "url": "",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "Cache holds only the press-release list (2026 releases). No seminar or event entries."
+  "note": "Cache holds only the press-release list (2026 releases). No seminar or event entries.",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "Bank of Lithuania – Events",
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。検索でも2027年分なし。tried: fetch, ua-curl, hints, search",
+  "error": "403 Cloudflare。検索でも2027年分なし。tried: fetch, ua-curl, hints, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]",
   "note": ""
  },
  {
@@ -493,23 +498,22 @@
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "404/403。2027年分見当たらず。tried: fetch, ua-curl, hints, search",
+  "error": "404/403。2027年分見当たらず。tried: fetch, ua-curl, hints, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]",
   "note": ""
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
   "url": "https://www.ewi.uni-koeln.de/de/termine-sitemap.xml",
-  "ok": false,
+  "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)",
-  "error": "一覧403/500。termine-sitemapは取得でき新規なし。tried: fetch, ua-curl, hints, alt-paths"
+  "note": "ewi-energietagung 既知。一覧は403/500"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "Imperva チャレンジ。2027年分見当たらず。tried: fetch, ua-curl, hints, search",
+  "error": "Imperva チャレンジ。2027年分見当たらず。tried: fetch, ua-curl, hints, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]",
   "note": ""
  },
  {
@@ -517,7 +521,6 @@
   "url": "https://www.bnr.ro/en/24077-bears",
   "ok": false,
   "found": 0,
-  "note": "Recovery attempt failed: cached page (both headers included) contains only site navigation and footer. No BEARS seminar dates or titles present. Needs a fresh fetch of https://www.bnr.ro/en/24077-bears.",
   "error": "キャッシュがナビのみ(JS殻の疑い)。tried: fetch"
  },
  {
@@ -532,7 +535,7 @@
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 3,
-  "note": "In-region upcoming items: Future Leaders Connect in Vienna (2026-12-17, networking, already known), Future Leaders Credit outlook & networking in Frankfurt (2027-01-20, already known), Switzerland and Liechtenstein Winter Event in Zermatt (2027-01-29 to 01-31, already known). Out of region and excluded: London, Dubai, Copenhagen, Paris, Cape Town, Beijing, Milan, Brussels. Dec 2 webinar is past."
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "Frankfurt School – Centre for Central Banking (CCB) – Events",
@@ -545,8 +548,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 12,
-  "note": "候補約12件、新規採用3件(DEA agentic payments / GÖRG KI / msg AI Business Bites)"
+  "found": 11,
+  "note": "候補約11件、新規採用1件(ESMA公聴会)。未検索観点あり"
  },
  {
   "name": "手動取込",
@@ -566,7 +569,7 @@
   "url": "https://www.cpb.nl/en/calendar",
   "ok": true,
   "found": 4,
-  "note": "全て既知・変化なし"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
@@ -585,9 +588,10 @@
  {
   "name": "LeidenAsiaCentre – Events",
   "url": "https://leidenasiacentre.nl/events/",
-  "ok": true,
-  "found": 1,
-  "note": "16 Dec 2026 CKN Knowledge Session (online / Den Haag), already in ledger with speaker, skipped. 9 Dec 2026 ASEAN Masterclass is past. Other listings are past or non-seminar (quiz, 1 Mar 2027)."
+  "ok": false,
+  "found": 0,
+  "note": "16 Dec 2026 CKN Knowledge Session (online / Den Haag), already in ledger with speaker, skipped. 9 Dec 2026 ASEAN Masterclass is past. Other listings are past or non-seminar (quiz, 1 Mar 2027).",
+  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]"
  },
  {
   "name": "Tinbergen Institute – Events (Amsterdam/Rotterdam)",
@@ -608,7 +612,7 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。検索で2027年イベントなし。tried: fetch, ua-curl, search",
+  "error": "403 Cloudflare。検索で2027年イベントなし。tried: fetch, ua-curl, search [2026-12-14: 自動取得失敗。フォールバック・ラダーは権限により未実施]",
   "note": ""
  },
  {
@@ -616,14 +620,14 @@
   "url": "https://www.liia.lv/en/events",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "Chromium描画で取得。Riga Security Forum 2027 は既知"
  },
  {
   "name": "ICDS – International Centre for Defence and Security (Tallinn) – Events",
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "掲載は全て終了済み"
+  "note": "抽出済み(新規なし)"
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
