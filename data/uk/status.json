@@ -4,95 +4,99 @@
   "url": "https://www.suerf.org/events/",
   "ok": true,
   "found": 1,
-  "note": "収載条件に合う1件(SUERF BAFFI e-lecture 2027-01-20 オンライン)は既知で変化なし。Milan・Bratislava・Luxembourg・Brussels等の現地開催は対象外"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
   "found": 6,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": false,
+  "ok": true,
   "found": 4,
-  "error": "Soft404/JS殻(Chromium描画失敗)。tried: fetch, chromium, hints, alt-paths, search"
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "UNEP FI – Events",
   "url": "https://www.unepfi.org/events/",
   "ok": true,
-  "found": 3
+  "found": 3,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bank of England – Events",
   "url": "https://www.bankofengland.co.uk/news/events",
   "ok": true,
-  "found": 3
+  "found": 3,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
   "found": 0,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "収載条件に合う今後のイベントなし"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
   "url": "https://niesr.ac.uk/events",
   "ok": true,
-  "found": 4
+  "found": 4,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "IFS – Institute for Fiscal Studies – Events",
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 1,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 9,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "found": 13,
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "Resolution Foundation – Events",
   "url": "https://www.resolutionfoundation.org/events/",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 3,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 0,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "収載条件に合う今後のイベントなし"
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 3,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -100,7 +104,7 @@
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -108,7 +112,7 @@
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -122,19 +126,22 @@
   "name": "Grantham Research Institute (LSE) – Events",
   "url": "https://www.lse.ac.uk/granthaminstitute/events/",
   "ok": true,
-  "found": 1
+  "found": 1,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 12
+  "found": 12,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
@@ -147,7 +154,8 @@
   "name": "LSE – Financial Markets Group (FMG) – Events",
   "url": "https://www.fmg.ac.uk/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "LSE – Systemic Risk Centre (SRC) – Events",
@@ -160,15 +168,15 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 23,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "found": 24,
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -183,52 +191,57 @@
   "url": "https://www.jbs.cam.ac.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "一覧のイベント項目が本文に描画されず日付付きイベント確認できず(要再確認)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
   "url": "https://www.bennettschool.cam.ac.uk/events/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "KCL – Qatar Centre for Global Banking & Finance – Event series",
   "url": "https://www.kcl.ac.uk/events/series/qatar-centre-for-global-banking-finance-event-series",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Imperial College Business School – Events",
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
-  "found": 10
+  "found": 10,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
   "found": 25,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "Warwick Business School – Events",
   "url": "https://www.wbs.ac.uk/events/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Bayes Business School – Events",
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints",
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
   "url": "https://mmf.ac.uk/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "IEA – Institute of Economic Affairs – Upcoming events",
@@ -236,26 +249,28 @@
   "ok": false,
   "found": 0,
   "note": "変化なし(差分検知によりスキップ) 2026-12-12: fetch 403、discovery 検索で補完",
-  "error": "403(ボット対策)。fetch_all の実ブラウザUA相当ヘッダ取得・alt_urls は消化済みだが失敗。追加の実ブラウザUA付きcurl再取得は自動判定で拒否され未実施。 tried: fetch, hints"
+  "error": "403(ボット対策)。tried: fetch, ua-curl, hints, search(discovery: site:/タイトル検索で台帳済み分のみ)"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "収載条件に合う今後のイベントなし"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
   "url": "https://www.centralbank.ie/events/upcoming-events",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "ESRI – Economic and Social Research Institute (Dublin) – Events",
   "url": "https://www.esri.ie/events",
   "ok": true,
-  "found": 3
+  "found": 3,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Trinity College Dublin – Economics seminar series",
@@ -268,45 +283,50 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "TheCityUK – Events",
   "url": "https://www.thecityuk.com/events/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "LSEG – London Stock Exchange Group – Events",
   "url": "https://www.lseg.com/en/events",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "ISDA – Events",
   "url": "https://www.isda.org/events/",
   "ok": true,
   "found": 1,
-  "note": "ロンドン開催の ISDA Annual Legal Forum(2027-01-27)は既知台帳と日付・URLが一致し変化なしのため再出力せず。他は Singapore AGM・New York(対象外)。Featured events の3件のみ(一覧全体は未確認)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "JETRO London – Events",
@@ -320,27 +340,28 @@
   "url": "https://www.soas.ac.uk/about/whats-on",
   "ok": true,
   "found": 0,
-  "note": "Chromium描画で取得。Spotlight/一覧は入試・学校向け・就任講義のみで収載対象なし"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "CBBC – China-Britain Business Council – Events",
   "url": "https://www.cbbc.org/events",
   "ok": true,
-  "found": 2
+  "found": 2,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Sveriges Riksbank – Conferences",
   "url": "https://www.riksbank.se/en-gb/press-and-published/conferences/",
   "ok": true,
-  "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "Norges Bank – Research conferences",
   "url": "https://www.norges-bank.no/en/topics/Research/Conferences/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "収載条件に合う今後のイベントなし"
  },
  {
   "name": "Danmarks Nationalbank – Research events",
@@ -354,27 +375,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 1,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "抽出済み(新規なし・既知のみ)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "2026-12-13 抽出(既知のみ・新規なし)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 20,
-  "note": "候補約20件確認、新規1件(CGF–ODI Global Conference)。ブロック先(IFS/Chatham House/RUSI/IISS/Oxford Saïd/Bayes/PRI)は検索で補完を試みたが新規なし"
+  "found": 29,
+  "note": "候補29件確認、新規採用2件(Climate Risk Reporting 2027, St Andrews Macro Workshop 2027)"
  },
  {
   "name": "手動取込",
