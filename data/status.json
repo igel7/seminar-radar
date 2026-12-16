@@ -3,8 +3,8 @@
   "name": "Agora Energiewende (Berlin)",
   "url": "https://www.agora-energiewende.org/news-events",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "BIS – Bank for International Settlements – Events",
@@ -17,8 +17,8 @@
   "name": "BOFIT – Bank of Finland Institute for Emerging Economies – Events",
   "url": "",
   "ok": true,
-  "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "BaFin – Veranstaltungen",
@@ -26,14 +26,14 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "403 (ua-curl・alt-paths も403)。検索でも2027年イベント出ず。tried: fetch, ua-curl, alt-paths, search [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]"
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "開催予定イベントの記載なし(RSS/ニュースのみ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Banka Slovenije – Events",
@@ -81,7 +81,7 @@
   "url": "",
   "ok": true,
   "found": 3,
-  "note": "該当3件、既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "CBBH – Central Bank of Bosnia and Herzegovina – Events",
@@ -115,29 +115,29 @@
   "name": "CNB – Czech National Bank – Conferences, Seminars, Workshops",
   "url": "",
   "ok": true,
-  "found": 1,
-  "note": "CESEE.net 2027 既知"
+  "found": 3,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 3,
-  "note": "3件既知で変化なし"
+  "found": 10,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Deutsche Börse Group – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "開催地不明のため除外"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "EBA – European Banking Authority – Events",
   "url": "https://www.eba.europa.eu/publications-and-media/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "ECB Banking Supervision (SSM) – Conferences & seminars",
@@ -182,9 +182,9 @@
  },
  {
   "name": "FNG – Forum Nachhaltige Geldanlagen (Berlin)",
-  "found": 6,
+  "found": 5,
   "ok": true,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "HNB – Croatian National Bank – Conferences",
@@ -213,28 +213,28 @@
   "ok": false,
   "found": 0,
   "note": "Upcoming: Industriepolitik in der Dekarbonisierung webinar (2026-12-15), already known. Excluded: Transformationscamp 2027 (2027-05-11) because the cache gives no location and it is not clearly a seminar. Items after the 'Veranstaltungen in der Vergangenheit' header are past.",
-  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]"
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "IWH – Leibniz-Institut für Wirtschaftsforschung Halle – Veranstaltungen",
   "url": "https://www.iwh-halle.de/veranstaltungen/",
   "ok": true,
   "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "IfW Kiel – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 8,
-  "note": "新規1(FYI Workshop)・既知7"
+  "found": 7,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "JDZB – 日独センター (Berlin) – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "キャッシュは一覧1ページ目のみ。対象なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
@@ -248,7 +248,7 @@
   "url": "https://www.mnb.hu/web/en/financial-stability/financial-stability-conference-2026",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "NBS – Národná banka Slovenska – Events",
@@ -296,7 +296,7 @@
   "url": "https://safe-frankfurt.de/news-latest/events.html",
   "ok": true,
   "found": 4,
-  "note": "4件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "SNB – Swiss National Bank – Events",
@@ -310,34 +310,34 @@
   "url": "https://www.srb.europa.eu/en/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "SUERF – Events",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 2,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Study Center Gerzensee – Events",
   "url": "https://www.szgerzensee.ch/programs/conferences-events",
   "ok": true,
-  "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Swiss Sustainable Finance (SSF) – Upcoming Events",
   "url": "https://www.sustainablefinance.ch/en/events/register-upcoming-ssf-events.html",
   "ok": true,
   "found": 2,
-  "note": "2件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "UNEP FI – Events",
   "url": "https://www.unepfi.org/events/",
   "ok": true,
   "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Universität Mannheim – 経済学部イベント/セミナー",
@@ -351,7 +351,7 @@
   "url": "https://www.zew.de/veranstaltungen",
   "ok": true,
   "found": 9,
-  "note": "9件(日付更新3件・既知6件)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "appliedAI Institute (München) – Events",
@@ -365,7 +365,7 @@
   "url": "https://www.dfv-eurofinance.com/executive-events/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "ifo Institut – Veranstaltungen",
@@ -379,15 +379,14 @@
   "url": "https://sustainablefinancecluster.com/en/events/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "OeNB – Oesterreichische Nationalbank – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Calendar.html 404継続、sitemapに2025年以降のイベントなし。ページ取得自体は成功ではないが前回同様対象0件",
-  "error": "Calendar.html 404、sitemapに2026-27イベントなし。tried: fetch, alt-paths"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
@@ -401,35 +400,35 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "告知なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "7件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "公開セミナーなし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
   "found": 9,
-  "note": "9件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "今後の開催日が読めるイベントなし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
@@ -441,15 +440,15 @@
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 4,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 6,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
   "found": 5,
-  "note": "5件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -463,7 +462,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "対象なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
@@ -471,29 +470,30 @@
   "ok": false,
   "found": 0,
   "note": "Cache holds only the press-release list (2026 releases). No seminar or event entries.",
-  "error": "本日の取得失敗(fetch_all)。tried: fetch tried(追加): chromium(WAF/チャレンジ/空殻で失敗) [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]"
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "Bank of Lithuania – Events",
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。検索でも2027年分なし。tried: fetch, ua-curl, hints, search [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施",
   "note": ""
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
   "url": "https://www.diw-berlin.de/de/diw_01.c.806339.de/veranstaltungen.html",
-  "ok": true,
+  "ok": false,
   "found": 17,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "EPC – European Payments Council – Events",
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "404/403。2027年分見当たらず。tried: fetch, ua-curl, hints, search [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施",
   "note": ""
  },
  {
@@ -508,7 +508,7 @@
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "Imperva チャレンジ。2027年分見当たらず。tried: fetch, ua-curl, hints, search [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施",
   "note": ""
  },
  {
@@ -516,15 +516,15 @@
   "url": "https://www.bnr.ro/en/24077-bears",
   "ok": false,
   "found": 0,
-  "error": "キャッシュがナビのみ(JS殻)。tried: fetch, chromium",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施",
   "note": ""
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "",
   "ok": true,
-  "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 4,
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "ICMA – International Capital Market Association – Events",
@@ -544,8 +544,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 8,
-  "note": "候補8件、新規採用2件(CEPR Tübingen・Bundesbank NRW online)、5件既知、1件対象外"
+  "found": 6,
+  "note": "候補6件確認、新規採用0件(既知3件・個別ページ未確認/テーマ弱3件)"
  },
  {
   "name": "手動取込",
@@ -565,14 +565,14 @@
   "url": "https://www.cpb.nl/en/calendar",
   "ok": true,
   "found": 4,
-  "note": "4件既知で変化なし"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
   "url": "https://www.dnb.nl/en/research/research-seminars/",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "HCSS – The Hague Centre for Strategic Studies – Events",
@@ -584,16 +584,17 @@
  {
   "name": "LeidenAsiaCentre – Events",
   "url": "https://leidenasiacentre.nl/events/",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "既知1件、変化なし"
+  "note": "既知1件、変化なし",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "Tinbergen Institute – Events (Amsterdam/Rotterdam)",
   "url": "https://tinbergen.nl/events",
   "ok": true,
   "found": 17,
-  "note": "新規2・既知15"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "University of Amsterdam – Amsterdam School of Economics – Events",
@@ -607,22 +608,23 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。検索で2027年イベントなし。tried: fetch, ua-curl, search [2026-12-15: 自動取得失敗。フォールバック・ラダー(ua-curl/search)は本日の権限制限により未実施]",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施",
   "note": ""
  },
  {
   "name": "LIIA – Latvian Institute of International Affairs (Riga) – Events",
   "url": "https://www.liia.lv/en/events",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "2026-12-16 一括取得失敗(fetch_all: 403/404/薄い本文)。tried: fetch。フォールバック・ラダー(ua-curl/search)は auto mode により未実施"
  },
  {
   "name": "ICDS – International Centre for Defence and Security (Tallinn) – Events",
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "全件終了済み"
+  "note": "2026-12-16 抽出済み"
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
