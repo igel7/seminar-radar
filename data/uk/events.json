@@ -7789,12 +7789,52 @@
    "organizer_short": "Chatham House",
    "title_short": "Trade Under Tariffs and Rivalry",
    "importance": 3,
-   "speakers": [],
+   "speakers": [
+    {
+     "name": "Bill Blair",
+     "org": "Canada HC",
+     "role": "High Commissioner for Canada in the United Kingdom"
+    },
+    {
+     "name": "Bernd Lange",
+     "org": "European Parliament",
+     "role": "Chair, Committee on International Trade"
+    },
+    {
+     "name": "Jeromin Zettelmeyer",
+     "org": "Bruegel",
+     "role": "Director"
+    },
+    {
+     "name": "José Ignacio Torreblanca",
+     "org": "ECFR",
+     "role": "Senior Adviser, Distinguished Policy Fellow"
+    },
+    {
+     "name": "Yeling Tan",
+     "org": "Oxford",
+     "role": "Professor of Public Policy, Blavatnik School of Government"
+    },
+    {
+     "name": "Christopher Vandome",
+     "org": "Chatham House",
+     "role": "Lead, Critical Minerals Initiative"
+    }
+   ],
    "source": "Chatham House – Events",
    "id": "f095c012f6b31839",
    "first_seen": "2026-11-04",
-   "notables": [],
-   "notable_tier": null
+   "notables": [
+    {
+     "person": "jeromin-zettelmeyer",
+     "name": "Jeromin Zettelmeyer",
+     "group": "academia",
+     "tier": 2,
+     "short": "Bruegel Director",
+     "former": false
+    }
+   ],
+   "notable_tier": 2
   },
   {
    "title": "The Middle East and North Africa: Shaping the next decade",
@@ -19679,8 +19719,8 @@
    "speakers": [
     {
      "name": "Takeshi Niinami",
-     "org": null,
-     "role": "former Chairman (Keizai Doyukai)"
+     "org": "Keizai Doyukai",
+     "role": "Former Chairman"
     }
    ],
    "title": "Japan Macro Salon with Jesper and Bill",
@@ -19688,6 +19728,7 @@
    "date_start": "2027-01-12",
    "themes": [
     "japan",
+    "real_economy",
     "geopolitics"
    ],
    "url": "https://www.japansociety.org.uk/event?event=1251&eventcat=2",
@@ -20268,7 +20309,13 @@
    "registration_url": null,
    "language": "en",
    "country": null,
-   "speakers": [],
+   "speakers": [
+    {
+     "name": "Dorothée Rouzet",
+     "org": "French Treasury",
+     "role": "Chief Economist"
+    }
+   ],
    "title": "France and Europe in 2027: Growth, fiscal priorities and market confidence",
    "title_ja": "2027年のフランスと欧州:成長・財政・市場の信認",
    "organizer": "OMFIF",
@@ -20568,30 +20615,203 @@
    "fee": "unknown",
    "fee_amount": null,
    "open_to_public": null,
-   "registration_note": null,
-   "registration_note_en": null,
-   "registration_note_de": null,
-   "registration_url": null,
+   "registration_note": "要事前登録",
+   "registration_note_en": "Advance registration required",
+   "registration_note_de": "Anmeldung erforderlich",
+   "registration_url": "https://www.suerf.org/events/fiscal-risks-drivers-and-signals-to-watch/registration",
    "language": "en",
    "country": null,
-   "speakers": [],
+   "speakers": [
+    {
+     "name": "Ernest Gnan",
+     "org": "SUERF",
+     "role": "Secretary General"
+    },
+    {
+     "name": "Luiz de Mello",
+     "org": "OECD",
+     "role": "Director, Country Studies Branch"
+    },
+    {
+     "name": "Davide Furceri",
+     "org": null,
+     "role": null
+    }
+   ],
    "title": "Fiscal risks – drivers and signals to watch",
-   "title_ja": "財政リスク:主な要因と注視すべき兆候",
-   "organizer": "SUERF / BAFFI Centre (Bocconi University)",
+   "title_ja": "財政リスク:要因と注視すべき兆候",
+   "organizer": "SUERF BAFFI Bocconi",
    "date_start": "2027-02-23",
    "themes": [
-    "fin_markets"
+    "fin_markets",
+    "real_economy"
    ],
    "url": "https://www.suerf.org/events/fiscal-risks-drivers-and-signals-to-watch/",
-   "summary_ja": "SUERFとBAFFIセンター(ボッコーニ大学)によるオンラインのe-lecture。財政リスクの要因と注視すべき兆候を扱う。",
-   "summary_en": "An online e-lecture by SUERF and the BAFFI Centre (Bocconi University) on the drivers of fiscal risks and the signals to watch.",
-   "summary_de": "Online-E-Lecture von SUERF und dem BAFFI-Zentrum (Bocconi-Universität) zu den Ursachen fiskalischer Risiken und den zu beobachtenden Signalen.",
-   "organizer_short": "SUERF/BAFFI+",
-   "title_short": "Fiscal Risks and Signals",
+   "summary_ja": "財政リスクを生む要因と、その悪化を早期に示す兆候を取り上げるSUERF・BAFFIボッコーニのオンラインe-lecture。",
+   "summary_en": "An online SUERF BAFFI Bocconi e-lecture on the drivers of fiscal risks and the signals to watch for early signs of deterioration.",
+   "summary_de": "Online-E-Lecture von SUERF und BAFFI Bocconi zu den Ursachen fiskalischer Risiken und den Signalen, auf die man für frühe Anzeichen einer Verschlechterung achten sollte.",
+   "organizer_short": "SUERF",
+   "title_short": "Fiscal Risks Signals",
    "importance": 1,
    "source": "SUERF – Events",
    "id": "e557ffd8766bc30c",
    "first_seen": "2026-12-16",
+   "notables": [],
+   "notable_tier": null
+  },
+  {
+   "date_end": null,
+   "time": "17:00",
+   "time_end": null,
+   "city": null,
+   "venue": null,
+   "fee": "unknown",
+   "fee_amount": null,
+   "open_to_public": null,
+   "registration_url": null,
+   "language": "en",
+   "country": null,
+   "title": "International Macro History Online Seminar Series",
+   "title_ja": "国際マクロ史オンラインセミナーシリーズ",
+   "organizer": "CEPR",
+   "date_start": "2027-02-10",
+   "format": "online",
+   "themes": [
+    "real_economy"
+   ],
+   "registration_note": null,
+   "registration_note_en": null,
+   "registration_note_de": null,
+   "url": "https://hub.cepr.org/events/5412/international-macro-history-online-seminar-series",
+   "summary_ja": "CEPR の経済史カテゴリで掲載されている、国際マクロ史をテーマとするオンラインセミナー。",
+   "summary_en": "Online seminar on international macro history, listed under CEPR's Economic History category.",
+   "summary_de": "Online-Seminar zur internationalen Makrogeschichte, im CEPR-Bereich Wirtschaftsgeschichte gelistet.",
+   "organizer_short": "CEPR",
+   "title_short": "International Macro History",
+   "importance": 0,
+   "speakers": [],
+   "source": "CEPR – Centre for Economic Policy Research – Events",
+   "id": "2fadd52f630e21dc",
+   "first_seen": "2026-12-17",
+   "notables": [],
+   "notable_tier": null
+  },
+  {
+   "date_end": null,
+   "time": null,
+   "time_end": null,
+   "city": null,
+   "venue": null,
+   "fee": "unknown",
+   "fee_amount": null,
+   "open_to_public": null,
+   "registration_url": null,
+   "language": "en",
+   "country": null,
+   "title": "Switzerland’s economic outlook: inflation, the franc and monetary policy",
+   "title_ja": "スイス経済見通し:インフレ、フラン、金融政策",
+   "organizer": "OMFIF",
+   "date_start": "2027-04-07",
+   "format": "online",
+   "themes": [
+    "real_economy",
+    "central_bank"
+   ],
+   "registration_note": "要事前登録",
+   "registration_note_en": "Advance registration required",
+   "registration_note_de": "Anmeldung erforderlich",
+   "url": "https://www.omfif.org/meetings/switzerlands-economic-outlook-inflation-the-franc-and-monetary-policy/",
+   "summary_ja": "小規模で開放的なスイス経済について、成長、インフレ、フランの動き、金融政策の見通しをオンラインのラウンドテーブルで検討する。",
+   "summary_en": "A virtual roundtable on Switzerland's growth, inflation, franc dynamics and monetary policy outlook, given the economy's sensitivity to global demand and trade conditions.",
+   "summary_de": "Virtuelle Diskussionsrunde zu Wachstum, Inflation, Franken-Entwicklung und geldpolitischem Ausblick der Schweiz, die auf die Sensibilität der kleinen offenen Volkswirtschaft gegenüber globaler Nachfrage und Handel eingeht.",
+   "organizer_short": "OMFIF",
+   "title_short": "Swiss Economic Outlook",
+   "importance": 1,
+   "speakers": [],
+   "source": "OMFIF – Events/Meetings",
+   "id": "93b301dcf3479a13",
+   "first_seen": "2026-12-17",
+   "notables": [],
+   "notable_tier": null
+  },
+  {
+   "date_end": null,
+   "time": "17:00",
+   "time_end": null,
+   "city": "Oxford",
+   "venue": "Oxford Martin School",
+   "fee": "unknown",
+   "fee_amount": null,
+   "open_to_public": null,
+   "registration_url": null,
+   "language": "en",
+   "country": "GB",
+   "title": "Global public goods and catastrophic risks: from climate change to artificial intelligence",
+   "title_ja": "地球公共財と破局的リスク:気候変動からAIまで",
+   "organizer": "Oxford Martin School",
+   "date_start": "2027-02-03",
+   "format": "hybrid",
+   "themes": [
+    "climate_esg",
+    "geopolitics"
+   ],
+   "registration_note": "要事前登録",
+   "registration_note_en": "Registration required",
+   "registration_note_de": "Anmeldung erforderlich",
+   "url": "https://www.oxfordmartin.ox.ac.uk/events/goods-risks",
+   "summary_ja": "気候変動からAIに至る地球公共財と破局的リスクを取り上げ、地球の限界や転換点を基準にした国際条約が国際協調を強められるかを検討する。",
+   "summary_en": "Examines global public goods and catastrophic risks, from climate change to artificial intelligence, and asks whether treaties built around planetary boundaries and tipping points can strengthen international cooperation.",
+   "summary_de": "Untersucht globale öffentliche Güter und katastrophale Risiken – vom Klimawandel bis zur künstlichen Intelligenz – und fragt, ob auf planetare Grenzen und Kipppunkte gestützte Verträge die internationale Kooperation stärken können.",
+   "organizer_short": "Oxford Martin",
+   "title_short": "Global Public Goods Risks",
+   "importance": 1,
+   "speakers": [
+    {
+     "name": "Scott Barrett",
+     "org": null,
+     "role": null
+    }
+   ],
+   "source": "Oxford Martin School – Events",
+   "id": "ab4fb4c85b6d77bb",
+   "first_seen": "2026-12-17",
+   "notables": [],
+   "notable_tier": null
+  },
+  {
+   "date_end": "2027-07-09",
+   "time": "08:00",
+   "time_end": null,
+   "city": "Dublin",
+   "venue": "Central Bank of Ireland",
+   "fee": "unknown",
+   "fee_amount": null,
+   "open_to_public": null,
+   "registration_url": null,
+   "language": "en",
+   "country": "IE",
+   "title": "16th MoFiR Workshop on Banking",
+   "title_ja": "第16回MoFiR銀行ワークショップ",
+   "organizer": "MoFiR",
+   "date_start": "2027-07-08",
+   "format": "onsite",
+   "themes": [
+    "fin_markets"
+   ],
+   "registration_note": "論文募集中(締切 2027年1月31日)",
+   "registration_note_en": "Call for papers open (closes 31 January 2027)",
+   "registration_note_de": "Call for Papers läuft (Einreichungsfrist 31. Januar 2027)",
+   "url": "https://hub.cepr.org/events/16th-mofir-workshop-on-banking",
+   "summary_ja": "銀行業をテーマとする研究ワークショップ。開催場所は Central Bank of Ireland(ダブリン)。",
+   "summary_en": "Research workshop on banking, listed as taking place at the Central Bank of Ireland in Dublin.",
+   "summary_de": "Forschungsworkshop zum Thema Banken, angekündigt bei der Central Bank of Ireland in Dublin.",
+   "organizer_short": "MoFiR",
+   "title_short": "Banking Research Workshop",
+   "importance": 2,
+   "speakers": [],
+   "source": "CEPR – Centre for Economic Policy Research – Events",
+   "id": "c5cefbf2c7f5bc76",
+   "first_seen": "2026-12-17",
    "notables": [],
    "notable_tier": null
   }
