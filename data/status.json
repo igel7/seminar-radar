@@ -18,29 +18,29 @@
   "url": "",
   "ok": true,
   "found": 1,
-  "note": "Only the 3c3409 file was in scope. One event: BOFIT seminar 2027-01-12 10:30, Weizheng Lai (Trinity College Dublin). Already in ledger; returned as thin record only because the page adds the speaker's affiliation (TCD). City/venue/format not stated on the event entry, so left null (page footer address is Helsinki, not used). Calendar 'Statistics' items excluded (publication dates, not events)."
+  "note": "キャッシュ内の将来イベントは 2027-01-12 の BOFIT seminar 1件(Weizheng Lai)のみ。台帳と一致(既知・変化なし)。会場・都市はキャッシュに無し。"
  },
  {
   "name": "BaFin – Veranstaltungen",
   "url": "",
   "ok": false,
   "found": 0,
-  "note": "",
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints"
+  "note": "既知の12月分は実行日前に終了。新規なし",
+  "error": "tried: fetch(veranstaltungen_node.html 404), hints(代替URLなし), search(BaFin 2027検索: 新規BaFin主催なし)"
  },
  {
   "name": "Bank of Albania – Events",
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "Both cache files (1ff9f7 Events page, 3c30c5 RSS index) are news items, monetary-policy press-conference statements, past conference photo albums and rates. No upcoming events listed."
+  "note": "events キャッシュ(1ff9f7)は記者会見・報道・フラッグ掲載の過去分のみ。rss キャッシュ(3c30c5)はニュース一覧で対象イベント無し。"
  },
  {
   "name": "Banka Slovenije – Events",
   "url": "https://www.bsi.si/en/about-us/conferences-and-seminars",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0,
+  "note": "upcoming-events に 6 件: 金融統計・報告書の公表(Monthly Bulletin、Report on bank performance 等)2件・公表予定の記者会見系、博物館見学 2件。収載条件の除外対象のみ。BS|EF セミナーは現キャッシュに無し。"
  },
  {
   "name": "Berlin School of Economics – Events",
@@ -53,7 +53,7 @@
   "url": "",
   "ok": true,
   "found": 4,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "既知4件(DSEI Germany 2027、Digital Sustainability Summit、AIDAQ、DigiFin)が一致し変化なし。その他の Bitkom 行事(TRANSFORM、Smart Country Convention、Digital Health 系、eIDAS、Privacy 等)はテーマ不適合のため対象外。日付未定の Berlin Forum Recht・Da"
  },
  {
   "name": "Bruegel (Brussels) – Events",
@@ -73,22 +73,22 @@
   "name": "Bundesbank – Forum Bundesbank (Hauptverwaltungen)",
   "url": "https://www.bundesbank.de/de/bundesbank/hauptverwaltungen-filialen/veranstaltungen",
   "ok": true,
-  "found": 4,
-  "note": "Cached listing has 4 upcoming events, all already in data/known_events.json with unchanged title, date, city, URL and speakers: Hannover 2026-12-17 (Kimmel); Düsseldorf 2026-12-18 (Schneider); Rostock 2027-01-14 (Bleich); Berlin 2027-02-15 (Lux). Other items on the page are site navigation only. No new events or speakers. Cache contains no individual detail pages."
+  "found": 3,
+  "note": "収載条件に合致: 18.12.2026 Düsseldorf『Wachstum mit Nebenwirkungen』/ 14.01.2027 Rostock『Navigationshilfen im ETF-Dschungel』/ 15.02.2027 Berlin『Inflation im Alltag』。3件とも data/known_events.json に同タイトル・同日で既知、日付・"
  },
  {
   "name": "Bundesbank – Termine",
   "url": "",
   "ok": true,
-  "found": 3,
-  "note": "Cached page 1 of 3 (31 Beiträge total; pages 2-3 not in cache). Qualifying items: Hannover 2026-12-17 Forum talk (known), Virtual Event 2026-12-18 'Meet the Bundesbank experts ... December Forecast for Germany' (known; webinar-type), Düsseldorf 2026-12-18 China talk (known). Excluded: Leipzig exhibition, Monatsbericht/Deutschland-Prognose publication dates (21.12 and 18.12), children's tours and readings. No new events or speakers on this page. Pages 2-3 were not available, so later Termine items were not checked."
+  "found": 2,
+  "note": "収載候補: 18.12.2026 13:30–15:00 Virtual Event『Meet the Bundesbank experts to discuss the December “Forecast for Germany”』(オンラインのため地域要件なし。ウェビナー扱い。台帳に既知・時刻(開始)変化なしのため出力せず。キャッシュには終了時刻15:00があるが台帳に time_end 項"
  },
  {
   "name": "CBBH – Central Bank of Bosnia and Herzegovina – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "キャッシュはプレス一覧のみ。'The Future of Cash' 国際会議(content/read/1139)と 20th Anniversary 国際会議(content/read/1127)はタイトルのみで日付がキャッシュに無いため除外。詳細ページの取得で日付確認の余地あり。Call for Papers も日付なし。"
  },
  {
   "name": "CEBRA – Central Bank Research Association – Events",
@@ -122,15 +122,15 @@
   "name": "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 10,
-  "note": "2026-12-16 抽出済み"
+  "found": 9,
+  "note": "既知9件(EUDI Wallet 2027-01-28、Japan meets Berlin-Brandenburg 2027-02-25、Munichiwa! 7回)が一致し変化なし。除外: Hansakai No. 8(2027-01-14 Hamburg、Business After Hours の交流会)と 4. German-Japanese Business Reception 202"
  },
  {
   "name": "Deutsche Börse Group – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "一覧に該当イベントなし。Global Funding and Financing Summit (26–28 Jan 2027, Clearstream 関連) は台帳に未登録だが、開催地がキャッシュ上に無く地域判定できないため除外(要確認: 開催地が対象地域内と確認できれば収載候補)。Finanzkalender の 24.09.2026 は過去、Börse-Besuch・Anleger向けセミナーは通年・定型のため対象外。"
+  "note": "候補1件: Global Funding and Financing Summit, 26.–28. Januar 2027(Clearstream 案内へのリンクのみ)。キャッシュに開催地・会場・概要がないため地域要件(ドイツモード)を確認できず除外。台帳には未収載。Open Day 2026(24.09.2026)は終了済みで除外。他は年次・常設の案内のみ(Photography Founda"
  },
  {
   "name": "EBA – European Banking Authority – Events",
@@ -163,8 +163,8 @@
  {
   "name": "ECONtribute (Bonn/Köln) – Events",
   "ok": true,
-  "found": 1,
-  "note": "既知1件、変化なし"
+  "found": 2,
+  "note": "キャッシュ先頭10万字のみ確認(REST JSON 46万字中)"
  },
  {
   "name": "EIOPA (Frankfurt) – Events",
@@ -178,21 +178,21 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "CCP tokenised collateral公聴会(2027-01-07)はパリ開催のため地域外、収載せず"
+  "note": "今後の掲載は 2027-01-07 の 'Public hearing on the call for evidence on CCP tokenised collateral' 1件のみ(ハイブリッド、会場 ESMA Paris + オンライン)。地域ルール(対象外地域=フランスでの開催は収載しない)により除外。オンライン参加可能な点を重視して収載すべきと判断する場合は、この1件を追加できる(登"
  },
  {
   "name": "FNG – Forum Nachhaltige Geldanlagen (Berlin)",
-  "found": 5,
+  "found": 4,
   "ok": true,
-  "note": "5件とも台帳に既登録で変更なしのため出力なし: cric-Fachtagung 2026-12-17 (Frankfurt am Main)、cric Blended Finance 2027-01-21 (開催地は一覧に無し・台帳も city null)、10. Sustainable Investor Summit 2027 の Zürich 2027-02-09 / Wien 2027-03-09 / Frankfurt am Main 2027-05-04。除外: EBS Executive School の Zertifikatsprogramm 群(継続的な履修課程のため収載対象外と判断)。"
+  "note": "2027年の4件(cric e.V. Blended Finance 01/21、10. Sustainable Investor Summit Zürich 02/09・Wien 03/09・Frankfurt am Main 05/04)は台帳に既知で日付・都市に変化なし。台帳の city は 'Zurich'/'Vienna' の英語表記だが、本ページに正式名の記載は無いため変更していない("
  },
  {
   "name": "HNB – Croatian National Bank – Conferences",
   "url": "https://www.hnb.hr/en/about-us/events",
   "ok": false,
   "found": 0,
-  "note": "Cache file contains only site navigation and an empty events widget ('Showing 1 to 20 of 85 entries' with no rows). The event list is JS-rendered and no event entries were captured, so there is no readable event content. Needs re-capture with rendered content (or the events data source) before extraction.",
-  "error": "抽出不可: Cache file contains only site navigation and an empty events widget ('Showing 1 to 20 of 85 entries' with no rows). The event list is JS-rendered and no event entries were captured, so there is no readable event content. Needs re-capture with rendered content (or the events data source) before extraction. tried: fetch"
+  "note": "全文を読んだが、キャッシュはナビゲーションとフッターのみ。イベント一覧は 'Showing 1 to 20 of 85 entries' と表示されるが項目が描画されていない(JavaScript 読込の一覧)。イベントを1件も取得できていないため、ページ再取得か一覧の API/RSS 取得が必要。",
+  "error": "JS描画/CSSのみでイベント本文を読めず(Chromium描画済みでも空)。tried: fetch, hints, alt-paths"
  },
  {
   "name": "House of Finance (Goethe大) – Veranstaltungen",
@@ -220,21 +220,21 @@
   "url": "https://www.iwh-halle.de/veranstaltungen/",
   "ok": true,
   "found": 5,
-  "note": "2026-12-16 抽出済み"
+  "note": "2027-01-12/01-19/01-26/02-16 の IWH Research Seminar 4件は既知。台帳に無い登壇者所属(Oxford/UZH/FRBNY/HKU)が判明したため薄いレコードで出力。テーマは一般経済の研究セミナーとして real_economy を付与(演題未確定のため推定)。2027-02-25 IWH-Jahrestagung 2027 は既知で変化なし。"
  },
  {
   "name": "IfW Kiel – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 4,
-  "note": "Qualifying on page: Online-Briefing 'Konjunktur und Wachstum in Deutschland: Ausblick bis 2031' (17.12.2026), Kiel-CEPR seminars with Eric Monnet (14.01.2027), Martina Kirchberger (04.02.2027) and Kenza Benhima (04.03.2027). All 4 already in ledger; speakers already recorded, so none returned. Excluded: Aarhus-Kiel Workshop 2026 (invitation only, no programme); CEPR Applied Micro-Economic History Workshop and 2nd FYI Workshop (invitation-only research workshops, no talk titles); ASP course 'Topics in Quantitative Trade' (training course); KIEL-CEPR-World Bank AEDC (development economics, off-theme); 2nd Workshop on Economic Security, University of Osaka (1–2.04.2027, Japan, outside target region). Past: Kiel Research Seminar 15.12.2026, Global China Conversations #51 (10.12.2026)."
+  "found": 6,
+  "note": "対象の2027年イベント6件(Kiel-CEPR Monnet 01-14、Kirchberger 02-04、Benhima 03-04、CEPR Applied Micro-Economic History Workshop 02-25〜26、FYI Workshop 03-15〜16、ASP Topics in Quantitative Trade 03-18〜23)は全て台帳既知で変化なし"
  },
  {
   "name": "JDZB – 日独センター (Berlin) – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Readable listing, no qualifying events. Upcoming items excluded: Fortbildung für Japanischlehrkräfte (06.02.2027, teacher training), Pop-Up-Ausstellung 'Schrift in Bewegung' (exhibition, 07.12.2026–05.03.2027), JLPT Winter 2026 (exam), Open Monday (07.12.2026, past). Symposium 'Industrial Leadership through Middle-Power Cooperation' (07.12.2026) is past and already in ledger. Deutsch-Japanisches Forum 2026 (02–04.12.2026) is past."
+  "note": "今後の掲載は2027-02-06 の日本語教師向け研修(教員研修として除外)と、2026-12-07〜2027-03-05 のポップアップ展示(展示のため除外)のみ。他は過去分。"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
@@ -261,21 +261,21 @@
   "name": "NBU – National Bank of Ukraine – Research Events",
   "found": 0,
   "ok": true,
-  "note": "1頁目の5件は全て終了済み"
+  "note": "掲載の5件はすべて実行日より前(最新は 2026-12-09 の Open Research Seminar)。"
  },
  {
   "name": "National Bank of Serbia – Conferences",
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/konferencije/",
   "ok": true,
   "found": 0,
-  "note": "過去開催のみ"
+  "note": "掲載は 2009〜2012 年の過去の会議のみ。"
  },
  {
   "name": "National Bank of Serbia – Research Seminars (Belgrade Economics and Finance)",
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/seminari/",
   "ok": true,
   "found": 0,
-  "note": "告知セミナーなし"
+  "note": "ページに 'There are no seminars announced for the time being.' とあり予定なし。掲載は 2013〜2019 年の過去分のみ。"
  },
  {
   "name": "PIK – Potsdam-Institut für Klimafolgenforschung",
@@ -296,7 +296,7 @@
   "url": "https://safe-frankfurt.de/news-latest/events.html",
   "ok": true,
   "found": 4,
-  "note": "2026-12-16 抽出済み"
+  "note": "found 4 = 28 Apr / 11 May / 7-8 Jun / 28 Sep 2027, all already in ledger (11 May is also in ledger under House of Finance with same title/date/city/url), so nothing output. Villa Vigoni Conversation ("
  },
  {
   "name": "SNB – Swiss National Bank – Events",
@@ -316,7 +316,7 @@
   "name": "SUERF – Events",
   "ok": true,
   "found": 2,
-  "note": "Qualifying 2027 online e-lectures (Tokenized finance 2027-01-20; Fiscal risks 2027-02-23) are already in ledger with unchanged info (speakers on ledger row not on page; page shows none, kept). Excluded: 17-18 Jun 2027 Milan (Bocconi/SUERF, in-person) - Italy outside German-mode region. Recent-events list ends 07 Dec 2026 (past). Page has a 'Load more' button, so the list is truncated; later items may be missing from the cache."
+  "note": "20 Jan 2027 (Tokenized finance) and 23 Feb 2027 (Fiscal risks) are both online and in ledger. Only 23 Feb is output, because the page now gives a registration URL that the ledger lacks. 17-18 Jun 2027"
  },
  {
   "name": "Study Center Gerzensee – Events",
@@ -329,8 +329,8 @@
   "name": "Swiss Sustainable Finance (SSF) – Upcoming Events",
   "url": "https://www.sustainablefinance.ch/en/events/register-upcoming-ssf-events.html",
   "ok": true,
-  "found": 2,
-  "note": "2026-12-16 抽出済み"
+  "found": 3,
+  "note": "Output: the 23 Feb 2027 ZHAW/SSF webinar (new). Known and unchanged: 14 Jan 2027 Stewardship in Practice, Geneva (no named speakers), and 16 Jun 2027 SSF Annual Conference, Bern (ledger source 'SSF')."
  },
  {
   "name": "UNEP FI – Events",
@@ -350,8 +350,8 @@
   "name": "ZEW Mannheim – Veranstaltungen",
   "url": "https://www.zew.de/veranstaltungen",
   "ok": true,
-  "found": 9,
-  "note": "All 9 qualifying 2027 events are in ledger (Night Science 01-14; AI-assisted 01-19; Unternehmen in Deutschland 01-27; DISS 02-22/23; MaCCI 03-11/12; PEERS 05-03/04; Public Finance Conference 05-10/11; MCEE 05-12/13; ICT Conference 06-28/29). Speaker names match ledger in every case, so no thin records. One correction: ledger row for 'AI-assisted inventions...' had date_start 2027-01-14; the page shows 19.01.2027, so it is returned as a full record with the corrected date (title kept as in ledger). The page also gives affiliations for speakers (e.g. Universität Zürich, Boston College, PSE, Vanderbilt) that the ledger lacks; not returned since names are unchanged. Page location is not stated, so city stays null as in the ledger row."
+  "found": 10,
+  "note": "Output 8: 2 new (21 Jan 2027 Fabio Pieri; 8-9 Apr 2027 Ageing and Sustainable Finance 2027) and 6 thin speaker records. Known without speaker info, so not output: 22 Feb DISS and 11 Mar MaCCI. Ledger "
  },
  {
   "name": "appliedAI Institute (München) – Events",
@@ -363,10 +363,9 @@
  {
   "name": "dfv Euro Finance Group (Frankfurt) – Executive Events",
   "url": "https://www.dfv-eurofinance.com/executive-events/",
-  "ok": false,
-  "found": 0,
-  "note": "Cache file is the Frankfurt European Banking Congress landing page only: no dated event list. It names no dates for the 2027 congress (the page only says the congress is traditionally held on the penultimate Friday of November), so no event was created (no date guessing). Hosts and past speakers only. Other dfv cache files cover the event list.",
-  "error": "抽出不可: Cache file is the Frankfurt European Banking Congress landing page only: no dated event list. It names no dates for the 2027 congress (the page only says the congress is traditionally held on the penultimate Friday of November), so no event was created (no date guessing). Hosts and past speakers only. Other dfv cache files cover the event list. tried: fetch"
+  "ok": true,
+  "found": 1,
+  "note": "Nothing output. 'FRANKFURT meets DAVOS – The Summit 2027' has no date in the cache; the ledger holds 2027-01-20 (Davos), which is unchanged. 'HQ Trust Investors Forum 2027' has no date in the cache an"
  },
  {
   "name": "ifo Institut – Veranstaltungen",
@@ -378,16 +377,17 @@
  {
   "name": "Green and Sustainable Finance Cluster Germany (Frankfurt)",
   "url": "https://sustainablefinancecluster.com/en/events/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "2026-12-16 抽出済み"
+  "note": "キャッシュは全563,575字のうち先頭100,000字のみで、中身はほぼ CSS とページ head。イベント本文は1件も含まれず、2026年・2027年の日付も無い。全文取得または該当部分の再取得が必要。",
+  "error": "JS描画/CSSのみでイベント本文を読めず(Chromium描画済みでも空)。tried: fetch, hints, alt-paths"
  },
  {
   "name": "OeNB – Oesterreichische Nationalbank – Veranstaltungen",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "2026-12-16 抽出済み"
+  "note": "キャッシュは sitemap の先頭 100,000 字のみ(全 152,957 字)。保存分に含まれる veranstaltungen URL は 2021〜2024 年のみで、2026/2027 のイベントは確認できず。残り約 53,000 字は未取得のため件数 0 は未確認扱い。"
  },
  {
   "name": "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen",
@@ -401,137 +401,138 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Both files read. Upcoming page says 'Updates coming up shortly'; the archive file lists only 2022–2024 past events. Feed items are articles, not events. Nothing qualifies."
+  "note": "2ファイルとも読了。upcoming-events ページは「Updates coming up shortly」で予定なし。past-events アーカイブの最新は2024年10月の掲載まで。収載対象なし。"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
   "found": 7,
-  "note": "対象は 'About Japan' 等のオンラインWebinar 7件(14 Jan, 19 Jan, 26 Jan, 2 Feb, 9 Feb, 23 Feb, 2 Mar 2027)で、全件台帳に既登録・変更なしのため出力なし。14 Jan 2027 は日本語タイトルのウェビナーで、language は一覧から判断できず null 扱い(台帳側と同様)。除外: Nanotech / Smart Factory & Robotics / Green / Defence のビジネスミッション(日本現地開催)、WCM(日本現地)、Vulcanus 等の研修プログラム。"
+  "note": "2ファイルとも読了。12-18 以降の対象候補は7件(全てオンラインのウェビナー、既知で変化なし、出力せず): エネルギー市場の現状とエネルギー転換の見通し 2027-01-14 / 'About Japan' 270 2027-01-19 / 278 2027-01-26 / 279 2027-02-02 / 277 2027-02-09(Rescheduled) / 280 2027-02-2"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "11月ページは全件過去。12月ページで 2026-12-17 以降は理事会・統計発表・声明・ECB理事会出席等のみで、セミナー・会議形式の公開イベントなし。17 Dec の 'The Estonian Payment Forum meets' は非公開の会合として除外。"
+  "note": "2026年12月・11月のカレンダーを確認。12/18以降の項目は Board 面会、統計公表、経済見通し公表、Estonian Payment Forum の会合、紙幣新デザイン発表(ECB総裁)などで、収載条件(セミナー/会議/講演等)に該当しない。11月分は全て実施済み。"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
   "found": 9,
-  "note": "Listing page only (no per-event pages; url = https://forum.frankfurt-school.de/konferenzen/). 9 qualifying 2027 events on page: Performance Management & Controlling (17.02.27), Mittelstandsagenda 27, Capital Markets Day 27, Defence Finance 2027, Finanzdienstleister der nächsten Generation 27, NPL Forum 27, M&A und Private Equity 27, Fokus Aufsichtsrat 27, Risiko Geldwäsche 27. All 9 already in ledger with unchanged info, so none returned. Excluded: Advanced Management Programme (executive programme, not a seminar/conference); 2026 events and BAI Workshop (2.12.2026) are past. Page does not state per-event location; ledger uses city 'Frankfurt am Main' for these, which I did not re-emit. Flag for review: ledger has a 'Finanzdienstleister der nächsten Generation 27' entry dated 2027-04-21 that the current page does not support (page says 8 June 2027)."
+  "note": "今後の Frankfurt School Forum 会議9件(Performance Management & Controlling 02/17、Mittelstandsagenda 27 03/24、Capital Markets Day 27 04/28、Defence Finance 2027 05/12、Finanzdienstleister der nächsten Generati"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Upcoming seminars listed (4 and 5 Nov 2026) have already passed; the remaining entries are past seminars."
+  "note": "キャッシュの Upcoming seminars は 11-04 と 11-05 のみで実行日より前に終了。ページは2026-04-15 時点の掲載で更新が古い。'From Policy to Impact. Europe's Economic Future' は日付がキャッシュに無いため収載せず。"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
   "ok": true,
   "found": 0,
-  "note": "The page lists no upcoming events. It shows only a past-events link and publications."
+  "note": "キャッシュはナビゲーションと過去イベントへの案内のみで、掲載中のイベント記載なし。ledger に 2026-11-23 の既知イベントがあるが実行日より前で対象外。"
  },
  {
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 7,
-  "note": "Qualifying online or virtual roundtables: Future Growth (18 Jan 2027), Global Blockchain Policy WG report launch (26 Jan 2027), France and Europe in 2027 (3 Feb 2027), European banking resilience (4 Feb 2027), Latin America sovereign debt outlook (12 Feb 2027), Germany's economic outlook (23 Feb 2027), Switzerland's economic outlook (7 Apr 2027). Six are already in the ledger with no new speakers; only Switzerland's is new. Excluded for region: Hong Kong roundtable (London, 8 Mar 2027), SSA spring (Paris), Defence forum spring (London), Digital money summit (London), Nordic SSA (Stockholm), SSA autumn (Luxembourg), Defence forum autumn (London). The sub-sovereign forum (4 Nov 2027) shows no location on the page, so it is excluded."
+  "found": 0,
+  "note": "今後の掲載は 2027-01-18〜2027-09-15 の18件。キャッシュの一覧には開催地・形式・個別ページURLがなく、対象地域かどうか確認できないため件数に含めず。ledger 既知分も city は null。2027-02-23 Germany、2027-04-07 Switzerland など地域が推定できる回もあるが、個別ページ未確認のため要検証。2027-01-19 UK、202"
  },
  {
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
   "found": 4,
-  "note": "Four tax-law colloquia (2027-01-18, 03-08, 04-19, 06-07, Vienna) are already in ledger with unchanged date/time/speakers; not returned. Excluded: 'Cartoons that Mean Business' (exhibition, 01.10.2026-31.01.2027); 'Making Multicultural Workplaces Work', 'WU Master's Week', 'Get ready for summer term - SSC Semester Check-In' (no theme match / student services). Note for lead: the tax colloquia are law-faculty events; they were accepted in the ledger earlier, so they were counted as qualifying here."
+  "note": "The four Colloquium dates (18 Jan, 8 Mar, 19 Apr, 7 Jun 2027) are known, so only thin speaker records are output. The page has no per-event URLs, so the listing page URL is used. Excluded as not semin"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
   "url": "https://veranstaltungen.dena.de/",
   "ok": true,
   "found": 4,
-  "note": "Four qualifying events (KEDi Webinar Gebäudedigitalisierung 2027-01-26; Triathlon Kompakttraining 2027-02-18; SET Tech Festival 2027-03-11; dena Kongress 2027-11-01/02) are all in ledger with unchanged info; not returned. Excluded: KEDi Webinar 'Ungenutzte Energie?' on 2026-12-16 (ended before 2026-12-17); other December 2026 calendar items are past. Calendar shows no titled events after 16 Dec 2026."
+  "note": "26 Jan, 18 Feb, 11 Mar and 1 Nov 2027 are all in ledger with matching time, venue and URL, so nothing output. December 2026 entries are past."
  },
  {
   "name": "フランクフルト日本法人会 – 行事・活動",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "2026-12-16 抽出済み"
+  "note": "The only upcoming item, the 11 Jan 2027 New Year reception, is a social event and not a seminar, so it is excluded. The other listed items are before 2026-12-18 (e.g. the 14 Dec 2026 labour-law semina"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "Cache is the press-release archive only (2026); no event listings."
+  "note": "alt URL(プレスリリース一覧、〜2026-12-14)をWebFetchで取得、セミナー・会議告知0件",
+  "error": "代替URL: https://www.bnb.bg/AboutUs/PressOffice/POPressReleases/POPRDate/index.htm"
  },
  {
   "name": "Bank of Lithuania – Events",
   "url": "https://www.lb.lt/en/events",
   "ok": false,
   "found": 0,
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints",
-  "note": ""
+  "error": "tried: fetch(lb.lt event-calendar 403), hints(search方式), search(site:lb.lt: 12月以降の新規なし)",
+  "note": "新規なし"
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
   "url": "https://www.diw-berlin.de/de/diw_01.c.806339.de/veranstaltungen.html",
-  "ok": false,
-  "found": 17,
-  "note": "変化なし(差分検知によりスキップ)",
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints"
+  "ok": true,
+  "found": 19,
+  "note": "alt URL(diw.de, diw-berlin.deは301)をWebFetch。21件中20件が実行日以降、うち非公開のFeminizidmap Workshop除外。新規5件(Industriestandortパネル1/21、Berlin Macro Seminar 4/20,6/1,6/15,6/22)、他は既知で変化なし",
+  "error": "代替URL: https://www.diw.de/de/diw_01.c.806339.de/veranstaltungen.html"
  },
  {
   "name": "EPC – European Payments Council – Events",
   "url": "https://www.europeanpaymentscouncil.eu/events",
   "ok": false,
   "found": 0,
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints",
-  "note": ""
+  "error": "tried: hints(search方式・直接404/403継続), search(2027年のEPCウェビナーなし)",
+  "note": "新規なし"
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
   "url": "https://www.ewi.uni-koeln.de/de/termine-sitemap.xml",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0,
+  "note": "キャッシュはサイトマップXMLのみ。掲載されているのは各URLの lastmod(更新日時)であり開催日ではない。個別ページの日付がキャッシュに無いため出力0件。2026年以降の slug を持つ個別ページ(例: ewi-tagung-2027-..., saphyr-kick-off-webinar-..., workshop-ammoniak-mehr-als-ein-molekuel-gwi"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints",
-  "note": ""
+  "error": "tried: fetch(nbp.pl conferences: bot検知ページ), hints(co-host方式), search(2027年ワルシャワ開催なし)",
+  "note": "新規なし"
  },
  {
   "name": "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars",
   "url": "https://www.bnr.ro/en/24077-bears",
   "ok": false,
   "found": 0,
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints",
-  "note": ""
+  "error": "tried: hints(search方式・WAF継続), search(BEARS 2026-27日程なし)",
+  "note": "日程未確認のため出力なし"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "",
   "ok": true,
   "found": 4,
-  "note": "Qualifying online events: NBS-PRI-ECGI lecture (12 Jan 2027, 13:00-14:30 GMT, the page gives GMT), Defence and defence technology webinar (20 Jan 2027), PRI reporting webinar (16 Feb 2027), Sustainable finance policy webinar (25 Feb 2027). All four are already in the ledger with no new speakers. Excluded for region: PRI Investor Day (London), PRI in Person 2027 (Hong Kong), Malaysia industry event (Kuala Lumpur)."
+  "note": "対象の4件(NBS-PRI-ECGI 公開講演 2027-01-12、Defence webinar 2027-01-20、PRI reporting webinar 2027-02-16、Sustainable finance webinar 2027-02-25)は全件 known_events.json に既出で、日付・時刻・URLが一致するため出力なし。Defence webinar は形"
  },
  {
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
-  "found": 3,
-  "note": "3件既知で変化なし"
+  "found": 2,
+  "note": "対象: 2027-01-20 Frankfurt (Future Leaders - Credit outlook & networking)、2027-01-29〜31 Zermatt (Switzerland & Liechtenstein Region Winter Event 2027)。いずれも台帳既知で変化なしのため出力せず。London/Paris/Copenhagen/Milan/"
  },
  {
   "name": "Frankfurt School – Centre for Central Banking (CCB) – Events",
@@ -544,8 +545,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 22,
-  "note": "候補22件確認、新規採用1件(BIS-CEPR-Gerzensee)。他は既知"
+  "found": 16,
+  "note": "候補16件確認、新規採用2件(Frankfurt Digital Finance 2027, FIW Research Conference)。他は既知"
  },
  {
   "name": "手動取込",
@@ -564,8 +565,8 @@
   "name": "CPB – Netherlands Bureau for Economic Policy Analysis – Calendar",
   "url": "https://www.cpb.nl/en/calendar",
   "ok": true,
-  "found": 3,
-  "note": "4 hybrid seminars in 2027 (2027-01-14 EUROMOD, 2027-01-26 Air pollution, 2027-02-11 Place/Peers/Mental Health, 2027-03-16 Rent Sharing). All 4 are in the ledger with the same dates and speakers, so none returned. found=3 because the Place/Peers/Mental Health seminar (neighbourhood and mental health) matches none of the 9 themes and is excluded from the qualifying count."
+  "found": 4,
+  "note": "Hybrid seminar 4件(2027-01-14 EUROMOD、01-26 Air pollution、02-11 Place, Peers, and Mental Health、03-16 Rent Sharing)。全件が台帳に既知で、登壇者も一致。変化なし。"
  },
  {
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
@@ -586,14 +587,14 @@
   "url": "https://leidenasiacentre.nl/events/",
   "ok": true,
   "found": 0,
-  "note": "CKN Knowledge Session (16 Dec 2026) ended before 2026-12-17 and is excluded. The 'Dé Grote China Kennisquiz' (1 Mar 2027, Den Haag) is a quiz night, not a seminar format, so it is excluded."
+  "note": "2027-03-01 'Dé Grote China Kennisquiz'(Den Haag)はクイズイベントで、セミナー等の収載対象形式でなく経済テーマにも当たらないため除外。他の Upcoming は 2026-11-24 と 12-16 で過去分。"
  },
  {
   "name": "Tinbergen Institute – Events (Amsterdam/Rotterdam)",
   "url": "https://tinbergen.nl/events",
   "ok": true,
   "found": 17,
-  "note": "2026-12-16 抽出済み"
+  "note": "Output 16: 2 new (26 Jan 2027 11:30 Michael Evers; 16 Feb 2027 Federica Braccioli) and 14 thin speaker records for ledger events. Excluded: 3 Feb 2027 (title and speaker both TBA); 15 and 18 Jan 2027 "
  },
  {
   "name": "University of Amsterdam – Amsterdam School of Economics – Events",
@@ -607,8 +608,8 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "fetch_all失敗(403/404/薄い本文)。ラダー: ua-curl・検索系の代替手段は実行環境のauto modeに拒否され未実施。tried: fetch, hints",
-  "note": ""
+  "error": "tried: fetch(403), hints, search(2027年の告知なし)。ua-curlは環境の自動承認により不実施",
+  "note": "新規なし"
  },
  {
   "name": "LIIA – Latvian Institute of International Affairs (Riga) – Events",
@@ -622,7 +623,7 @@
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "Readable listing, but every dated event is on or before 27.08.2026 (e.g. LMC 2026 course, Baltic Indo-Pacific Forum 2026, EUEC 2026 video). No upcoming qualifying events."
+  "note": "キャッシュの掲載イベントは全て2026-08-27以前の過去分。今後の開催予定なし。"
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
