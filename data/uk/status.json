@@ -16,10 +16,9 @@
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": false,
-  "found": 0,
-  "note": "",
-  "error": "ソフト404/空殻(2026-12-18)。Chromium はサンドボックス無効のため描画を諦めた。検索で PRI Investor Day 2027(既知)を確認。tried: fetch, alt-paths, search"
+  "ok": true,
+  "found": 7,
+  "note": "Chromium描画"
  },
  {
   "name": "UNEP FI – Events",
@@ -32,22 +31,22 @@
   "name": "Bank of England – Events",
   "url": "https://www.bankofengland.co.uk/news/events",
   "ok": true,
-  "found": 3,
-  "note": "日次抽出(2026-12-18)"
+  "found": 0,
+  "note": ""
  },
  {
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "note": "今後の日程なし"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -61,15 +60,15 @@
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 1,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 3,
-  "note": "日次抽出(2026-12-18)"
+  "found": 12,
+  "note": "cepr.org/events 403のためhub.cepr.orgで取得"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -83,21 +82,21 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
-  "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "found": 1,
+  "note": ""
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
-  "found": 3,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "found": 2,
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -105,7 +104,7 @@
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -113,7 +112,7 @@
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -156,43 +155,44 @@
   "url": "https://www.fmg.ac.uk/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "No upcoming events"
  },
  {
   "name": "LSE – Systemic Risk Centre (SRC) – Events",
   "url": "https://www.systemicrisk.ac.uk/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "No upcoming events"
  },
  {
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 25,
-  "note": "日次抽出(2026-12-18)"
+  "found": 24,
+  "note": ""
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
   "name": "Oxford Martin School – Events",
   "url": "https://www.oxfordmartin.ox.ac.uk/events",
   "ok": true,
-  "found": 3,
-  "note": "日次抽出(2026-12-18)"
+  "found": 4,
+  "note": ""
  },
  {
   "name": "Cambridge Judge Business School – Events",
   "url": "https://www.jbs.cam.ac.uk/events/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "一覧が描画されず(フィルタUIのみの空殻)。tried: fetch, hints"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -213,14 +213,14 @@
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
   "found": 3,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
   "found": 26,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "Warwick Business School – Events",
@@ -234,7 +234,7 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search",
   "note": "2026-12-12: fetch 403、discovery 検索で補完"
  },
  {
@@ -250,21 +250,21 @@
   "ok": false,
   "found": 0,
   "note": "変化なし(差分検知によりスキップ) 2026-12-12: fetch 403、discovery 検索で補完",
-  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, alt-paths, search (2026-12-17 403継続・検索補完のみ) (2026-12-18 403継続・検索補完のみ)"
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "note": "一覧が空(サイトはアーカイブ化の記載)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
   "url": "https://www.centralbank.ie/events/upcoming-events",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "ESRI – Economic and Social Research Institute (Dublin) – Events",
@@ -285,7 +285,7 @@
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
   "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "Chromium描画"
  },
  {
   "name": "TheCityUK – Events",
@@ -306,7 +306,7 @@
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-18)"
+  "note": ""
  },
  {
   "name": "ISDA – Events",
@@ -318,16 +318,17 @@
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "日次抽出(2026-12-18)"
+  "note": "日次抽出(2026-12-18)",
+  "error": "403 Cloudflare。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-18)"
+  "note": "登壇者は名のみで補完見送り"
  },
  {
   "name": "JETRO London – Events",
@@ -375,29 +376,29 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 2,
-  "note": "日次抽出(2026-12-18)"
+  "found": 0,
+  "note": "対象外のみ"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "note": "統計公表日程のみ"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-18)"
+  "note": "イベント告知なし"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 13,
-  "note": "17クエリ。候補13件、新規採用0件(RegTech Live=有料業界会議、Battlespace=費用・資格不明で見送り、他は既知/対象外)"
+  "found": 11,
+  "note": "確認した候補11件は全て既知(新規採用0件)"
  },
  {
   "name": "手動取込",
