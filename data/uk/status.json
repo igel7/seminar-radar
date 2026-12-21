@@ -46,7 +46,7 @@
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-20)"
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -59,17 +59,16 @@
   "name": "IFS – Institute for Fiscal Studies – Events",
   "url": "https://ifs.org.uk/events",
   "ok": false,
-  "found": 1,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "found": 0,
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 40,
-  "note": "日次抽出(2026-12-20)",
-  "error": "代替URL: https://hub.cepr.org/events/upcoming-events"
+  "found": 12,
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -83,38 +82,38 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(2026-12-20)"
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(2026-12-20)"
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
-  "found": 2,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "found": 0,
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "Policy Exchange – Events",
@@ -169,16 +168,16 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 27,
-  "note": "日次抽出(2026-12-20)"
+  "found": 24,
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -190,10 +189,9 @@
  {
   "name": "Cambridge Judge Business School – Events",
   "url": "https://www.jbs.cam.ac.uk/events/",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-20)",
-  "error": "一覧が描画されず(ナビゲーションのみの空殻)。tried: fetch, hints"
+  "note": "日次抽出(2026-12-21) 一覧がJS描画でキャッシュに無し(要再確認)"
  },
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
@@ -220,8 +218,8 @@
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 31,
-  "note": "日次抽出(2026-12-20)"
+  "found": 25,
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -235,8 +233,8 @@
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "error": "403 Cloudflare。tried: fetch, hints, search",
-  "note": "日次(2026-12-20)"
+  "note": "日次(2026-12-20)",
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
@@ -251,14 +249,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "403 Cloudflare。tried: fetch, hints, search"
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(2026-12-20)"
+  "note": "日次抽出(2026-12-21) キャッシュに一覧なし(要再確認)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -319,17 +317,17 @@
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
-  "ok": true,
-  "found": 2,
+  "ok": false,
+  "found": 0,
   "note": "日次抽出(2026-12-20)",
-  "error": "代替URL: Chromium描画で取得(fetch_hints render: chromium)"
+  "error": "403 ボット対策。tried: fetch, search(機関名+イベント名の検索で補完。Chatham House 3件・IFS 2件・DAJF 2件は既知、Bayes 1件新規)"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
-  "found": 5,
-  "note": "日次抽出(2026-12-20)"
+  "found": 1,
+  "note": "日次抽出(2026-12-21)"
  },
  {
   "name": "JETRO London – Events",
@@ -377,8 +375,8 @@
   "name": "Suomen Pankki – Bank of Finland – Events calendar",
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
-  "found": 1,
-  "note": "日次抽出(2026-12-20)"
+  "found": 0,
+  "note": "日次抽出(2026-12-21) 形式不明のBOFITセミナーのみ"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
@@ -392,14 +390,14 @@
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "イベント告知なし"
+  "note": "日次抽出(2026-12-21) イベント告知なし"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 11,
-  "note": "確認した候補11件は全て既知または基準未満(新規採用0件)"
+  "found": 4,
+  "note": "候補約20件、新規採用2件(Climate Bonds CONNECT, Bayes AM Conf)。FT Summit・SMiは裏取り不足で見送り"
  },
  {
   "name": "手動取込",
