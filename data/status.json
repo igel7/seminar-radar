@@ -24,7 +24,7 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダーは実行環境の自動モードで拒否され未実施"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "Bank of Albania – Events",
@@ -54,8 +54,9 @@
  {
   "name": "Bruegel (Brussels) – Events",
   "url": "https://www.bruegel.org/events",
-  "ok": true,
-  "found": 1
+  "ok": false,
+  "found": 1,
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "Bundesbank – Forschungskonferenzen",
@@ -87,15 +88,16 @@
  {
   "name": "CEBRA – Central Bank Research Association – Events",
   "url": "https://cebra.org/events/upcoming/",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "対象外のみ"
+  "note": "対象外のみ",
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "CESifo (München) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 11,
+  "found": 15,
   "note": "変化なし(差分検知によりスキップ)"
  },
  {
@@ -185,7 +187,7 @@
   "url": "https://www.hnb.hr/en/about-us/events",
   "ok": false,
   "found": 0,
-  "error": "JS描画の殻のみ(一覧件数表示のみ)。tried: fetch, chromium, hints"
+  "error": "Cached page is a JS shell: navigation plus 'Showing 1 to 20 of 85 entries' but no event rows, titles or dates in the text. tried: fetch, chromium, hints"
  },
  {
   "name": "House of Finance (Goethe大) – Veranstaltungen",
@@ -204,7 +206,7 @@
   "name": "IW Köln – Institut der deutschen Wirtschaft – Veranstaltungen",
   "url": "https://www.iwkoeln.de/institut/veranstaltungen.html",
   "ok": true,
-  "found": 0,
+  "found": 1,
   "note": ""
  },
  {
@@ -218,7 +220,7 @@
   "name": "IfW Kiel – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 4,
+  "found": 7,
   "note": ""
  },
  {
@@ -363,14 +365,14 @@
   "url": "https://www.ifo.de/veranstaltungen",
   "ok": false,
   "found": 0,
-  "error": "カレンダー行がJS未描画の空殻。tried: fetch, hints"
+  "error": "JS-Hülle: cached page has no event list (empty calendar shell) tried: fetch, chromium, hints"
  },
  {
   "name": "Green and Sustainable Finance Cluster Germany (Frankfurt)",
   "url": "https://sustainablefinancecluster.com/en/events/",
   "ok": false,
   "found": 0,
-  "error": "キャッシュがCSS/JSのみでイベント本文を読めず。tried: fetch, chromium, hints"
+  "error": "Cached text (first 100,000 of 564,925 chars) contains only CSS/JS; no event titles or 2026/2027 dates readable. Full page not cached. tried: fetch, chromium, hints"
  },
  {
   "name": "OeNB – Oesterreichische Nationalbank – Veranstaltungen",
@@ -433,7 +435,7 @@
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
-  "found": 5
+  "found": 4
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -451,9 +453,10 @@
  {
   "name": "BNB – Bulgarian National Bank – Events",
   "url": "",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "一覧がプレスリリースのみ"
+  "note": "一覧がプレスリリースのみ",
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "Bank of Lithuania – Events",
@@ -461,7 +464,7 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダーは実行環境の自動モードで拒否され未実施"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "DIW Berlin – Veranstaltungen",
@@ -469,7 +472,7 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダーは実行環境の自動モードで拒否され未実施"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "EPC – European Payments Council – Events",
@@ -477,21 +480,22 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダーは実行環境の自動モードで拒否され未実施"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen",
   "url": "https://www.ewi.uni-koeln.de/de/termine-sitemap.xml",
-  "ok": true,
+  "ok": false,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "NBP – Narodowy Bank Polski – Conferences",
   "url": "https://nbp.pl/en/economic-education/conferences/",
   "ok": false,
   "found": 0,
-  "error": "bot検知。tried: fetch, hints, search(co-host)"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars",
@@ -499,7 +503,7 @@
   "ok": false,
   "found": 0,
   "note": "",
-  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダーは実行環境の自動モードで拒否され未実施"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
@@ -524,8 +528,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 9,
-  "note": "候補9件中既知8、新規採用1(ECB/BoC会議)"
+  "found": 12,
+  "note": "14検索・約12候補、新規採用1件"
  },
  {
   "name": "手動取込",
@@ -550,7 +554,7 @@
   "name": "DNB – De Nederlandsche Bank – Research Seminars",
   "url": "https://www.dnb.nl/en/research/research-seminars/",
   "ok": true,
-  "found": 1,
+  "found": 29,
   "note": "変化なし(差分検知によりスキップ)"
  },
  {
@@ -564,7 +568,7 @@
   "name": "LeidenAsiaCentre – Events",
   "url": "https://leidenasiacentre.nl/events/",
   "ok": true,
-  "found": 0,
+  "found": 1,
   "note": "変化なし(差分検知によりスキップ)"
  },
  {
@@ -585,7 +589,7 @@
   "url": "https://www.clingendael.org/events",
   "ok": false,
   "found": 0,
-  "error": "403。tried: fetch, hints, search"
+  "error": "本日の取得失敗(403/404/本文薄)。tried: fetch(fetch_all: 実ブラウザUA・alt_urls)。追加のラダー(検索等)は自動モードのサブエージェント起動拒否により未実施"
  },
  {
   "name": "LIIA – Latvian Institute of International Affairs (Riga) – Events",
