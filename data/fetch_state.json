@@ -2,7 +2,7 @@
  "_readme": "fetch_all.py が管理するソース別の内容ハッシュ台帳。手で編集しない。hash はキャッシュ本文テキストの sha256 先頭20桁。",
  "ECB – Conferences & seminars": {
   "url": "https://www.ecb.europa.eu/press/conferences/html/index.en.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.ecb.europa.eu/press/conferences/html/index.en.html": {
     "hash": "350b9541d36bdc0fe79c",
@@ -16,7 +16,7 @@
  },
  "ECB Banking Supervision (SSM) – Conferences & seminars": {
   "url": "https://www.bankingsupervision.europa.eu/press/conferences/html/index.en.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bankingsupervision.europa.eu/press/conferences/html/index.en.html": {
     "hash": "4904acb4ae922320773f",
@@ -30,21 +30,21 @@
  },
  "Bundesbank – Termine": {
   "url": "https://www.bundesbank.de/de/service/termine",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bundesbank.de/de/service/termine": {
-    "hash": "ebb00549cde765c498a0",
-    "chars": 85387,
+    "hash": "70f7a3a9a9c35cee1d8d",
+    "chars": 85137,
     "http": 200,
     "cache_file": "data/cache/bundesbank-termine-b4a507--70e681.txt",
-    "last_changed": "2026-12-23"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "Bundesbank – Forschungskonferenzen": {
   "url": "https://www.bundesbank.de/de/bundesbank/forschung/konferenzen/konferenzen-758656",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bundesbank.de/de/bundesbank/forschung/konferenzen/konferenzen-758656": {
     "hash": "1475bee15f1f37718845",
@@ -54,25 +54,25 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Bundesbank – Forum Bundesbank (Hauptverwaltungen)": {
   "url": "https://www.bundesbank.de/de/bundesbank/hauptverwaltungen-filialen/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bundesbank.de/de/bundesbank/hauptverwaltungen-filialen/veranstaltungen": {
-    "hash": "3e1c65b94a386d33b02d",
-    "chars": 83458,
+    "hash": "0b45ea17556bd446cbe1",
+    "chars": 83208,
     "http": 200,
     "cache_file": "data/cache/bundesbank-forum-bundesbank-hauptverwaltungen-1da0c6--a77329.txt",
-    "last_changed": "2026-12-19"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "ifo Institut – Veranstaltungen": {
   "url": "https://www.ifo.de/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.ifo.de/en/cesifo/cesifo-upcoming-conferences": {
     "hash": "b368a1ca53d614bdd87f",
@@ -90,7 +90,7 @@
  },
  "DIW Berlin – Veranstaltungen": {
   "url": "https://www.diw.de/de/diw_01.c.806339.de/veranstaltungen.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.diw.de/de/diw_01.c.806339.de/veranstaltungen.html": {
     "hash": "ad25376a4336ba3a6109",
@@ -111,7 +111,7 @@
  },
  "IfW Kiel – Veranstaltungen": {
   "url": "https://www.kielinstitut.de/de/institut/veranstaltungen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.kielinstitut.de/de/veranstaltungen/": {
     "hash": "eab8a7d5ada509d0a06e",
@@ -125,46 +125,46 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "RWI Essen – Veranstaltungen": {
   "url": "https://www.rwi-essen.de/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.rwi-essen.de/en/events/for-researchers/rwi-research-seminar": {
     "hash": "860067bf6cddfae0a6a1",
     "chars": 44492,
     "http": 200,
     "cache_file": "data/cache/rwi-essen-veranstaltungen-a6f45b--ab2229.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    },
    "https://www.rwi-essen.de/veranstaltungen": {
     "hash": "9e7459637afd21a4d5e4",
     "chars": 20324,
     "http": 200,
     "cache_file": "data/cache/rwi-essen-veranstaltungen-a6f45b--157f6b.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    },
    "https://www.rwi-essen.de/veranstaltungen/fuer-forschende/rwi-research-seminar": {
     "hash": "8a731b73c4bac96270da",
     "chars": 44432,
     "http": 200,
     "cache_file": "data/cache/rwi-essen-veranstaltungen-a6f45b--a8edb7.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    },
    "https://www.rwi-essen.de/en/events/": {
     "hash": "0f709b47870ab9ceace6",
     "chars": 19926,
     "http": 200,
     "cache_file": "data/cache/rwi-essen-veranstaltungen-a6f45b--d7382c.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "SAFE Frankfurt – Events": {
   "url": "https://safe-frankfurt.de/news-latest/events.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://safe-frankfurt.de/news-latest/events.html": {
     "hash": "f24cc5373d7b2c5e1f6d",
@@ -178,7 +178,7 @@
  },
  "IMFS Frankfurt – 全ての今後のイベント": {
   "url": "https://www.imfs-frankfurt.de/en/events/upcoming-events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.imfs-frankfurt.de/en/events/imfs-conferences/": {
     "hash": "8cdb0ec2a93d0f2105e4",
@@ -206,7 +206,7 @@
  },
  "House of Finance (Goethe大) – Veranstaltungen": {
   "url": "https://www.hof.uni-frankfurt.de/aktivitaeten/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.hof.uni-frankfurt.de/aktivitaeten/veranstaltungen": {
     "hash": "3d33d3a36db11228208b",
@@ -220,7 +220,7 @@
  },
  "SUERF – Events": {
   "url": "https://www.suerf.org/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.suerf.org/events/": {
     "hash": "9630553a5673c05a40f9",
@@ -234,7 +234,7 @@
  },
  "ZEW Mannheim – Veranstaltungen": {
   "url": "https://www.zew.de/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.zew.de/veranstaltungen": {
     "hash": "65d32e7212dd86f296b8",
@@ -248,7 +248,7 @@
  },
  "CFS – Center for Financial Studies (Frankfurt) – Events": {
   "url": "https://gfk-cfs.de/en/events/feed/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://gfk-cfs.de/en/events/feed/": {
     "hash": "0ff411d1ab473d14d905",
@@ -262,21 +262,21 @@
  },
  "Frankfurt School of Finance & Management – Events": {
   "url": "https://forum.frankfurt-school.de/konferenzen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://forum.frankfurt-school.de/konferenzen/": {
-    "hash": "6414d72610df2309c29f",
-    "chars": 8043,
+    "hash": "d0de91ad1ec93d718fcc",
+    "chars": 8041,
     "http": 200,
     "cache_file": "data/cache/frankfurt-school-of-finance-management-events-6ae95b--0ccfa3.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "CESifo (München) – Veranstaltungen": {
   "url": "https://www.ifo.de/en/cesifo/cesifo-upcoming-conferences",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.ifo.de/en/cesifo/cesifo-upcoming-conferences": {
     "hash": "093f2c9785384a5d3c6e",
@@ -286,11 +286,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Jacques Delors Centre (Hertie School, Berlin) – Events": {
   "url": "https://www.delorscentre.eu/en/events-at-the-jacques-delors-centre",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.delorscentre.eu/en/events-at-the-jacques-delors-centre": {
     "hash": "86576cfff8fe8e784cb3",
@@ -304,7 +304,7 @@
  },
  "IWH – Leibniz-Institut für Wirtschaftsforschung Halle – Veranstaltungen": {
   "url": "https://www.iwh-halle.de/veranstaltungen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.iwh-halle.de/ueber-das-iwh/veranstaltungen": {
     "hash": "4e3dd71cebcc68295d2a",
@@ -322,7 +322,7 @@
  },
  "BaFin – Veranstaltungen": {
   "url": "https://www.bafin.de/DE/DieBaFin/Service/Veranstaltungen/veranstaltungen_node.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bafin.de/DE/die-bafin/aktuelles-presse/veranstaltungen/veranstaltungen_node": {
     "hash": "03f4a90600a337be3cc6",
@@ -340,7 +340,7 @@
  },
  "EIOPA (Frankfurt) – Events": {
   "url": "https://www.eiopa.europa.eu/media/events_en",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.eiopa.europa.eu/media/events_en": {
     "hash": "78b8107f74d9eeda7234",
@@ -354,7 +354,7 @@
  },
  "SRB – Single Resolution Board – Events": {
   "url": "https://www.srb.europa.eu/en/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.srb.europa.eu/en/events": {
     "hash": "eb552b74811f44622c41",
@@ -368,7 +368,7 @@
  },
  "dfv Euro Finance Group (Frankfurt) – Executive Events": {
   "url": "https://www.dfv-eurofinance.com/executive-events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://tickets.dfv-eurofinance.com/EFW26/": {
     "hash": "5af301b0cb3298c2581b",
@@ -382,7 +382,7 @@
     "chars": 8839,
     "http": 200,
     "cache_file": "data/cache/dfv-euro-finance-group-frankfurt-executive-events-be926b--3318d4.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    },
    "https://frankfurt-ebc.com": {
     "hash": "fa736524865bfc1d0820",
@@ -392,25 +392,25 @@
     "last_changed": "2026-12-17"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "Deutsche Börse Group – Veranstaltungen": {
   "url": "https://www.deutsche-boerse.com/dbg-de/ueber-uns/deutsche-boerse-group/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.deutsche-boerse.com/dbg-de/ueber-uns/deutsche-boerse-group/veranstaltungen": {
-    "hash": "5bae5901bbc4b7bb2b1f",
+    "hash": "5f7e9b1766b0c86c1be5",
     "chars": 36677,
     "http": 200,
     "cache_file": "data/cache/deutsche-b-rse-group-veranstaltungen-8c76a2--a15adb.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "DGAP – Deutsche Gesellschaft für Auswärtige Politik – Veranstaltungen": {
   "url": "https://dgap.org/de/veranstaltungen",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://dgap.org/de/events": {
     "hash": "391f03430e0596a94ae2",
@@ -435,7 +435,7 @@
  },
  "EWI – Energiewirtschaftliches Institut an der Universität zu Köln – Veranstaltungen": {
   "url": "https://www.ewi.uni-koeln.de/de/veranstaltungen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.ewi.uni-koeln.de/de/ewi-energietagung/": {
     "hash": "3b5c2c544befe3a908c3",
@@ -452,11 +452,11 @@
     "last_changed": "2026-12-18"
    }
   },
-  "verdict": "FAIL-BLOCKED"
+  "verdict": "CHANGED"
  },
  "IW Köln – Institut der deutschen Wirtschaft – Veranstaltungen": {
   "url": "https://www.iwkoeln.de/institut/veranstaltungen.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.iwkoeln.de/institut/veranstaltungen.html": {
     "hash": "edb2e4dacffa677ceebc",
@@ -466,11 +466,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "FAIL-THIN"
  },
  "Bruegel (Brussels) – Events": {
   "url": "https://www.bruegel.org/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bruegel.org/events": {
     "hash": "2915eb4e3efc41c6dc27",
@@ -484,21 +484,21 @@
  },
  "OMFIF – Events/Meetings": {
   "url": "https://www.omfif.org/meetings/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.omfif.org/meetings/": {
-    "hash": "03d4b9e2ff3a6132cc45",
-    "chars": 18058,
+    "hash": "9583849a367ab0f4567b",
+    "chars": 18183,
     "http": 200,
     "cache_file": "data/cache/omfif-events-meetings-e2f113--ba62f4.txt",
-    "last_changed": "2026-12-23"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "BIS – Bank for International Settlements – Events": {
   "url": "https://www.bis.org/ifc/events.htm",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bis.org/ifc/events.htm": {
     "hash": "93185a6124231f5528ef",
@@ -512,7 +512,7 @@
  },
  "SNB – Swiss National Bank – Events": {
   "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.snb.ch/en/services-events/digital-services/event-schedule": {
     "hash": "4f0d2d98a8a5393b34f2",
@@ -522,11 +522,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "OeNB – Oesterreichische Nationalbank – Veranstaltungen": {
   "url": "https://www.oenb.at/en/Calendar.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.oenb.at/en/Calendar.html": {
     "hash": "6e21fcb814aae62f7a5d",
@@ -543,11 +543,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "CNB – Czech National Bank – Conferences, Seminars, Workshops": {
   "url": "https://www.cnb.cz/en/economic-research/conferences-seminars-and-workshops/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.cnb.cz/en/economic-research/conferences-seminars-and-workshops/": {
     "hash": "8fa2ff32a66f13d99c50",
@@ -557,17 +557,17 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "NBP – Narodowy Bank Polski – Conferences": {
   "url": "https://nbp.pl/en/economic-education/conferences/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "NBU – National Bank of Ukraine – Research Events": {
   "url": "https://bank.gov.ua/en/research/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://bank.gov.ua/en/research/events": {
     "hash": "b7f89339e25bcda055d3",
@@ -577,38 +577,38 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "NBS – Národná banka Slovenska – Events": {
   "url": "https://nbs.sk/en/research-at-nbs/seminars-and-conferences/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://nbs.sk/en/research-at-nbs/seminars-and-conferences/": {
     "hash": "ce743bacbb15b51cc654",
     "chars": 169972,
     "http": 200,
     "cache_file": "data/cache/nbs-n-rodn-banka-slovenska-events-75a128--f31b8d.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "Bank of Lithuania – Events": {
   "url": "https://www.lb.lt/en/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "Latvijas Banka – Research/Events": {
   "url": "https://www.macroeconomics.lv/research-seminars/research-seminars-latvijas-banka-2026",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.macroeconomics.lv/research-seminars/research-seminars-latvijas-banka-2026": {
-    "hash": "55535f033572b56ac1a1",
+    "hash": "d4a3c2bb5a50ef97cdef",
     "chars": 9905,
     "http": 200,
     "cache_file": "data/cache/latvijas-banka-research-events-2b3091--98e7f8.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://conference.bank.lv/": {
     "hash": "e853562b3bc236f27b06",
@@ -622,7 +622,7 @@
  },
  "Study Center Gerzensee – Events": {
   "url": "https://www.szgerzensee.ch/programs/conferences-events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.szgerzensee.ch/programs/conferences-events": {
     "hash": "276cbfd287bf3b085314",
@@ -636,7 +636,7 @@
  },
  "CEBRA – Central Bank Research Association – Events": {
   "url": "https://cebra.org/events/upcoming/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://cebra.org/events/upcoming/": {
     "hash": "251c4997c04c4639585a",
@@ -646,32 +646,32 @@
     "last_changed": "2026-12-22"
    }
   },
-  "verdict": "FAIL-THIN"
+  "verdict": "CHANGED"
  },
  "Eesti Pank (エストニア) – Events": {
   "url": "https://www.eestipank.ee/en/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.eestipank.ee/en/events": {
-    "hash": "0c50e46205a0cfd93ea8",
+    "hash": "4b498eaacb1f611b5d61",
     "chars": 6701,
     "http": 200,
     "cache_file": "data/cache/eesti-pank-events-512047--438120.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://www.eestipank.ee/en/calendar/2026/11": {
-    "hash": "8642bca67630d83e5eb0",
+    "hash": "ce0ec1148ac9993019fe",
     "chars": 10242,
     "http": 200,
     "cache_file": "data/cache/eesti-pank-events-512047--9138e0.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "MNB – Magyar Nemzeti Bank (ハンガリー) – Events": {
   "url": "https://www.mnb.hu/web/en/financial-stability/financial-stability-conference-2026",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.mnb.hu/web/en/financial-stability/financial-stability-conference-2026": {
     "hash": "dcb571f0f90e067556d0",
@@ -685,21 +685,21 @@
  },
  "NBR – National Bank of Romania (BEARSセミナー) – Conferences & Seminars": {
   "url": "https://www.bnr.ro/en/24077-bears",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bnr.ro/en/24077-bears": {
     "hash": "9c7fdf6835d436bffd0b",
     "chars": 23229,
     "http": 200,
     "cache_file": "data/cache/nbr-national-bank-of-romania-bears-conferences-sem-c0d71b--d48415.txt",
-    "last_changed": "2026-12-04"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "FAIL-THIN"
+  "verdict": "CHANGED"
  },
  "HNB – Croatian National Bank – Conferences": {
   "url": "https://www.hnb.hr/en/about-us/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.hnb.hr/en/about-us/events": {
     "hash": "d91cfda7d1c02e741582",
@@ -713,21 +713,21 @@
  },
  "BNB – Bulgarian National Bank – Events": {
   "url": "https://www.bnb.bg/AboutUs/PressOffice/POPressReleases/POPRDate/index.htm",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bnb.bg/AboutUs/PressOffice/POPressReleases/POPRDate/index.htm": {
-    "hash": "82445bf12b8139a67a1a",
-    "chars": 34255,
+    "hash": "8e1c795490ceaf432cac",
+    "chars": 34602,
     "http": 200,
     "cache_file": "data/cache/bnb-bulgarian-national-bank-events-6cee0a--51bdd1.txt",
-    "last_changed": "2026-12-23"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "FAIL-THIN"
+  "verdict": "CHANGED"
  },
  "National Bank of Serbia – Research Seminars (Belgrade Economics and Finance)": {
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/seminari/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/seminari/": {
     "hash": "4d0646ab107849a5d2dd",
@@ -741,7 +741,7 @@
  },
  "National Bank of Serbia – Conferences": {
   "url": "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/konferencije/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://nbs.rs/en/drugi-nivo-navigacije/publikacije-i-istrazivanja/konferencije/": {
     "hash": "25ac6749d57d50d08cd0",
@@ -755,7 +755,7 @@
  },
  "Banka Slovenije – Events": {
   "url": "https://www.bsi.si/en/about-us/conferences-and-seminars",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bsi.si/en/upcoming-events": {
     "hash": "c013e288c5ffb4c41e4e",
@@ -773,7 +773,7 @@
  },
  "CBBH – Central Bank of Bosnia and Herzegovina – Events": {
   "url": "https://www.cbbh.ba/press/AllNews",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.cbbh.ba/press/AllNews": {
     "hash": "7168b62530994d510711",
@@ -783,36 +783,36 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Bank of Albania – Events": {
   "url": "https://www.bankofalbania.org/Events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bankofalbania.org/": {
     "hash": "4c7bb361396c6f31e859",
     "last_changed": "2026-08-27"
    },
    "https://www.bankofalbania.org/Events/": {
-    "hash": "9230a5499f7d00110fda",
+    "hash": "f50c34689714ffa242c8",
     "chars": 32531,
     "http": 200,
     "cache_file": "data/cache/bank-of-albania-events-3faa36--1ff9f7.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://www.bankofalbania.org/rss_index.php?idstemp=CI-17857-30-1-550&k=17857&ln=1": {
-    "hash": "bb324ca984e36c06aec5",
+    "hash": "a44629cafd4e40c03881",
     "chars": 4661,
     "http": 200,
     "cache_file": "data/cache/bank-of-albania-events-3faa36--3c30c5.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "ECB – Payments & Markets / Digital Euro events": {
   "url": "https://www.ecb.europa.eu/paym/intro/events/html/index.en.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.ecb.europa.eu/press/intro/events/html/index.en.html": {
     "hash": "c6bb450392890a01b0f4",
@@ -830,13 +830,13 @@
  },
  "EPC – European Payments Council – Events": {
   "url": "https://www.europeanpaymentscouncil.eu/news-insights/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {},
   "verdict": "FAIL-HTTP"
  },
  "ECONtribute (Bonn/Köln) – Events": {
   "url": "https://www.econtribute.de/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://econtribute.de/events/": {
     "hash": "95a629d04355a7114268",
@@ -868,7 +868,7 @@
  },
  "Berlin School of Economics – Events": {
   "url": "https://berlinschoolofeconomics.de/home",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://berlinschoolofeconomics.de/home": {
     "hash": "eab03478fcd63da74bfb",
@@ -882,7 +882,7 @@
  },
  "Universität Mannheim – 経済学部イベント/セミナー": {
   "url": "https://www.vwl.uni-mannheim.de/en/research/research-seminars/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.vwl.uni-mannheim.de/en/research/research-seminars/": {
     "hash": "fac0332f74e8913be6e5",
@@ -896,42 +896,42 @@
     "chars": 29165,
     "http": 200,
     "cache_file": "data/cache/universit-t-mannheim-d7ce71--1d9070.txt",
-    "last_changed": "2026-12-11"
+    "last_changed": "2026-12-25"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "CHANGED"
  },
  "WU Wien (Wirtschaftsuniversität) – Events": {
   "url": "https://www.wu.ac.at/en/the-university/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.wu.ac.at/en/the-university/events": {
-    "hash": "3e12999db3da0b8e27f5",
+    "hash": "d3721e38e39439a2192f",
     "chars": 38280,
     "http": 200,
     "cache_file": "data/cache/wu-wien-wirtschaftsuniversit-t-events-a73107--5afd44.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "Green and Sustainable Finance Cluster Germany (Frankfurt)": {
   "url": "https://gsfc-germany.com/en/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://sustainablefinancecluster.com/en/events/": {
-    "hash": "9e60ca77b77cec6f74ce",
+    "hash": "9ef5f255145fb689d188",
     "chars": 564925,
     "http": 200,
     "cache_file": "data/cache/green-and-sustainable-finance-cluster-germany-fran-b9d7b5--ef2963.txt",
-    "last_changed": "2026-12-23"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "FNG – Forum Nachhaltige Geldanlagen (Berlin)": {
   "url": "https://www.forum-ng.org/en/termine",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.forum-ng.org/en/termine": {
     "hash": "358aa72acf1dbeabe178",
@@ -945,7 +945,7 @@
  },
  "PIK – Potsdam-Institut für Klimafolgenforschung": {
   "url": "https://www.pik-potsdam.de/en/news/events/public-events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.pik-potsdam.de/en/institute/departments/activities/gcet27": {
     "hash": "36ce36d9e566d305a670",
@@ -966,7 +966,7 @@
  },
  "Agora Energiewende (Berlin)": {
   "url": "https://www.agora-energiewende.org/news-events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.agora-energiewende.de/aktuelles/filter/tab-3": {
     "hash": "86e5e036a61b77c0ffa8",
@@ -1001,7 +1001,7 @@
  },
  "dena – Deutsche Energie-Agentur (Berlin)": {
   "url": "https://www.dena.de/infocenter/alle-veranstaltungen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://veranstaltungen.dena.de/": {
     "hash": "dac56f08ec4c9c8304e3",
@@ -1036,7 +1036,7 @@
  },
  "EBA – European Banking Authority – Events": {
   "url": "https://www.eba.europa.eu/publications-and-media/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.eba.europa.eu/publications-and-media/events": {
     "hash": "38143df7b61c9a8a6327",
@@ -1050,7 +1050,7 @@
  },
  "ESMA – Public Hearings": {
   "url": "https://www.esma.europa.eu/press-news/hearings",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.esma.europa.eu/press-news/hearings": {
     "hash": "43d964f07c4f3fb043de",
@@ -1064,7 +1064,7 @@
  },
  "Swiss Sustainable Finance (SSF) – Upcoming Events": {
   "url": "https://www.sustainablefinance.ch/en/events/register-upcoming-ssf-events.html",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.sustainablefinance.ch/en/events/register-upcoming-ssf-events.html": {
     "hash": "e7c136e694a0dc98137c",
@@ -1078,21 +1078,21 @@
  },
  "CEP – Council on Economic Policies (Zürich) – Events": {
   "url": "https://www.cepweb.org/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.cepweb.org/events/upcoming-events/": {
-    "hash": "f12874c968866ea0c46d",
+    "hash": "870173d8d076f96f531f",
     "chars": 46542,
     "http": 200,
     "cache_file": "data/cache/cep-council-on-economic-policies-z-rich-events-5b4111--c3965c.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://www.cepweb.org/events/": {
-    "hash": "48763feba4335d8af7ef",
+    "hash": "b008f4570c9235737a35",
     "chars": 55339,
     "http": 200,
     "cache_file": "data/cache/cep-council-on-economic-policies-z-rich-events-5b4111--37b846.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://www.cepweb.org/feed/": {
     "hash": "b1d04039ee0d14264d4e",
@@ -1106,14 +1106,14 @@
  },
  "PRI – Principles for Responsible Investment – Events": {
   "url": "https://www.unpri.org/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.unpri.org/events": {
-    "hash": "e85d23899b78e9e77769",
-    "chars": 6312,
+    "hash": "f90a6b47101854a4e153",
+    "chars": 6306,
     "http": 200,
     "cache_file": "data/cache/pri-principles-for-responsible-investment-events-60c10d--e5760a.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://public.unpri.org/news-and-events/upcoming-events/all-events-and-webinars": {
     "hash": "0a407e0d14e6e70f6505",
@@ -1127,7 +1127,7 @@
  },
  "UNEP FI – Events": {
   "url": "https://www.unepfi.org/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.unepfi.org/category/events/": {
     "hash": "7246bd60849fa30d71e5",
@@ -1145,7 +1145,7 @@
  },
  "appliedAI Institute (München) – Events": {
   "url": "https://www.appliedai-institute.de/en/participate/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.appliedai-institute.de/en/participate/events/": {
     "hash": "e27162b070f3d2d22186",
@@ -1159,7 +1159,7 @@
  },
  "Bitkom (Berlin) – Veranstaltungen": {
   "url": "https://www.bitkom.org/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.bitkom.org/events": {
     "hash": "692fd31538a635ad0646",
@@ -1173,49 +1173,49 @@
  },
  "MERICS – Mercator Institute for China Studies (Berlin) – Events": {
   "url": "https://merics.org/en/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://merics.org/en/events": {
-    "hash": "c5028a4d43fb0461af22",
-    "chars": 5489,
+    "hash": "37589701cee8e6f60b84",
+    "chars": 5225,
     "http": 200,
     "cache_file": "data/cache/merics-mercator-institute-for-china-studies-berlin-12d623--3b5d0d.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "フランクフルト日本法人会 – 行事・活動": {
   "url": "https://www.hojinkai.de/activities",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.hojinkai.de/activities": {
-    "hash": "9ead2b459deaaa9f0421",
-    "chars": 6639,
+    "hash": "d5af33f7401ebeba959a",
+    "chars": 6635,
     "http": 200,
     "cache_file": "data/cache/src-d81f51--fca699.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "JDZB – 日独センター (Berlin) – Veranstaltungen": {
   "url": "https://jdzb.de/de/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://jdzb.de/de/events": {
-    "hash": "464160e01a1f0a1fcf5c",
+    "hash": "5dd152fc94f61d8d7e5d",
     "chars": 8158,
     "http": 200,
     "cache_file": "data/cache/jdzb-berlin-veranstaltungen-b68cc9--983c49.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "DJW – Deutsch-Japanischer Wirtschaftskreis (Düsseldorf) – Veranstaltungen": {
   "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/": {
     "hash": "530f14c2028a75bb5fc7",
@@ -1229,28 +1229,28 @@
  },
  "EU-Japan Centre for Industrial Cooperation – Events/Webinars": {
   "url": "https://www.eu-japan.eu/tags/webinar",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.eu-japan.eu/tags/webinar": {
-    "hash": "b1aa662203b050c21863",
-    "chars": 16015,
+    "hash": "2a27ff609101f7361ea7",
+    "chars": 15765,
     "http": 200,
     "cache_file": "data/cache/eu-japan-centre-for-industrial-cooperation-events--69b9c5--d39cf4.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    },
    "https://www.eu-japan.eu/events": {
-    "hash": "e38a45c6fa63607ee863",
-    "chars": 13477,
+    "hash": "2db197fe3fddde3ec760",
+    "chars": 13369,
     "http": 200,
     "cache_file": "data/cache/eu-japan-centre-for-industrial-cooperation-events--69b9c5--a21973.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "BOFIT – Bank of Finland Institute for Emerging Economies – Events": {
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/?c=26,24,25",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/?c=26,24,25": {
     "hash": "31270fafed27f6ec6a78",
@@ -1278,7 +1278,7 @@
  },
  "ICMA – International Capital Market Association – Events": {
   "url": "https://www.icmagroup.org/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.icmagroup.org/events/": {
     "hash": "0b7572f497eed3abdb3b",
@@ -1288,11 +1288,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Frankfurt School – Centre for Central Banking (CCB) – Events": {
   "url": "https://www.frankfurt-school.de/en/research-and-faculty/research-centres/centre-for-central-banking",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.frankfurt-school.de/en/research-and-faculty/research-centres/centre-for-central-banking": {
     "hash": "613b3e699297f5ad46c3",
@@ -1306,7 +1306,7 @@
  },
  "DNB – De Nederlandsche Bank – Research Seminars": {
   "url": "https://www.dnb.nl/en/research/research-seminars/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.dnb.nl/en/research/research-seminars/": {
     "hash": "76b01dc11c3cc2d48f27",
@@ -1330,25 +1330,25 @@
     "last_changed": "2026-12-16"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "CPB – Netherlands Bureau for Economic Policy Analysis – Calendar": {
   "url": "https://www.cpb.nl/en/calendar",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.cpb.nl/en/calendar": {
-    "hash": "ea2adfc8376c76507004",
+    "hash": "720e718dde3d385d272d",
     "chars": 10745,
     "http": 200,
     "cache_file": "data/cache/cpb-netherlands-bureau-for-economic-policy-analysi-497364--274cbc.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "Tinbergen Institute – Events (Amsterdam/Rotterdam)": {
   "url": "https://tinbergen.nl/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://tinbergen.nl/events": {
     "hash": "2ef9c45c879e6c4bdab9",
@@ -1362,7 +1362,7 @@
  },
  "University of Amsterdam – Amsterdam School of Economics – Events": {
   "url": "https://ase.uva.nl/news--events/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://ase.uva.nl/news--events/events": {
     "hash": "69e2beb5b6d93f7fd289",
@@ -1372,11 +1372,11 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "ACES – Amsterdam Centre for European Studies (UvA) – Events": {
   "url": "https://aces.uva.nl/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://aces.uva.nl/events": {
     "hash": "3f57b5d03de26a4645cf",
@@ -1390,7 +1390,7 @@
  },
  "HCSS – The Hague Centre for Strategic Studies – Events": {
   "url": "https://hcss.nl/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://hcss.nl/events/": {
     "hash": "c405192c902dd412ea82",
@@ -1404,7 +1404,7 @@
  },
  "LeidenAsiaCentre – Events": {
   "url": "https://leidenasiacentre.nl/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://leidenasiacentre.nl/events/": {
     "hash": "3b51c07d9054559dd0f2",
@@ -1414,17 +1414,17 @@
     "last_changed": "2026-12-24"
    }
   },
-  "verdict": "CHANGED"
+  "verdict": "UNCHANGED"
  },
  "Clingendael – Netherlands Institute of International Relations – Events": {
   "url": "https://www.clingendael.org/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {},
   "verdict": "FAIL-BLOCKED"
  },
  "LIIA – Latvian Institute of International Affairs (Riga) – Events": {
   "url": "https://www.liia.lv/en/events",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.liia.lv/en/events": {
     "hash": "25ab3e525d77fb7df0b9",
@@ -1434,25 +1434,25 @@
     "last_changed": "2026-12-22"
    }
   },
-  "verdict": "UNCHANGED"
+  "verdict": "FAIL-THIN"
  },
  "ICDS – International Centre for Defence and Security (Tallinn) – Events": {
   "url": "https://icds.ee/en/category/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://icds.ee/en/category/events/": {
-    "hash": "a7f6120b9c0651687acb",
+    "hash": "7c23b2a2d542e86c1c28",
     "chars": 7634,
     "http": 200,
     "cache_file": "data/cache/icds-international-centre-for-defence-and-security-aca535--2039f1.txt",
-    "last_changed": "2026-12-24"
+    "last_changed": "2026-12-25"
    }
   },
   "verdict": "CHANGED"
  },
  "Infobalt – Lithuanian ICT association (Vilnius) – Events": {
   "url": "https://www.infobalt.lt/en/events/",
-  "last_fetch": "2026-12-24",
+  "last_fetch": "2026-12-25",
   "pages": {
    "https://www.infobalt.lt/en/events/": {
     "hash": "c2bda59b5d402914ee92",
