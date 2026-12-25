@@ -10,15 +10,15 @@
   "name": "OMFIF – Events/Meetings",
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
-  "found": 15,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 16,
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "UNEP FI – Events",
@@ -46,7 +46,7 @@
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -61,14 +61,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 11,
-  "note": "2026-12-24 抽出済み"
+  "found": 0,
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -82,14 +82,14 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 3,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 1,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "Chatham House – Events",
@@ -97,7 +97,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
@@ -105,7 +105,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
@@ -113,7 +113,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "Policy Exchange – Events",
@@ -168,8 +168,8 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 23,
-  "note": "2026-12-24 抽出済み"
+  "found": 20,
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -177,7 +177,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -203,9 +203,9 @@
  {
   "name": "KCL – Qatar Centre for Global Banking & Finance – Event series",
   "url": "https://www.kcl.ac.uk/events/series/qatar-centre-for-global-banking-finance-event-series",
-  "ok": true,
+  "ok": false,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "error": "429 (2026-12-25)。tried: fetch, ua-curl"
  },
  {
   "name": "Imperial College Business School – Events",
@@ -219,7 +219,7 @@
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
   "found": 25,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -234,14 +234,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
   "url": "https://mmf.ac.uk/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "IEA – Institute of Economic Affairs – Upcoming events",
@@ -249,14 +249,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完)"
+  "error": "Cloudflare等で403(日次 2026-12-24)。tried: fetch, ua-curl, hints, search(discovery で補完) | 2026-12-25 再確認: fetch, ua-curl, hints, search(discovery) すべて403/429"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "一覧が空(JS描画の可能性、要確認)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -326,7 +326,7 @@
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "JETRO London – Events",
@@ -375,28 +375,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "抽出済み(2026-12-25)"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 40,
-  "note": "約40候補を確認、新規採用1件(LSE Huth)。他は既知または地域/日付未確認で除外"
+  "found": 13,
+  "note": "候補13件、新規採用1件(LSE-Kiel-CEPR。他は既知/日付未確認)"
  },
  {
   "name": "手動取込",
