@@ -575,10 +575,10 @@
  },
  "https://www.bundesumweltministerium.de/veranstaltung/zukunftskongress-spannungswechsel": {
   "event_id": "d5a66a1905edd2e8",
-  "http": 200,
-  "last": "2026-11-29",
-  "result": "ok",
-  "tries": 1
+  "http": 404,
+  "last": "2026-12-26",
+  "result": "FAIL-HTTP",
+  "tries": 2
  },
  "https://www.cepweb.org/from-bletchley-park-to-geneva-lessons-from-the-ai-summits": {
   "event_id": "bd2b014ce31227c0",
@@ -924,11 +924,11 @@
   "tries": 5
  },
  "https://www.eu-japan.eu/events-eu-japan-centre": {
-  "event_id": "7ec62ec930c326f9",
+  "event_id": "bf613db13d07330a",
   "http": 200,
-  "last": "2026-12-19",
+  "last": "2026-12-26",
   "result": "ok",
-  "tries": 3
+  "tries": 4
  },
  "https://www.eventbrite.at/e/vorarlberger-wirtschaftsforum-2026-tickets-1978880309275": {
   "event_id": "7807908f69a0ca86",
@@ -968,9 +968,9 @@
  "https://www.forum-ng.org/en/termine/veranstaltung/10-sustainable-investor-summit-2027-zuerich": {
   "event_id": "1c2add41e67059c1",
   "http": 200,
-  "last": "2026-11-11",
+  "last": "2026-12-26",
   "result": "ok",
-  "tries": 1
+  "tries": 2
  },
  "https://www.forum-ng.org/en/termine/veranstaltung/bmluk-oesterreich-webinar-emission-performance-of-austrian-equity-funds-presentation-of-the-results-of-the-i-peps-pilot-study": {
   "event_id": "b4aac141364a8e3e",
@@ -1585,6 +1585,13 @@
   "event_id": "8310da2e737557a7",
   "http": 200,
   "last": "2026-12-24",
+  "result": "ok",
+  "tries": 1
+ },
+ "https://www.omfif.org/meetings/thailands-economic-outlook-and-monetary-policy-priorities": {
+  "event_id": "31b7bc84e8d24a89",
+  "http": 200,
+  "last": "2026-12-26",
   "result": "ok",
   "tries": 1
  },
