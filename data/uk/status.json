@@ -11,15 +11,14 @@
   "url": "https://www.omfif.org/meetings/",
   "ok": true,
   "found": 16,
-  "note": "抽出済み(2026-12-25)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "PRI – Principles for Responsible Investment – Events",
   "url": "https://www.unpri.org/events",
-  "ok": false,
-  "found": 0,
-  "note": "抽出済み(2026-12-25)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints"
+  "ok": true,
+  "found": 5,
+  "note": "全て既知・変更なし(Chromium描画)"
  },
  {
   "name": "UNEP FI – Events",
@@ -47,7 +46,7 @@
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "今後のイベントなし"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -62,14 +61,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints, search"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
   "found": 12,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "全て既知・変更なし"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -83,14 +82,14 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "既知・変更なし"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "既知・変更なし"
  },
  {
   "name": "Chatham House – Events",
@@ -98,7 +97,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints, search"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "RUSI – Royal United Services Institute – Events",
@@ -106,7 +105,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints, search"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "IISS – International Institute for Strategic Studies – Events",
@@ -114,7 +113,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints, search"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "Policy Exchange – Events",
@@ -169,8 +168,8 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 21,
-  "note": "日次抽出(CHANGED/復旧)"
+  "found": 23,
+  "note": "全て既知・変更なし"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -178,7 +177,7 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "Oxford Martin School – Events",
@@ -197,17 +196,16 @@
  {
   "name": "Bennett School of Public Policy (Cambridge) – Events",
   "url": "https://www.bennettschool.cam.ac.uk/events/",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints"
+  "note": "2027年の告知2件(詳細情報なし)は個別ページ確認待ちで除外"
  },
  {
   "name": "KCL – Qatar Centre for Global Banking & Finance – Event series",
   "url": "https://www.kcl.ac.uk/events/series/qatar-centre-for-global-banking-finance-event-series",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Imperial College Business School – Events",
@@ -220,8 +218,8 @@
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 25,
-  "note": "日次抽出(CHANGED/復旧)"
+  "found": 24,
+  "note": "全て既知・変更なし"
  },
  {
   "name": "Warwick Business School – Events",
@@ -236,14 +234,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "MMF – Money Macro and Finance Society",
   "url": "https://mmf.ac.uk/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-25)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "IEA – Institute of Economic Affairs – Upcoming events",
@@ -251,14 +249,14 @@
   "ok": false,
   "found": 0,
   "note": "日次(2026-12-20)",
-  "error": "取得失敗(403/ボット対策・JS殻・ソフト404)。tried: fetch, hints"
+  "error": "取得失敗(403/ボット対策)。tried: fetch, hints, search"
  },
  {
   "name": "UK in a Changing Europe (UKICE) – Events",
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "キャッシュにイベント記載なし"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -307,28 +305,28 @@
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 2,
-  "note": "2026-12-24 抽出済み"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "ISDA – Events",
   "url": "https://www.isda.org/events/",
   "ok": true,
   "found": 1,
-  "note": "2026-12-24 抽出済み"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "2026-12-24 抽出済み"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "既知・変更なし"
  },
  {
   "name": "JETRO London – Events",
@@ -342,7 +340,7 @@
   "url": "https://www.soas.ac.uk/about/whats-on",
   "ok": true,
   "found": 0,
-  "note": "2026-12-24 抽出済み"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "CBBC – China-Britain Business Council – Events",
@@ -363,7 +361,7 @@
   "url": "https://www.norges-bank.no/en/topics/Research/Conferences/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Danmarks Nationalbank – Research events",
@@ -377,28 +375,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "統計公表が大半。BOFITセミナー1/12は形式・都市不明で除外"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(CHANGED/復旧)"
+  "note": "公表物のみでイベントなし"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 10,
-  "note": "候補10件確認・全て既知または日付/場所未確認のため新規採用0件"
+  "found": 7,
+  "note": "候補7件は全て既知。新規採用0件"
  },
  {
   "name": "手動取込",
