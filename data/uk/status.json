@@ -18,7 +18,7 @@
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 5,
-  "note": "全て既知・変更なし(Chromium描画)"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "UNEP FI – Events",
@@ -46,7 +46,7 @@
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "今後のイベントなし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
@@ -67,8 +67,8 @@
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 12,
-  "note": "全て既知・変更なし"
+  "found": 2,
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Resolution Foundation – Events",
@@ -82,14 +82,14 @@
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "既知・変更なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 1,
-  "note": "既知・変更なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Chatham House – Events",
@@ -169,7 +169,7 @@
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
   "found": 23,
-  "note": "全て既知・変更なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
@@ -198,7 +198,7 @@
   "url": "https://www.bennettschool.cam.ac.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "2027年の告知2件(詳細情報なし)は個別ページ確認待ちで除外"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "KCL – Qatar Centre for Global Banking & Finance – Event series",
@@ -219,7 +219,7 @@
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
   "found": 24,
-  "note": "全て既知・変更なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Warwick Business School – Events",
@@ -256,7 +256,7 @@
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "キャッシュにイベント記載なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -283,8 +283,8 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 1,
+  "note": "抽出済み(日次)"
  },
  {
   "name": "TheCityUK – Events",
@@ -303,9 +303,10 @@
  {
   "name": "ICMA – International Capital Market Association – Events",
   "url": "https://www.icmagroup.org/events/",
-  "ok": true,
+  "ok": false,
   "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "変化なし(差分検知によりスキップ)",
+  "error": "取得失敗(/events/ が404継続)。tried: fetch, ua-curl, hints, alt-paths, search"
  },
  {
   "name": "ISDA – Events",
@@ -326,7 +327,7 @@
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "既知・変更なし"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "JETRO London – Events",
@@ -347,7 +348,7 @@
   "url": "https://www.cbbc.org/events",
   "ok": true,
   "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "Sveriges Riksbank – Conferences",
@@ -375,28 +376,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 0,
-  "note": "統計公表が大半。BOFITセミナー1/12は形式・都市不明で除外"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "抽出済み(日次)"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "公表物のみでイベントなし"
+  "note": "変化なし(差分検知によりスキップ)"
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": "候補7件は全て既知。新規採用0件"
+  "found": 34,
+  "note": "候補34件中、新規採用1件(商用セミナー2件は対象外として不採用)"
  },
  {
   "name": "手動取込",
