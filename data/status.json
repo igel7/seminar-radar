@@ -33,14 +33,14 @@
   "url": "https://www.bankofalbania.org/Events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Banka Slovenije – Events",
   "url": "https://www.bsi.si/en/about-us/conferences-and-seminars",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Berlin School of Economics – Events",
@@ -53,8 +53,8 @@
   "name": "Bitkom (Berlin) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 2,
-  "note": "全て既知"
+  "found": 4,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Bruegel (Brussels) – Events",
@@ -81,15 +81,15 @@
   "name": "Bundesbank – Termine",
   "url": "",
   "ok": true,
-  "found": 1,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "found": 2,
+  "note": "1ページ目のみ取得。新規1件(Frühstartrente)"
  },
  {
   "name": "CBBH – Central Bank of Bosnia and Herzegovina – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "CEBRA – Central Bank Research Association – Events",
@@ -102,15 +102,15 @@
   "name": "CESifo (München) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 15,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 0,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "CFS – Center for Financial Studies (Frankfurt) – Events",
   "url": "https://gfk-cfs.de/en/events/feed/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "CNB – Czech National Bank – Conferences, Seminars, Workshops",
@@ -131,7 +131,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "EBA – European Banking Authority – Events",
@@ -192,7 +192,7 @@
   "url": "https://www.hnb.hr/en/about-us/events",
   "ok": true,
   "found": 0,
-  "note": "一覧ウィジェット未描画(85件表示のみ)。discoveryで補完"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "House of Finance (Goethe大) – Veranstaltungen",
@@ -213,7 +213,7 @@
   "url": "https://www.iwkoeln.de/institut/veranstaltungen.html",
   "ok": true,
   "found": 1,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "IWH – Leibniz-Institut für Wirtschaftsforschung Halle – Veranstaltungen",
@@ -226,14 +226,15 @@
   "name": "IfW Kiel – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": ""
+  "found": 10,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "JDZB – 日独センター (Berlin) – Veranstaltungen",
   "url": "",
   "ok": true,
-  "found": 0
+  "found": 0,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Jacques Delors Centre (Hertie School, Berlin) – Events",
@@ -364,21 +365,21 @@
   "url": "https://www.dfv-eurofinance.com/executive-events/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "ifo Institut – Veranstaltungen",
   "url": "https://www.ifo.de/veranstaltungen",
-  "ok": false,
+  "ok": true,
   "found": 0,
-  "error": "カレンダー行が空。tried: fetch, hints"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Green and Sustainable Finance Cluster Germany (Frankfurt)",
   "url": "https://sustainablefinancecluster.com/en/events/",
   "ok": false,
   "found": 0,
-  "error": "キャッシュ565k字はCSSのみでイベント一覧を読めず。tried: fetch, ua-curl, hints"
+  "error": "キャッシュはCSSのみでイベント一覧を読めず。tried: fetch, ua-curl, hints, search"
  },
  {
   "name": "OeNB – Oesterreichische Nationalbank – Veranstaltungen",
@@ -399,41 +400,41 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "EU-Japan Centre for Industrial Cooperation – Events/Webinars",
   "url": "",
   "ok": true,
-  "found": 7,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "found": 12,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Eesti Pank (エストニア) – Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Frankfurt School of Finance & Management – Events",
   "url": "",
   "ok": true,
-  "found": 9,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "found": 10,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Latvijas Banka – Research/Events",
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "MERICS – Mercator Institute for China Studies (Berlin) – Events",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "OMFIF – Events/Meetings",
@@ -446,8 +447,8 @@
   "name": "WU Wien (Wirtschaftsuniversität) – Events",
   "url": "",
   "ok": true,
-  "found": 4,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "found": 0,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "dena – Deutsche Energie-Agentur (Berlin)",
@@ -461,7 +462,7 @@
   "url": "",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "BNB – Bulgarian National Bank – Events",
@@ -526,7 +527,7 @@
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 2,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Frankfurt School – Centre for Central Banking (CCB) – Events",
@@ -539,8 +540,8 @@
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 17,
-  "note": "候補約17件を確認、新規採用1件(DIEM 2027 Dubrovnik)。他は全て known_events 掲載済み、または対象外(商業/見本市/日付不確定/対象地域外)。検索は計約20回(深掘り: topic 4・5)",
+  "found": 14,
+  "note": "候補約14件は全て既知。新規0件。15クエリ",
   "error": null
  },
  {
@@ -554,8 +555,8 @@
   "name": "ACES – Amsterdam Centre for European Studies (UvA) – Events",
   "url": "https://aces.uva.nl/events",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 2,
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "CPB – Netherlands Bureau for Economic Policy Analysis – Calendar",
@@ -569,7 +570,7 @@
   "url": "https://www.dnb.nl/en/research/research-seminars/",
   "ok": true,
   "found": 29,
-  "note": "キャッシュ上の今後の表が空(Chromium描画)。既知イベントは台帳に保持、found は前回を引き継ぎ"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "HCSS – The Hague Centre for Strategic Studies – Events",
@@ -618,13 +619,13 @@
   "url": "https://icds.ee/en/category/events/",
   "ok": true,
   "found": 0,
-  "note": "日次抽出(既知イベントは再出力せず)"
+  "note": "日次巡回で抽出済み(新規なし)"
  },
  {
   "name": "Infobalt – Lithuanian ICT association (Vilnius) – Events",
   "url": "https://www.infobalt.lt/en/events/",
   "ok": true,
   "found": 4,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "日次巡回で抽出済み(新規なし)"
  }
 ]
