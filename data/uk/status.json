@@ -4,7 +4,7 @@
   "url": "https://www.suerf.org/events/",
   "ok": true,
   "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "対象は Tokenized finance（1/20 オンライン・既知）と Fiscal risks（2/23 オンライン・既知）。Central banking after two turbulent decades（2027-06-17/18、Milan、in-person）は英国モード対象外のため除外。"
  },
  {
   "name": "OMFIF – Events/Meetings",
@@ -18,7 +18,7 @@
   "url": "https://www.unpri.org/events",
   "ok": true,
   "found": 5,
-  "note": "抽出済み(2026-12-31)"
+  "note": "対象は NBS-PRI-ECGI 講義(1/12)・防衛テクノロジーのウェビナー(1/20。形式は 'webinar' からオンラインと判断)・PRI reporting(2/16)・サステナブルファイナンス政策(2/25)・PRI Investor Day 2027(6/22・ロンドン)。全件既知。PRI in Person 2027(香港)と Malaysia の業界イベントは地域外のため除外。"
  },
  {
   "name": "UNEP FI – Events",
@@ -31,72 +31,70 @@
   "name": "Bank of England – Events",
   "url": "https://www.bankofengland.co.uk/news/events",
   "ok": true,
-  "found": 5,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 4,
+  "note": "Cache lists 5 items. 19 Jan 2027 curator-led museum tour excluded (not a seminar/conference). Remaining 4 (Leeds–BoE workshop 2027-02-17, DEI conference 2027-03-22, Dynare conference 2027-05-12, ECONDAT spring meeting 2027-05-17) are all present in known_events.json with unchanged date/url, so none output. The DEI conference is borderline on theme fit; counted because the known list already holds it."
  },
  {
   "name": "Bank of England – Upcoming external events involving Bank staff",
   "url": "https://www.bankofengland.co.uk/events/upcoming-events",
   "ok": true,
   "found": 1,
-  "note": "抽出済み(2026-12-31)"
+  "note": "Only Sarah Breeden speech and Q&A at UK Finance, London, 2027-01-11 13:00. Present in known_events.json with unchanged fields, so not output. Statistics and publication entries excluded."
  },
  {
   "name": "FCA – Financial Conduct Authority – Events",
   "url": "https://www.fca.org.uk/events",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-31)"
+  "note": "Only the Annual Public Meeting 2026 (6 Oct 2026, past) and past webinars/conferences are listed. No upcoming event in the cache. The webinars page was not in the cache."
  },
  {
   "name": "NIESR – National Institute of Economic and Social Research – Events",
   "url": "https://niesr.ac.uk/events",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "ページ上の今後のイベントは0件(表示は2026-12-17 までの過去分のみ)"
  },
  {
   "name": "IFS – Institute for Fiscal Studies – Events",
   "url": "https://ifs.org.uk/events",
   "ok": false,
   "found": 1,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(機関名+イベント名: IFS event 2027 Eventbrite/Deaton/Budget briefing)。IFS Public Economics Day 2027(2027-01-08)のみ確認、既知。Eventbrite掲載は見つからず。difference-in-differences course(1/20)はコースのため除外 tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
   "name": "CEPR – Centre for Economic Policy Research – Events",
   "url": "https://cepr.org/events",
   "ok": true,
-  "found": 5,
-  "note": "抽出済み(2026-12-31)"
+  "found": 13,
+  "note": "6ファイル(一覧ページ0〜5)を読了。found 13 = STEG Manchester / ReCIPE Oxford / LSE-Kiel-CEPR(所在地は一覧に無く、既知台帳の London を採用) / VDEV-CEPR-BREAD 86〜92(オンライン7件) / VSME Seminar 16・17 / 16th MoFiR Dublin。出力は VSME Seminar 16 の題名表記(既知 'Boccola' → ページ通り 'Bocola')のみ。所在地が一覧に無い回(AXA 'Tomorrow's Europe' 1/13、Kiel-CEPR 1/31、BIS-CEPR-Gerzensee 5/2、ERWIT、Sovereign Bond Markets 等)は対象地域の確認不可のため除外。'International Macro History Online Seminar Series'(既知 2027-02-10)は現一覧では Call for Papers(締切 2027-01-08)のため、既知の日付の妥当性を要確認。CfP・記念日程のみの回は除外。"
  },
  {
   "name": "Resolution Foundation – Events",
   "url": "https://www.resolutionfoundation.org/events/",
   "ok": true,
   "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2027-01-05 Prices, productivity and population change / 01-07 Bringing Manchesterism to Britain / 01-14 Beyond the wage floor。いずれも known.json と日付・時刻・都市が一致し変化なしのため出力せず。過去開催分は除外"
  },
  {
   "name": "Institute for Government – Events",
   "url": "https://www.instituteforgovernment.org.uk/our-events",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-12-31)"
+  "note": "known と一致し出力せず: 2027-01-13 Government 2027 (annual conference)、2027-01-27 AI public services (hybrid)。2027-01-19 Rewiring the civil service は公務員制度改革でテーマ外のため未収載"
  },
  {
   "name": "CER – Centre for European Reform – Events",
   "url": "https://www.cer.eu/events",
   "ok": true,
   "found": 1,
-  "note": "抽出済み(2026-12-31)"
+  "note": "今後の開催は 2027-01-12 Lunch hour: British politics in 2027 の1件のみ。known と一致し出力せず(テーマ判定は既存台帳の収載判断に従う)。過去開催分は除外"
  },
  {
   "name": "Chatham House – Events",
   "url": "https://www.chathamhouse.org/events",
   "ok": false,
   "found": 2,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(\"Chatham House\" conference 2027 London economy trade)。Security and Defence Conference 2027(3/3-4)、Global Trade Conference 2027(3/17-18)は既知。London Conference 2027 は検索スニペットに日付なく不採用 tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
@@ -104,7 +102,6 @@
   "url": "https://my.rusi.org/events.html",
   "ok": false,
   "found": 0,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(RUSI event 2027 Eventbrite Whitehall)。2027年の個別イベントは索引に出ず(2026分のみ。登録は my.rusi.org) tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
@@ -112,7 +109,6 @@
   "url": "https://www.iiss.org/events/",
   "ok": false,
   "found": 0,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(IISS Arundel House event 2027 London)。2027年ロンドン開催のIISSイベントは確認できず tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
@@ -120,35 +116,35 @@
   "url": "https://policyexchange.org.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "/events 一覧は WordPress の critical error を返した(a326ff)。/all-events(10cab8)は 2026-11-17 までの過去イベントのみで、開催予定なし。"
  },
  {
   "name": "Grantham Research Institute (LSE) – Events",
   "url": "https://www.lse.ac.uk/granthaminstitute/events/",
   "ok": true,
   "found": 2,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "Science on Trial in Climate Litigation(02-02)・Protect or Prepare?(02-24)。両件とも既知。キャッシュは Featured の2件のみで、会場・時刻はページに記載なし"
  },
  {
   "name": "E3G – Latest (events are mixed into the news feed)",
   "url": "https://www.e3g.org/latest/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "Latest フィードはブログ・プレス・報道のみで、イベント掲載なし。"
  },
  {
   "name": "LSE – Public events (Search)",
   "url": "https://www.lse.ac.uk/Events/Search-Events",
   "ok": true,
-  "found": 12,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 4,
+  "note": "キャッシュは一覧の先頭12件のみ(全72件中)。収載条件に合うもの: Rethinking sustainability(01-12)・Six challenges: inequality(01-18)・International relations(01-20)・Navigating the global economic order(01-20)。4件とも既知で出力なし。除外: 'Should we worry... AI could be conscious?'(01-11。AI経済・金融テーマ外と判断)、EVENT POSTPONED 'AI and democracy'(日付未確定)、中東史アーカイブ講演・Martin Lewis講演・女性の健康・音楽・展示。残りの件は一覧外のため未確認"
  },
  {
   "name": "LSE – Centre for Macroeconomics (CFM) – Events",
   "url": "https://www.centreformacroeconomics.ac.uk/events",
   "ok": true,
-  "found": 2,
-  "note": "抽出済み(2026-12-31)"
+  "found": 36,
+  "note": "2ファイルの合計。内訳: Upcoming Events 2件(Money: The Inside Story 01-21、Macro UK Book Launch 02-10 。既知)、Seminars ページの Student WIP 15件・Faculty WIP 5件・Money-Macro 14件(2027年分、すべて日付と登壇者あり)。既知は35件。新規は Faculty WIP 2027-05-11(Nakamura & Steinsson)の1件のみ。除外: Student WIP 03-22(報告者未記載)。Autumn 2026 の回は期間外"
  },
  {
   "name": "LSE – Financial Markets Group (FMG) – Events",
@@ -168,23 +164,22 @@
   "name": "LSE – Centre for Economic Performance (CEP) – Events",
   "url": "https://cep.lse.ac.uk/_new/events/",
   "ok": true,
-  "found": 24,
-  "note": "抽出済み(2026-12-31)"
+  "found": 23,
+  "note": "公開イベント2件(Industrial policies for resilient growth 02-11、Trade world 02-23)と、演題未定でも登壇者が明記された研究セミナー21件(02-16〜04-26)。全て既知。除外: 03-18 Capabilities Seminar(登壇者・演題とも未定)、04-08〜09 Asia-LSE 犯罪・警察政策会議(テーマ外)"
  },
  {
   "name": "Oxford – Saïd Business School – Events",
   "url": "https://www.sbs.ox.ac.uk/events",
   "ok": false,
   "found": 0,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(Saïd Business School public lecture 2027 Oxford)。2027年分は索引になし(2026年以前のみ) tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
   "name": "Oxford Martin School – Events",
   "url": "https://www.oxfordmartin.ox.ac.uk/events",
   "ok": true,
-  "found": 4,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 3,
+  "note": "known と一致し出力せず: 2027-01-21 COP31 Debrief、02-03 Global public goods and catastrophic risks、02-10 Keeping people fed。2027-02-25 Pushback (book talk) は健康分野でテーマ外のため未収載"
  },
  {
   "name": "Cambridge Judge Business School – Events",
@@ -198,7 +193,7 @@
   "url": "https://www.bennettschool.cam.ac.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-31)"
+  "note": "今後の2件はページにテーマ・形式・本文の記載がなく9テーマ判定不能のため未収載: 2027-03-10 'Why don’t we just do it?'、2027-04-08 Bennett School of Public Policy Annual Conference 2027。詳細ページ(一覧のリンク先)の取得で判定可能。known.json に本ソースの記録なし"
  },
  {
   "name": "KCL – Qatar Centre for Global Banking & Finance – Event series",
@@ -212,28 +207,27 @@
   "url": "https://www.imperial.ac.uk/business-school/events/",
   "ok": true,
   "found": 3,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "収載条件に合う3件(2027-01-20 'The enduring mystery of capital'、2027-02-04 'From Big Tech to AI: What Comes Next'、2027-02-18 'Women in Finance | Finance in the Age of AI')は全件 known_events.json に既載で変化なしのため出力なし。キャッシュは一覧の先頭12件のみ(『View more events』あり)で、3月16日以降は未確認。採用・オープンデイ・MBA 説明会、2027-03-04 'Fake It Till You Make It'(9テーマ外)は除外。"
  },
  {
   "name": "Warwick – Department of Economics – Events",
   "url": "https://warwick.ac.uk/fac/soc/economics/events/",
   "ok": true,
-  "found": 25,
-  "note": "抽出済み(2026-12-31)"
+  "found": 24,
+  "note": "2027-01-14 以降の研究セミナー24件が収載条件に合致。全件 known_events.json に同日・同時刻・同タイトルで既載のため出力なし。除外: 2027-01-14 'Seminar'(演題・登壇者なし)、2027-02-17/02-24/03-03/03-10 の CRETA 回(登壇者 TBC)、2027-02-24 Teaching & Learning Seminar(教育研究のため9テーマ外。known には既載)、2027-01-27 Nobilo 講演 'The weaponised past... and its new mediators'(9テーマに該当せず、未収載。要判断)。known 台帳にある 2027-05-06 PEPE Maria Petrova 回はキャッシュ本文に見当たらず未確認。"
  },
  {
   "name": "Warwick Business School – Events",
   "url": "https://www.wbs.ac.uk/events/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "キャッシュ本文はナビゲーションと見出しのみで、個別イベントの日付・演題が含まれていない。一覧が JS で描画されている可能性あり。"
  },
  {
   "name": "Bayes Business School – Events",
   "url": "https://www.bayes.citystgeorges.ac.uk/events",
   "ok": false,
   "found": 0,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(Bayes Mais Lecture 2027 City St George's)。2027年Mais Lecture等の告知なし(2026年はReeves、3/17開催済み) tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
@@ -248,7 +242,6 @@
   "url": "https://iea.org.uk/events-upcoming/",
   "ok": false,
   "found": 0,
-  "note": "日次(2026-12-20)",
   "error": " tried: WebSearch(IEA event 2027 London lecture)。2027年分の個別イベント確認できず(2026年以前のみ) tried: fetch, ua-curl, hints, search [2026-12-31 fetch_all 403・ラダー再試行は前回と同一手段のためdiscoveryで補完]"
  },
  {
@@ -256,7 +249,7 @@
   "url": "https://ukandeu.ac.uk/all-events/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-31)"
+  "note": "'Upcoming events' の一覧が空。サイトに『2026年12月以降の新規掲載なし』のアーカイブ表示あり。"
  },
  {
   "name": "Central Bank of Ireland – Upcoming events",
@@ -283,8 +276,8 @@
   "name": "UK Finance – Events",
   "url": "https://www.ukfinance.org.uk/events",
   "ok": true,
-  "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "found": 5,
+  "note": "found 5 = 既知3件(Digital Innovation Summit 2027 / Economic Crime Congress 2027 / Financial Crime's Blind Spot webinar、いずれも変化なし・出力せず)+新規2件(Cryptoasset Regulation / AI Governance、importance 1、オンライン)。除外: Key Conversation 28 Jan 2027(小規模フォーラム。importance 3相当でないため)、Annual Dinner・Mortgage/Cymru Lunch(レセプション)、AI Leadership Academy・Vulnerability Academy(多回制研修)、オペリスク/SM&CR/Consumer Duty/RCA等の汎用研修ワークショップ(9テーマに該当しない判断)、FTP webinar(テーマ不適合)。Economic Crime Congress 2026 は 2026-12-03 開催で期限切れ。"
  },
  {
   "name": "TheCityUK – Events",
@@ -305,35 +298,35 @@
   "url": "https://www.icmagroup.org/events/",
   "ok": true,
   "found": 2,
-  "note": "抽出済み(2026-12-31)"
+  "note": "一覧ページのみ(個別ページ本文はキャッシュになし)。英国スコープ内は London の2件のみで、いずれも known_events.json に同日・同都市・同URLで既載のため出力なし: European Primary Bond Markets Regulation Conference (2027-01-26, London) / CDM Showcase 2027 (2027-02-10, London)。対象外として除外: Frankfurt(2027-01-20)・Zermatt(01-29〜31)・Brussels(02-10)・Paris(03-02)・Cape Town(03-17〜18)・Beijing(04-13)・Milan(06-09〜11 AGM)・Dubai(01-27)。Copenhagen 2027-02-25 の ICMA Future Leaders(北欧現地)は、テーマ不適合・小規模のため収載条件外として found に含めず。"
  },
  {
   "name": "ISDA – Events",
   "url": "https://www.isda.org/events/",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "トップ掲載の featured events のみ(3件)。英国スコープ内は London の ISDA Annual Legal Forum (2027-01-27) の1件で、known_events.json に同日・同都市・同URLで既載のため出力なし。除外: Singapore ISDA 41st AGM (2027-04-13〜15)・New York Trading Book Capital (2027-02-04)。"
  },
  {
   "name": "Daiwa Anglo-Japanese Foundation – Events",
   "url": "https://dajf.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "Webinar in Japanese 'ウクライナ戦争の５年' (2027-02-01) が対象(既知)。1/19 アーティストトーク・2/2 歌舞伎イベントは文化企画のため除外。"
  },
  {
   "name": "Japan Society (London) – Events",
   "url": "https://www.japansociety.org.uk/events",
   "ok": true,
   "found": 1,
-  "note": "抽出済み(2026-12-31)"
+  "note": "対象は 'Japan Macro Salon with Jesper and Bill'(2027-01-12・オンライン・既知)のみ。日付は英式 DD/MM/YYYY と解釈。読書会・映画会・会話グループは文化・教育のため除外。"
  },
  {
   "name": "JETRO London – Events",
   "url": "https://www.jetro.go.jp/uk/events.html",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "2ファイルとも開催予定のイベントなし(RFP・過去のトピックスのみ)。"
  },
  {
   "name": "SOAS – What's on (SOAS China Institute を含む)",
@@ -375,28 +368,28 @@
   "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/",
   "ok": true,
   "found": 0,
-  "note": "変化なし(差分検知によりスキップ)"
+  "note": "カレンダーの掲載はほぼ統計公表・データ更新(収載対象外)。非統計の行事は BOFIT seminar 12 Jan 2027 10:30 『Weizheng Lai (Trinity College Dublin) - Migrant Integration and Social Stability』のみだが、開催都市・形式が書かれておらず、テーマも9テーマに該当しないため除外。旗艦会議(Bank of Finland–CEPR Joint Conference)は本ページに掲載なし(既知分は 2026-12-17 開催で期限外)。"
  },
  {
   "name": "Seðlabanki Íslands – Central Bank of Iceland",
   "url": "https://cb.is/",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-31)"
+  "note": "イベント欄は統計・市場データの定例公表(Mutual funds 4 Jan、Interbank FX/ISK 6 Jan 2027 等)のみで、セミナー・会議の掲載なし。収載対象外。"
  },
  {
   "name": "PRA – Prudential Regulation Authority – Publications RSS",
   "url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
   "ok": true,
   "found": 0,
-  "note": "抽出済み(2026-12-31)"
+  "note": "RSS contains only publications, consultations, policy statements and digests. The only event-like item (captive insurance roundtable, 17 Sep 2026) is past."
  },
  {
   "name": "web検索(discovery)",
   "url": "",
   "ok": true,
-  "found": 22,
-  "note": "新規採用1件(LSE Ann Pettifor講演)。他は既知または対象外"
+  "found": 8,
+  "note": "新規採用0件。候補8件(BoE/BIS/ECB/IMF Spillover Conference 2027-04-27、Dynare 2027-05-12、ECONDAT 2027-05-17、BoE-Leeds workshop 2027-02-17、CGF-ODI 2027-02-24、Chatham House Debates 2027-02-24、Chatham House Director's Annual Lecture 2027-01-12、IFS Public Economics Day 2027-01-08)は全て known_events.json に既知。Osborne Clarke Future of Financial Services Week・SuperReturn Private Credit・Fund Finance Europe は商用/fintech中心で importance 3 相当でなく日付も個別ページ未確認のため不採用。日替わり深掘り=観点2(実体経済)・3(金融規制): 2027の英国産業戦略/防衛/PRA-FCA専用イベントは検索で見つからず"
  },
  {
   "name": "手動取込",
