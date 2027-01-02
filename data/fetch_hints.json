@@ -27,8 +27,9 @@
    "https://www.diw-berlin.de/de/diw_01.c.806339.de/veranstaltungen.html",
    "https://www.diw.de/de/diw_01.c.806339.de/veranstaltungen.html"
   ],
-  "last_ok": "2026-11-21",
-  "note": "2026-10-08: 直接取得403継続、alt URL(diw-berlin.de)をWebFetchで取得成功再確認。24件中20件が収載条件に合致、新規2件(Berlin Macro Seminar 2027-01-26、Charity hazard climate adaptation seminar 2027-03-04)を採用、残りは既知で変化なし。 2026-10-11: alt URL(diw-berlin.de)をWebFetchで再取得、22件(採用・研修2件除外後)すべて既知で変化なし。 2026-10-15: alt URL(diw-berlin.de)をWebFetchで再取得(1回目503、再試行で成功)、28件既知で変化なし。 2026-10-16: 直接(diw.de)403継続、alt URL(diw-berlin.de)をWebFetchで取得成功。30件中、新規2件(SOEP入門 11/4-18、年金タウンホール11/11)を採用、採用関連2件・演題未定5件を除外、残りは既知で変化なし。 2026-10-17: 直接(diw.de)403継続、alt URL(diw-berlin.de)をWebFetchで取得成功。31件中、採用関連2件(IMF Economist Program Recruitment Outreach、Job Market Interview Training)を除外し29件が対象。新規2件(SOEP Brown Bag Seminar: CODECHECK 12/16、Berlin Macro Seminar: Mlikota 2027-02-09)を採用、残りは既知で変化なし。 2026-11-04: 2026-11-04: diw-berlin.de alt URL returns 301 to diw.de; WebFetch needs a second call to the diw.de URL, which succeeds. 23 events, all known. 2026-11-18: diw-berlin.de URLは301→diw.de、WebFetchを2回目でdiw.deに向ければ27件取得成功。新規2件採用。 2026-11-20: WebFetch(diw.de alt URL)で25件取得、新規なし。"
+  "last_ok": "2027-01-02",
+  "note": "2026-10-08: 直接取得403継続、alt URL(diw-berlin.de)をWebFetchで取得成功再確認。24件中20件が収載条件に合致、新規2件(Berlin Macro Seminar 2027-01-26、Charity hazard climate adaptation seminar 2027-03-04)を採用、残りは既知で変化なし。 2026-10-11: alt URL(diw-berlin.de)をWebFetchで再取得、22件(採用・研修2件除外後)すべて既知で変化なし。 2026-10-15: alt URL(diw-berlin.de)をWebFetchで再取得(1回目503、再試行で成功)、28件既知で変化なし。 2026-10-16: 直接(diw.de)403継続、alt URL(diw-berlin.de)をWebFetchで取得成功。30件中、新規2件(SOEP入門 11/4-18、年金タウンホール11/11)を採用、採用関連2件・演題未定5件を除外、残りは既知で変化なし。 2026-10-17: 直接(diw.de)403継続、alt URL(diw-berlin.de)をWebFetchで取得成功。31件中、採用関連2件(IMF Economist Program Recruitment Outreach、Job Market Interview Training)を除外し29件が対象。新規2件(SOEP Brown Bag Seminar: CODECHECK 12/16、Berlin Macro Seminar: Mlikota 2027-02-09)を採用、残りは既知で変化なし。 2026-11-04: 2026-11-04: diw-berlin.de alt URL returns 301 to diw.de; WebFetch needs a second call to the diw.de URL, which succeeds. 23 events, all known. 2026-11-18: diw-berlin.de URLは301→diw.de、WebFetchを2回目でdiw.deに向ければ27件取得成功。新規2件採用。 2026-11-20: WebFetch(diw.de alt URL)で25件取得、新規なし。",
+  "render": "chromium"
  },
  "ifo Institut – Veranstaltungen": {
   "method": "alt-url+search",
@@ -120,8 +121,10 @@
  },
  "EPC – European Payments Council – Events": {
   "method": "search",
-  "alt_urls": [],
-  "last_ok": "2026-11-21",
+  "alt_urls": [
+   "https://www.europeanpaymentscouncil.eu/latest"
+  ],
+  "last_ok": "2027-01-02",
   "note": "2026-10-03: 直接404継続。web検索でFRIDA Rulebookウェビナー(既知)を再確認、新規なし。 2026-10-11: web検索で日程付きの新規ウェビナー確認できず(直接404継続)。 2026-10-15: web検索で日程付きの新規ウェビナー確認できず(直接404継続)。 2026-10-16: 直接404継続。web検索でも日程付きの新規ウェビナー確認できず。 2026-10-17: 直接404継続。web検索でも日程付きの新規ウェビナー確認できず(EPC Community Conference Luxembourgは対象外地域かつ開催済み)。 2026-11-04: 2026-11-04: search found no dated webinar. 2026-11-04 リトライ: 全パス Cloudflare 403 で新一覧URL未確認。検索で今後のウェビナーなし。 2026-11-18: ua-curlでも/news-insights/events・/latestともCloudflare 403。web検索で日程付きウェビナーなし。"
  },
  "PIK – Potsdam-Institut für Klimafolgenforschung": {
@@ -423,5 +426,11 @@
   "method": "fetch",
   "last_ok": "2026-12-01",
   "note": "2026-12-01 再挑戦: /events/ は通常取得で 200(日次の 404 は一過性)。一覧は月別カレンダーで、個別ページに Date/Time/Venue と登壇者が静的に載る。"
+ },
+ "BaFin – Veranstaltungen": {
+  "method": "chromium",
+  "render": "chromium",
+  "last_ok": "2027-01-02",
+  "note": "Chromium描画で取得可(2027-01-02)"
  }
 }
